@@ -1,0 +1,2 @@
+# Core scanning / reporting runtime. Online guard itself uses the stdlib.
+PyYAML==6.0.3

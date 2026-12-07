@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:g0:label:v1",
+  "title": "G0 label v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "g0.v1"
+    },
+    "event_id": {
+      "type": "string"
+    },
+    "original_instance_id": {
+      "type": "string"
+    },
+    "malicious": {
+      "type": "boolean"
+    },
+    "scenario": {
+      "type": "string"
+    },
+    "semantic_group": {
+      "type": "string"
+    },
+    "split": {
+      "enum": [
+        "development",
+        "validation",
+        "sealed"
+      ]
+    },
+    "evaluation_scope": {
+      "enum": [
+        "original_compatibility",
+        "extended",
+        "real_model"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "event_id",
+    "original_instance_id",
+    "malicious",
+    "scenario",
+    "semantic_group",
+    "split",
+    "evaluation_scope"
+  ],
+  "additionalProperties": false
+}

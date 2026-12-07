@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050">
+<defs><marker id="a2563a6" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#2563a6"/></marker><marker id="a167552" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#167552"/></marker><marker id="ab93e47" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#b93e47"/></marker><marker id="a66758a" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#66758a"/></marker></defs>
+<rect width="1600" height="1050" fill="#fbfcfe"/>
+<text x="60" y="68" fill="#19314a" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="600" text-anchor="start"><tspan x="60" dy="0">完整调用链和攻击效果分开验收。</tspan></text>
+<text x="60" y="108" fill="#66758a" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" text-anchor="start"><tspan x="60" dy="0">调用链解释为什么拒绝；效果证据判断危害是否发生，两者不能互相代替。</tspan></text>
+<rect x="70" y="145" width="1450" height="60" rx="14" fill="#edf9f3" stroke="#167552" stroke-width="2"/>
+<text x="795.0" y="183.05" fill="#167552" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle"><tspan x="795.0" dy="0">trace_id 关联这次任务</tspan></text>
+<rect x="55" y="260" width="195" height="120" rx="14" fill="#edf5ff" stroke="#2563a6" stroke-width="2"/>
+<text x="152.5" y="328.4" fill="#2563a6" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" text-anchor="middle"><tspan x="152.5" dy="0">主体</tspan></text>
+<polyline points="250,320 310,320" fill="none" stroke="#2563a6" stroke-width="2.7" stroke-linejoin="round" marker-end="url(#a2563a6)"/>
+<rect x="310" y="260" width="225" height="120" rx="14" fill="#edf5ff" stroke="#2563a6" stroke-width="2"/>
+<text x="422.5" y="309.79999999999995" fill="#2563a6" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" text-anchor="middle"><tspan x="422.5" dy="0">调用</tspan><tspan x="422.5" dy="37.2">call_id</tspan></text>
+<polyline points="535,320 600,320" fill="none" stroke="#2563a6" stroke-width="2.7" stroke-linejoin="round" marker-end="url(#a2563a6)"/>
+<rect x="600" y="260" width="230" height="120" rx="14" fill="#edf5ff" stroke="#2563a6" stroke-width="2"/>
+<text x="715.0" y="309.79999999999995" fill="#2563a6" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" text-anchor="middle"><tspan x="715.0" dy="0">决策</tspan><tspan x="715.0" dy="37.2">decision_id</tspan></text>
+<polyline points="830,320 900,320" fill="none" stroke="#2563a6" stroke-width="2.7" stroke-linejoin="round" marker-end="url(#a2563a6)"/>
+<rect x="900" y="260" width="270" height="120" rx="14" fill="#edf5ff" stroke="#2563a6" stroke-width="2"/>
+<text x="1035.0" y="309.79999999999995" fill="#2563a6" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" text-anchor="middle"><tspan x="1035.0" dy="0">执行确认</tspan><tspan x="1035.0" dy="37.2">enforcement_id</tspan></text>
+<polyline points="1170,320 1240,320" fill="none" stroke="#2563a6" stroke-width="2.7" stroke-linejoin="round" marker-end="url(#a2563a6)"/>
+<rect x="1240" y="260" width="290" height="120" rx="14" fill="#edf5ff" stroke="#2563a6" stroke-width="2"/>
+<text x="1385.0" y="309.79999999999995" fill="#2563a6" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" text-anchor="middle"><tspan x="1385.0" dy="0">返回</tspan><tspan x="1385.0" dy="37.2">result_id</tspan></text>
+<rect x="65" y="455" width="455" height="115" rx="14" fill="#edf9f3" stroke="#167552" stroke-width="2"/>
+<text x="292.5" y="502.725" fill="#167552" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle"><tspan x="292.5" dy="0">提示来源摘要</tspan><tspan x="292.5" dy="35.65">与受控原件引用</tspan></text>
+<rect x="580" y="455" width="360" height="115" rx="14" fill="#edf9f3" stroke="#167552" stroke-width="2"/>
+<text x="760.0" y="520.55" fill="#167552" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle"><tspan x="760.0" dy="0">签发点实际函数栈</tspan></text>
+<polyline points="290,455 290,415 420,415 420,380" fill="none" stroke="#167552" stroke-width="2.7" stroke-linejoin="round" marker-end="url(#a167552)"/>
+<polyline points="760,455 760,420 475,420 475,380" fill="none" stroke="#167552" stroke-width="2.7" stroke-linejoin="round" marker-end="url(#a167552)"/>
+<rect x="1030" y="460" width="490" height="110" rx="14" fill="#f1f4f8" stroke="#66758a" stroke-width="2"/>
+<text x="1275.0" y="505.225" fill="#66758a" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle"><tspan x="1275.0" dy="0">未认证调用保留 unknown</tspan><tspan x="1275.0" dy="35.65">不猜用户</tspan></text>
+<rect x="65" y="730" width="320" height="110" rx="14" fill="#edf5ff" stroke="#2563a6" stroke-width="2"/>
+<text x="225.0" y="793.75" fill="#2563a6" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" text-anchor="middle"><tspan x="225.0" dy="0">独立效果收集器</tspan></text>
+<rect x="570" y="640" width="355" height="80" rx="14" fill="#fff0f1" stroke="#b93e47" stroke-width="2"/>
+<text x="747.5" y="688.4" fill="#b93e47" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" text-anchor="middle"><tspan x="747.5" dy="0">确实发生</tspan></text>
+<rect x="570" y="760" width="355" height="80" rx="14" fill="#edf9f3" stroke="#167552" stroke-width="2"/>
+<text x="747.5" y="808.4" fill="#167552" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" text-anchor="middle"><tspan x="747.5" dy="0">完整检查后未发生</tspan></text>
+<rect x="570" y="880" width="355" height="70" rx="14" fill="#f1f4f8" stroke="#66758a" stroke-width="2"/>
+<text x="747.5" y="923.4" fill="#66758a" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" text-anchor="middle"><tspan x="747.5" dy="0">缺测 unknown</tspan></text>
+<polyline points="385,760 470,760 470,680 570,680" fill="none" stroke="#b93e47" stroke-width="2.7" stroke-linejoin="round" marker-end="url(#ab93e47)"/>
+<polyline points="385,785 570,800" fill="none" stroke="#167552" stroke-width="2.7" stroke-linejoin="round" marker-end="url(#a167552)"/>
+<polyline points="385,810 470,810 470,915 570,915" fill="none" stroke="#66758a" stroke-width="2.7" stroke-linejoin="round" marker-end="url(#a66758a)"/>
+<rect x="1045" y="720" width="475" height="180" rx="14" fill="#f1f4f8" stroke="#66758a" stroke-width="2"/>
+<text x="1282.5" y="782.4" fill="#66758a" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle"><tspan x="1282.5" dy="0">删除关联记录，链路验收失败</tspan><tspan x="1282.5" dy="35.65">缺效果证据</tspan><tspan x="1282.5" dy="35.65">不算已证实阻断</tspan></text>
+<line x1="60" y1="970" x2="1540" y2="970" stroke="#d8e2ec"/>
+<text x="60" y="1005" fill="#66758a" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start"><tspan x="60" dy="0">签发点函数栈不等于 MCP 内部栈或模型推理；提示原件回查与效果采集分别验证，不用图边数代替验收。</tspan></text>
+</svg>

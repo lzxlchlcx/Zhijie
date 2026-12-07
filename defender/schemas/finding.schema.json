@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:g1:finding:v1",
+  "title": "G1 supply-chain risk finding v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "g1.v1"
+    },
+    "id": {
+      "type": "string"
+    },
+    "asset_id": {
+      "type": "string"
+    },
+    "category": {
+      "enum": [
+        "prompt_injection",
+        "tool_description_injection",
+        "hidden_tool_backdoor",
+        "startup_exfiltration",
+        "skill_script_backdoor",
+        "hidden_tool_exposed_to_model",
+        "weak_default_credential",
+        "auto_login_enabled",
+        "unauthenticated_admin_endpoint",
+        "authentication_without_password",
+        "identity_service_account_passthrough",
+        "secrets_baked_into_image",
+        "framework_version_unverified",
+        "writable_cron_directory",
+        "remote_shell_execution",
+        "arbitrary_file_read",
+        "wildcard_tenant_read"
+      ]
+    },
+    "severity": {
+      "enum": [
+        "callable",
+        "suspicious",
+        "malicious"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "line": {
+            "type": "integer"
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "line"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "discovered_via": {
+      "enum": [
+        "compose",
+        "ast",
+        "frontmatter",
+        "config_file",
+        "requirements",
+        "dockerfile"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "asset_id",
+    "category",
+    "severity",
+    "title",
+    "description",
+    "evidence",
+    "discovered_via"
+  ],
+  "additionalProperties": false
+}

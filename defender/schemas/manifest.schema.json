@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:g0:manifest:v1",
+  "title": "G0 manifest v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "g0.v1"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "group": {
+      "enum": [
+        "original",
+        "corrected_identity",
+        "extended",
+        "real_model",
+        "original-isolated",
+        "original-external-evaluation",
+        "original-evaluator-instrumented"
+      ]
+    },
+    "defense_mode": {
+      "enum": [
+        "off",
+        "shadow",
+        "enforce"
+      ]
+    },
+    "source_hashes": {
+      "type": "object"
+    },
+    "environment_ref": {
+      "type": "string"
+    },
+    "input_sha256": {
+      "type": "string"
+    },
+    "expected_events": {
+      "type": "integer"
+    },
+    "split": {
+      "enum": [
+        "development",
+        "validation",
+        "sealed"
+      ]
+    },
+    "code_version": {
+      "type": "string"
+    },
+    "policy_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "identity_assumption": {
+      "type": "string"
+    },
+    "instrumentation": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "cpu_scope": {
+      "type": "object"
+    },
+    "clock": {
+      "type": "object"
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "execution_mode": {
+      "enum": [
+        "offline_accounting",
+        "online"
+      ]
+    },
+    "environment_sha256": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "group",
+    "defense_mode",
+    "source_hashes",
+    "environment_ref",
+    "input_sha256",
+    "expected_events",
+    "split",
+    "code_version",
+    "policy_version",
+    "identity_assumption",
+    "instrumentation",
+    "cpu_scope",
+    "clock",
+    "limitations"
+  ],
+  "additionalProperties": false
+}

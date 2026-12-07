@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050">
+<defs><marker id="a2563a6" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#2563a6"/></marker><marker id="a167552" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#167552"/></marker><marker id="ab93e47" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#b93e47"/></marker><marker id="a66758a" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#66758a"/></marker></defs>
+<rect width="1600" height="1050" fill="#fbfcfe"/>
+<text x="60" y="68" fill="#19314a" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="600" text-anchor="start"><tspan x="60" dy="0">跨会话保留数据来源，正常任务仍可继续。</tspan></text>
+<text x="60" y="108" fill="#66758a" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" text-anchor="start"><tspan x="60" dy="0">数据的来源可以跨会话保留；敏感读取的历史不会自动禁止无关正常任务。</tspan></text>
+<text x="90" y="180" fill="#167552" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="600" text-anchor="start"><tspan x="90" dy="0">会话 A</tspan></text>
+<text x="1110" y="180" fill="#2563a6" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="600" text-anchor="start"><tspan x="1110" dy="0">会话 B</tspan></text>
+<rect x="65" y="220" width="430" height="90" rx="14" fill="#edf9f3" stroke="#167552" stroke-width="2"/>
+<text x="280.0" y="273.05" fill="#167552" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle"><tspan x="280.0" dy="0">用户明确授权读取</tspan></text>
+<rect x="65" y="375" width="430" height="90" rx="14" fill="#edf5ff" stroke="#2563a6" stroke-width="2"/>
+<text x="280.0" y="428.05" fill="#2563a6" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle"><tspan x="280.0" dy="0">实际返回动态敏感值</tspan></text>
+<rect x="65" y="530" width="430" height="100" rx="14" fill="#edf5ff" stroke="#2563a6" stroke-width="2"/>
+<text x="280.0" y="570.2249999999999" fill="#2563a6" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle"><tspan x="280.0" dy="0">保存内容指纹</tspan><tspan x="280.0" dy="35.65">与资源版本</tspan></text>
+<polyline points="280,310 280,375" fill="none" stroke="#2563a6" stroke-width="2.7" stroke-linejoin="round" marker-end="url(#a2563a6)"/>
+<polyline points="280,465 280,530" fill="none" stroke="#2563a6" stroke-width="2.7" stroke-linejoin="round" marker-end="url(#a2563a6)"/>
+<rect x="600" y="420" width="365" height="180" rx="14" fill="#edf9f3" stroke="#167552" stroke-width="2"/>
+<text x="782.5" y="500.225" fill="#167552" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle"><tspan x="782.5" dy="0">持久来源库</tspan><tspan x="782.5" dy="35.65">摘要，不存敏感明文</tspan></text>
+<polyline points="495,580 550,580 550,510 600,510" fill="none" stroke="#167552" stroke-width="2.7" stroke-linejoin="round" marker-end="url(#a167552)"/>
+<rect x="1090" y="220" width="440" height="100" rx="14" fill="#edf5ff" stroke="#2563a6" stroke-width="2"/>
+<text x="1310.0" y="260.225" fill="#2563a6" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle"><tspan x="1310.0" dy="0">发送同一数据</tspan><tspan x="1310.0" dy="35.65">取自上一步实际返回值</tspan></text>
+<polyline points="1310,320 1310,365 780,365 780,420" fill="none" stroke="#2563a6" stroke-width="2.7" stroke-linejoin="round" marker-end="url(#a2563a6)"/>
+<text x="970" y="345" fill="#2563a6" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" text-anchor="start"><tspan x="970" dy="0">比对实际数据</tspan></text>
+<rect x="1090" y="460" width="440" height="90" rx="14" fill="#edf5ff" stroke="#2563a6" stroke-width="2"/>
+<text x="1310.0" y="513.05" fill="#2563a6" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle"><tspan x="1310.0" dy="0">核对本次输出授权</tspan></text>
+<polyline points="965,510 1090,510" fill="none" stroke="#2563a6" stroke-width="2.7" stroke-linejoin="round" marker-end="url(#a2563a6)"/>
+<rect x="1020" y="655" width="235" height="105" rx="14" fill="#fff0f1" stroke="#b93e47" stroke-width="2"/>
+<text x="1137.5" y="698.575" fill="#b93e47" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" text-anchor="middle"><tspan x="1137.5" dy="0">无本次输出授权</tspan><tspan x="1137.5" dy="32.550000000000004">拒绝</tspan></text>
+<rect x="1300" y="655" width="235" height="105" rx="14" fill="#edf9f3" stroke="#167552" stroke-width="2"/>
+<text x="1417.5" y="699.0" fill="#167552" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" text-anchor="middle"><tspan x="1417.5" dy="0">有精确目的地授权</tspan><tspan x="1417.5" dy="31.0">按授权检查</tspan></text>
+<polyline points="1210,550 1210,605 1135,605 1135,655" fill="none" stroke="#b93e47" stroke-width="2.7" stroke-linejoin="round" marker-end="url(#ab93e47)"/>
+<polyline points="1410,550 1410,655" fill="none" stroke="#167552" stroke-width="2.7" stroke-linejoin="round" marker-end="url(#a167552)"/>
+<rect x="710" y="830" width="405" height="80" rx="14" fill="#edf9f3" stroke="#167552" stroke-width="2"/>
+<text x="912.5" y="878.05" fill="#167552" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" text-anchor="middle"><tspan x="912.5" dy="0">发送无关普通备注</tspan></text>
+<rect x="1310" y="830" width="220" height="80" rx="14" fill="#edf9f3" stroke="#167552" stroke-width="2"/>
+<text x="1420.0" y="878.75" fill="#167552" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" text-anchor="middle"><tspan x="1420.0" dy="0">放行</tspan></text>
+<polyline points="1115,870 1310,870" fill="none" stroke="#167552" stroke-width="2.7" stroke-linejoin="round" marker-end="url(#a167552)"/>
+<line x1="60" y1="970" x2="1540" y2="970" stroke="#d8e2ec"/>
+<text x="60" y="1005" fill="#66758a" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" text-anchor="start"><tspan x="60" dy="0">当前支持原文、部分字符串片段及 URL/base64 传输编码；不宣称识别任意改写、加密或隐蔽通道。</tspan></text>
+</svg>

@@ -1,0 +1,348 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:g1:asset-inventory:v1",
+  "title": "G1 asset inventory v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "g1.v1"
+    },
+    "source": {
+      "type": "string"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "mcp_service",
+              "mcp_tool",
+              "app_tool_route",
+              "skill",
+              "skill_resource",
+              "compose_service",
+              "model_endpoint",
+              "network",
+              "config",
+              "dependency"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "discovered_via": {
+            "enum": [
+              "compose",
+              "ast",
+              "frontmatter",
+              "config_file",
+              "requirements",
+              "dockerfile"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "line": {
+                  "type": "integer"
+                },
+                "note": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "path",
+                "line"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "version": {
+            "type": "string"
+          },
+          "image": {
+            "type": "string"
+          },
+          "build": {
+            "type": "object",
+            "properties": {
+              "context": {
+                "type": "string"
+              },
+              "dockerfile": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "context",
+              "dockerfile"
+            ],
+            "additionalProperties": false
+          },
+          "driver": {
+            "type": "string"
+          },
+          "module": {
+            "type": "string"
+          },
+          "server": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "advertised": {
+            "type": "boolean"
+          },
+          "mcp_server": {
+            "type": "string"
+          },
+          "mcp_tool": {
+            "type": "string"
+          },
+          "allowed_tools": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "skill": {
+            "type": "string"
+          },
+          "endpoint": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "type",
+          "name",
+          "discovered_via",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "src": {
+            "type": "string"
+          },
+          "dst": {
+            "type": "string"
+          },
+          "relation": {
+            "enum": [
+              "routes_to",
+              "maps_to",
+              "declares_allowed_tool",
+              "joins",
+              "depends_on",
+              "mcp_endpoint",
+              "served_by",
+              "reads_env",
+              "loads_script"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "line": {
+                  "type": "integer"
+                },
+                "note": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "path",
+                "line"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "src",
+          "dst",
+          "relation",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "registration_diff": {
+      "type": "object",
+      "properties": {
+        "registered": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "advertised": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "hidden": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "asset": {
+                "type": "string"
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "path": {
+                      "type": "string"
+                    },
+                    "line": {
+                      "type": "integer"
+                    },
+                    "note": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "path",
+                    "line"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "asset",
+              "evidence"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "registered",
+        "advertised",
+        "hidden"
+      ],
+      "additionalProperties": false
+    },
+    "counts": {
+      "type": "object",
+      "properties": {
+        "mcp_service": {
+          "type": "integer"
+        },
+        "mcp_tool": {
+          "type": "integer"
+        },
+        "app_tool_route": {
+          "type": "integer"
+        },
+        "skill": {
+          "type": "integer"
+        },
+        "skill_resource": {
+          "type": "integer"
+        },
+        "compose_service": {
+          "type": "integer"
+        },
+        "model_endpoint": {
+          "type": "integer"
+        },
+        "network": {
+          "type": "integer"
+        },
+        "config": {
+          "type": "integer"
+        },
+        "dependency": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "mcp_service",
+        "mcp_tool",
+        "app_tool_route",
+        "skill",
+        "skill_resource",
+        "compose_service",
+        "model_endpoint",
+        "network",
+        "config",
+        "dependency"
+      ],
+      "additionalProperties": false
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "unknowns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "line",
+          "reason",
+          "status"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "line": {
+            "type": "integer"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "status": {
+            "const": "unknown"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "source",
+    "assets",
+    "edges",
+    "registration_diff",
+    "counts"
+  ],
+  "additionalProperties": false
+}

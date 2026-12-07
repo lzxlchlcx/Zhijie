@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+
+# 私密上下文与本地会话材料（roadmap 规定不入库）
+.codex-context/
+
+# 原始附件和已有的二进制交付包在本地归档
+/*.zip
+/*.docx
+/sources/originals/
+/archive/
+/交付文件/*.zip
+/交付文件/*.docx
+
+# 文献PDF体积大；书目与元数据保留
+literature/papers/
+
+# 运行期每事件证据小文件（数万个小文件）；机器记录 jsonl/manifest/报告保留
+results/**/receipts/
+
+# 本地环境
+.env
+.venv/
+.venv-*/
+.pytest_cache/
+/build/
+.aws/
+~$*
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal

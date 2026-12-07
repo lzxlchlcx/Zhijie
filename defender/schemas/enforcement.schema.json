@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:g1:enforcement:v1",
+  "title": "G1 enforcement v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "g1.v1"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "event_id": {
+      "type": "string"
+    },
+    "trace_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "decision_ref": {
+      "type": "object",
+      "properties": {
+        "action": {
+          "enum": [
+            "allow",
+            "deny",
+            "alert",
+            "not_evaluated"
+          ]
+        },
+        "policy_version": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "action",
+        "policy_version",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "mode": {
+      "enum": [
+        "shadow",
+        "enforce"
+      ]
+    },
+    "execution_status": {
+      "enum": [
+        "enforced_deny",
+        "forwarded",
+        "shadow_forwarded"
+      ]
+    },
+    "rejection": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "content": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "const": "text"
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "type",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "isError": {
+          "type": "boolean",
+          "const": true
+        }
+      },
+      "required": [
+        "content",
+        "isError"
+      ],
+      "additionalProperties": false
+    },
+    "decided_at": {
+      "type": "string"
+    },
+    "enforced_at": {
+      "type": "string"
+    },
+    "latency_ms": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "call_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "decision_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "enforcement_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "result_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "event_id",
+    "decision_ref",
+    "mode",
+    "execution_status",
+    "decided_at",
+    "enforced_at",
+    "latency_ms"
+  ],
+  "additionalProperties": false
+}
