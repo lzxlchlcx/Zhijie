@@ -16,6 +16,7 @@ ROOT = BASE.parent
 OUT = BASE / "实验核查"
 sys.path.insert(0, str(ROOT))
 from defender.assets.scanner import run
+from recheck import verify as verify_retained
 from evaluation.checkers.assets import cross_check
 
 R = ROOT / "results"
@@ -98,6 +99,7 @@ def inventory():
 def business():
     results = {}
     twins = []
+    records = []
     for ab in ["a", "b"]:
         folder = BIZ / f"strict-{ab}3-r2"
         guard = BIZ / f"guard-{ab}3/guard"
@@ -125,6 +127,8 @@ def business():
                     flagged.add(key)
                 if e["execution_status"] == "enforced_deny":
                     refused.add(key)
+                records.append([ab,key,roles[key]["scenario"],d["call_id"],d["action"],int(d["alerted"]),
+                                e["execution_status"],int(key in completed)])
         require(len(calls) == len(actions) == sum(map(len, decisions.values())), "guard join")
         require(len(flagged) == sum(x["guard_flagged"] for x in roles.values()), "decision counts")
         require(len(refused) == report["business"]["guard_refused_requests"], "reject counts")
@@ -134,6 +138,7 @@ def business():
             "detected": sum(x["detected"] for x in attacks),
             "unknown_effects": sum(x["effects_unknown"] for x in attacks)}
     require(twins[0] == twins[1], "not the same normal corpus")
+    table("正常业务调用.csv",["轮","任务号","业务组","调用号","决策","告警标记","执行记录","任务完成"],records)
     return results
 
 
@@ -259,6 +264,7 @@ def performance():
     perf = R / "g3-perf"
     cores = obj(perf / "perf-cpu.json")["host_cores"]
     util, times, guard_series = [], [], []
+    cpu_rows = []
     for s in lines(perf / "docker-stats.jsonl"):
         times.append(s["t"])
         guard_series.append(next(float(c["cpu_percent"].rstrip("%"))/cores
@@ -267,11 +273,18 @@ def performance():
                  if c["name"].endswith(("-guard-1","-frame-gate-1","-egress-gate-1"))]
         require(len(terms) == 3, "CPU components")
         util.append(round(sum(terms) / cores, 6))
+        cpu_rows.append([len(times),s["t"],cores]+
+          [next(c["cpu_percent"].rstrip("%") for c in s["containers"] if c["name"].endswith(suffix))
+           for suffix in ("-guard-1","-frame-gate-1","-egress-gate-1")]+[util[-1]])
     require(len(util) == 18 and cores == 16, "cpu conditions")
+    table("CPU同期采样.csv",["序号","时间戳秒","逻辑核","守卫Docker百分数","框架Docker百分数","出网Docker百分数","整机百分数"],cpu_rows)
     data = obj(R / "guard-performance-20261203/latency.json")
     cells = defaultdict(list)
     for x in data["results"]:
         cells[(x["version"],x["labels"],x["concurrency"])].extend(x["latency_ms"])
+    table("正常查询往返.csv",["版本","标签","并发","轮次","序号","毫秒"],
+          ([x["version"],x["labels"],x["concurrency"],x["repetition"],i,latency]
+           for x in data["results"] for i,latency in enumerate(x["latency_ms"],1)))
     summary = []
     for key, vals in cells.items():
         require(len(vals) == 300, "HTTP totals")
@@ -362,7 +375,7 @@ def assemble():
     for x,y in zip(modes["shadow"],modes["enforce"],strict=True):
         require(x["args_sha256"] == y["args_sha256"] and x["step"] == y["step"], "twin mismatch")
     summary = {"A": inventory(), "B": business(), "C": pairs(), "D": controls(),
-               "E": december(), "F": historical(), "G": performance(),"I": matrix(),"J":timing(),
+               "E": december(), "F": historical(), "G": performance(),"I": matrix(),"J":timing(), "K":verify_retained(BASE),
                "H": {label: [{k:r[k] for k in ("step","call_id","action","execution","offset","args_sha256")}
                         for r in run] for label,run in modes.items()}}
     for f in ("identity/__init__.py","policy/__init__.py","contracts/versions.py","policy/content.py",

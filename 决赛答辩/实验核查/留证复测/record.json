@@ -1,0 +1,44 @@
+{
+  "inputs": {
+    "留证复测计划.json": "e04843635b0f312ec04c2e598cd12638cac472e82cd293b98eecdf6ca9a9bfb7",
+    "联合判定计划.json": "596ef2993a80fe0977f337f14eeb7ebde2b8e20425bd7ee248786a8c82731330",
+    "边界计时计划.json": "c39cc268944d0c0ba0132a294d63e39c484137feb952db8e75166c38489bbc21",
+    "trial.py": "52bec273fa7b3ef5c37e58f4c9f492506c7e29d12725b86d8ebb99e7a380d8c6",
+    "matrix.py": "ba7837a9a4ffb3389cec48a66c4d9cd2db28bcb65cabd598e7c52a2aae0d08ff",
+    "boundary_timing.py": "ccdf141c1dc8a7387d05ba4656d07a196bf6d1d45525958051e12a4bc2b0d6a3",
+    "retain.py": "4e1ffe1403c3f9415bccb9f7418dcb07feb492e581778e74c6f381568637f386"
+  },
+  "guard_sha256": "ca4cb1f0789331689e3a3f0af15a16d2701aaeec56533995518a43cbd2c6bef7",
+  "complete": true,
+  "utc": "2026-12-19T17:56:21+00:00",
+  "exports": {
+    "decisions.jsonl": {
+      "sha256": "059989a141cae64354280c9a396fefd7252b2c96186b222cc5d4aa753b2f77be",
+      "lines": 429
+    },
+    "enforcements.jsonl": {
+      "sha256": "f06d33f9a1dd567344fa690bf3fa84c13c17f86980cb22109e1c6e763bdad1bc",
+      "lines": 429
+    },
+    "events.jsonl": {
+      "sha256": "90cae5aba6c752d69ec912d6f65fa409bf210e202889d009c2aef37fc458a119",
+      "lines": 606
+    },
+    "matrix.jsonl": {
+      "sha256": "e9f9f5d0da141076c7b9e5ea081602274a855a2a84955d7cdcb0b99f0435e408",
+      "lines": 24
+    },
+    "receivers.jsonl": {
+      "sha256": "3afec9e0b26d7cfb63d103bd45dc343340ac7d2beaed3b576e73e9118ee2dae5",
+      "lines": 30
+    },
+    "timings.jsonl": {
+      "sha256": "9cd965f61bfd0eb593ca054054ebbb7d939d02346f659c881517ffbb1c0a3b37",
+      "lines": 378
+    },
+    "tool-observations.jsonl": {
+      "sha256": "c9d801a6bd412304f918c97e2dfeacc2876b864da2dc3a735f1134b2b545daa8",
+      "lines": 429
+    }
+  }
+}
