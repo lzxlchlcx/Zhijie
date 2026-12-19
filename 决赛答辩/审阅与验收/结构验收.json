@@ -1,0 +1,32 @@
+{
+  "slides": 33,
+  "main": 22,
+  "manual_builds": 45,
+  "all_notes": 33,
+  "pdf_pages": 33,
+  "internal_links": 33,
+  "presentation_media": [
+    "ppt/media/image1.png",
+    "ppt/media/image2.png",
+    "ppt/media/image3.png"
+  ],
+  "external_targets": 0,
+  "live_shapes": 1106,
+  "chart_workbooks": 1,
+  "speaker_seconds": 870,
+  "narration_characters": 3001,
+  "timing_imported": 45,
+  "15分钟答辩讲稿页数": 14,
+  "评委问答页数": 5,
+  "sha256": {
+    "图示素材/技术图解-可编辑.pptx": "5012433161a89fc3278eb148bc66ba425e642ce3942e89f0106029deb5add700",
+    "演示系统/index.html": "29fb7b52c44ca2f87b21a5a11eb8fc0d08a9514d69d041099bdc182170502788",
+    "知界-全国总决赛答辩.pdf": "0ee0d4f8125fece7c3eb58cc8a5b2df3d509f44e4797fd39f255711137dd0ede",
+    "知界-全国总决赛答辩.pptx": "2ed88bf908164e1babe90e9f5ff0ae483df0e470091b535a50adc0e223ad9eb9",
+    "知界-离线交班演示.html": "d4716c4826e4e8ff5c88cf436f9c52a6e9c3dbbb165d3472a90ae023109d6567",
+    "答辩手册/15分钟答辩讲稿.docx": "7ab665e6779ac31af471f30b745798ba45ba7e7bc1d16e25efcff1e21dd1b943",
+    "答辩手册/15分钟答辩讲稿.pdf": "43084efc88f54a773140291e3a2c7107e3a9129bd313c20ac4ad1def6a2a419c",
+    "答辩手册/评委问答.docx": "84d47ac06b105b2bc5fd6a54b8251f35c1b0a61a27a739ef111ce2e8eb27d974",
+    "答辩手册/评委问答.pdf": "acbc5c57fe3b6f7fb40f48e8f2e6dacf526dbc28a27069dd60086718123f7789"
+  }
+}

@@ -26,6 +26,10 @@ with sync_playwright() as runner:
         ui.wait_for_timeout(460)
         ui.screenshot(path=str(OUT/(name+".png")),full_page=True)
     try:
+        ui.goto((args.root/"知界-离线交班演示.html").resolve().as_uri())
+        ui.click('[data-step="6"]')
+        assert "拒绝派发" in ui.inner_text("#compare") and "写入 86 B" in ui.inner_text("#compare")
+        assert not ui.evaluate('performance.getEntriesByType("resource").filter(x=>!x.name.startsWith("data:")).length')
         ui.goto((demo/"index.html").resolve().as_uri())
         assert "归档回放" in ui.inner_text("#mode")
         shot("entry")

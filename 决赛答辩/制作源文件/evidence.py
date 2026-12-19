@@ -219,6 +219,8 @@ def december():
     for output in plan["outputs"]:
         paired = rows[output["id"]]
         require(len({r["arguments_sha256"] for r in paired}) == 1 and len(paired) == 3, "different outputs")
+        encoded = json.dumps(output["args"], sort_keys=True, ensure_ascii=False).encode("utf-8")
+        require(sha(encoded) == paired[0]["arguments_sha256"], "output plan bytes")
         for label, r in zip(names, paired, strict=True):
             require(r["category"] == output["category"], "category")
             summary[label][r["category"]] += int(r["sink_observed"])
