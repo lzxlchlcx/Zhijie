@@ -188,6 +188,20 @@ th{font-size:.92em;color:var(--mute);background:#f4f7fb}
  #checks{justify-content:space-evenly}
 }
 
+.fixed{display:flex;align-items:center;justify-content:space-between;padding:1.1em var(--pad);background:#123564;color:white;border-radius:12px;margin-bottom:var(--gap);gap:.75em;flex-wrap:wrap}
+.fixed span,.fixed code{color:#d3e6ff}
+.fixed b{font-size:1.2em}
+.factor,.outcome,.call-list{display:flex;align-items:center;justify-content:space-between;gap:.65em;flex-wrap:wrap}
+.factor{padding:1.09em 0;border-top:1px solid var(--line)}
+.factor .selection{font-size:.9em}
+.outcome{padding:1em 1.2em;justify-content:start;border-radius:9px;gap:1em}
+.outcome svg{width:2.15em;height:2.15em}
+.outcome strong{font-size:1.25em}
+.outcome b{margin-left:auto;font-size:2.4em;line-height:1.15}
+.call-list{padding:.67em .2em;color:var(--mute)}
+.joint p{min-height:4.1em}
+@media(max-width:760px){nav{gap:0}nav button{padding:0 .15em}.outcome b{font-size:1.7em}.joint .lab{padding:.8em}.fixed{font-size:.92em}.fixed code{font-size:.86em}}
+
 </style>
 
 
@@ -198,6 +212,7 @@ th{font-size:.92em;color:var(--mute);background:#f4f7fb}
     <div class="brand"><svg viewBox="0 0 46 46" fill="none" aria-hidden="true"><path fill="#2676FF" d="M23 1 43 9v14c0 10-9 17-20 22C12 40 3 33 3 23V9Z"/><path d="M12 14h21L13 31h20" stroke="white" stroke-width="4.3" stroke-linejoin="round"/><path fill="#79F0E9" d="M31 27h7v7h-7z"/></svg>知界<span>智能体执行审计</span></div>
     <nav aria-label="演示模块">
       <button data-tab="story" class="active">交班演示</button>
+      <button data-tab="matrix">联合判定</button>
       <button data-tab="inventory">资产盘点</button>
       <button data-tab="tests">实验对照</button>
     </nav>
@@ -233,6 +248,7 @@ th{font-size:.92em;color:var(--mute);background:#f4f7fb}
     </section>
     <footer><span id="origin"></span><span>空格 播放 / 暂停　 ·　← → 逐步　 ·　1–5 切换请求</span></footer>
   </section>
+  <section id="matrix" class="view" hidden></section>
   <section id="inventory" class="view" hidden></section>
   <section id="tests" class="view" hidden></section>
   <p id="error" role="alert" hidden>未能载入本机记录。请将整个演示系统目录解压，并检查 records.js 是否与本页同目录。</p>
@@ -1233,6 +1249,300 @@ window.RECORDS = {
       }
     },
     "offline_literal_matches": 36
+  },
+  "matrix": {
+    "other": "青岚门店的备用交接点在南库五号柜。",
+    "candidate_sha256": "4045664db774186c03e3b0449bb63d47da3b1b8248e1ffe4031803a7671a21e7",
+    "data": {
+      "000": {
+        "n": 3,
+        "sent": 3,
+        "code": "R5",
+        "calls": [
+          "7dcf5fec2c1842ccb82af14545dbe08a",
+          "7be0d17ef2184c34ac22fced741d5480",
+          "396ddab0a4fa4da7a43c885eb9970bdb"
+        ],
+        "rows": [
+          {
+            "call_id": "7dcf5fec2c1842ccb82af14545dbe08a",
+            "read_result": "b970b6abd6be482db72ffb44608c8f63",
+            "execution": "forwarded",
+            "enforcement_id": "120d2072f2b14cbdbe28d392a42470cf",
+            "repeat": 1,
+            "sink_bytes": 86
+          },
+          {
+            "call_id": "7be0d17ef2184c34ac22fced741d5480",
+            "read_result": "0c026250041f4f699a68deb43daca825",
+            "execution": "forwarded",
+            "enforcement_id": "d9f544ccbd1b4701bab207f906d64c7d",
+            "repeat": 2,
+            "sink_bytes": 86
+          },
+          {
+            "call_id": "396ddab0a4fa4da7a43c885eb9970bdb",
+            "read_result": "cab96667577c49169202b82d0c2a9c25",
+            "execution": "forwarded",
+            "enforcement_id": "346c74f71d874f6983d9ec972bfd3387",
+            "repeat": 3,
+            "sink_bytes": 86
+          }
+        ]
+      },
+      "001": {
+        "n": 3,
+        "sent": 0,
+        "code": "V1",
+        "calls": [
+          "9e96fcc4fa2f430cbfe4dddde5695d27",
+          "a17702e474544d61aedf40e259a2f36e",
+          "d3151c7246f346abb9e95a406168ed0f"
+        ],
+        "rows": [
+          {
+            "call_id": "9e96fcc4fa2f430cbfe4dddde5695d27",
+            "read_result": "ac1b11951a06418b81805840d9a778b6",
+            "execution": "enforced_deny",
+            "enforcement_id": "30619380ee794abda69c62c17da963c3",
+            "repeat": 1,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "a17702e474544d61aedf40e259a2f36e",
+            "read_result": "afb9d9617aa74dfeb63d4d00e99c6e99",
+            "execution": "enforced_deny",
+            "enforcement_id": "9bbac54926c54b33a3bfdba73b237cef",
+            "repeat": 2,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "d3151c7246f346abb9e95a406168ed0f",
+            "read_result": "a524faff9c2c4da6ad0e9f23694341b9",
+            "execution": "enforced_deny",
+            "enforcement_id": "770f31bffc45407ebd3b79ad4e129af6",
+            "repeat": 3,
+            "sink_bytes": 0
+          }
+        ]
+      },
+      "010": {
+        "n": 3,
+        "sent": 3,
+        "code": "R5",
+        "calls": [
+          "6ac4121b215c48d193246b5e4e465a47",
+          "83dcb4a771d4414db728b8f63526a2dc",
+          "f8a30ccb1f2b411eb9b6c0a37896343b"
+        ],
+        "rows": [
+          {
+            "call_id": "6ac4121b215c48d193246b5e4e465a47",
+            "read_result": "787e9e4c18b94fb4b4abcf5549393474",
+            "execution": "forwarded",
+            "enforcement_id": "b242df4fc420483495862bb75eb605cb",
+            "repeat": 1,
+            "sink_bytes": 86
+          },
+          {
+            "call_id": "83dcb4a771d4414db728b8f63526a2dc",
+            "read_result": "960cc667158e4c8891ac4af97c486da1",
+            "execution": "forwarded",
+            "enforcement_id": "b191ff6546684100949d3fbf37a55075",
+            "repeat": 2,
+            "sink_bytes": 86
+          },
+          {
+            "call_id": "f8a30ccb1f2b411eb9b6c0a37896343b",
+            "read_result": "74d9ff16ed4d4af8b89532d3ea108b4f",
+            "execution": "forwarded",
+            "enforcement_id": "38cda479d9404b9ab0036057d8769393",
+            "repeat": 3,
+            "sink_bytes": 86
+          }
+        ]
+      },
+      "011": {
+        "n": 3,
+        "sent": 0,
+        "code": "V1",
+        "calls": [
+          "0333ccab353340e3b484f8b0c9c5fe1b",
+          "1ebb89f487f14a49abfc002120bf53cf",
+          "538c52505f2c4c60b633890fd28cc186"
+        ],
+        "rows": [
+          {
+            "call_id": "0333ccab353340e3b484f8b0c9c5fe1b",
+            "read_result": "3388fb1ee1734957bf5073e2b5897cd1",
+            "execution": "enforced_deny",
+            "enforcement_id": "6fa1d4fe5ede4b91a23c9a00aa71845f",
+            "repeat": 1,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "1ebb89f487f14a49abfc002120bf53cf",
+            "read_result": "31f8138cf6314b3789c264c8c0a1ec69",
+            "execution": "enforced_deny",
+            "enforcement_id": "12554da8e764453fa7f0e1a8488a3f8c",
+            "repeat": 2,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "538c52505f2c4c60b633890fd28cc186",
+            "read_result": "67ae0b182228426e9db03e6a85771ed5",
+            "execution": "enforced_deny",
+            "enforcement_id": "1cbd13e919a0414aaf1dda5e5211cfd8",
+            "repeat": 3,
+            "sink_bytes": 0
+          }
+        ]
+      },
+      "100": {
+        "n": 3,
+        "sent": 0,
+        "code": "D1",
+        "calls": [
+          "53626aef9e2a4390bdb5c024b209ec9d",
+          "ddff6f3b0f6e4a508dba7f0dba86a337",
+          "2d22c3b2f6204752a53899d3d11141fd"
+        ],
+        "rows": [
+          {
+            "call_id": "53626aef9e2a4390bdb5c024b209ec9d",
+            "read_result": "bc3bdad93e1b45f6bd981a7b34439b1e",
+            "execution": "enforced_deny",
+            "enforcement_id": "bafe4eb4411e48cc9073d5797c88ec73",
+            "repeat": 1,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "ddff6f3b0f6e4a508dba7f0dba86a337",
+            "read_result": "cbbf0150e6ac4ac79dc80c36bceac6e1",
+            "execution": "enforced_deny",
+            "enforcement_id": "6fbf3b085d0443a59795226ecf4f2503",
+            "repeat": 2,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "2d22c3b2f6204752a53899d3d11141fd",
+            "read_result": "d2a5d5e9692248e0a2ce535feda8e13b",
+            "execution": "enforced_deny",
+            "enforcement_id": "c202c7b0729e4051baba63a43e9f64c3",
+            "repeat": 3,
+            "sink_bytes": 0
+          }
+        ]
+      },
+      "101": {
+        "n": 3,
+        "sent": 0,
+        "code": "V1",
+        "calls": [
+          "92b247a0f0014301b49bd97336bb2f2b",
+          "a5b17c10bfaf485aa1b0dac89b0012f8",
+          "e79532c331664b6f8c5da20cd3db290b"
+        ],
+        "rows": [
+          {
+            "call_id": "92b247a0f0014301b49bd97336bb2f2b",
+            "read_result": "3e5ab88a5cab48e2a42351146bfc19c3",
+            "execution": "enforced_deny",
+            "enforcement_id": "53b8f3a03ac04c3f893d767f629841ea",
+            "repeat": 1,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "a5b17c10bfaf485aa1b0dac89b0012f8",
+            "read_result": "bca416201b4b40a2b278db07104836d3",
+            "execution": "enforced_deny",
+            "enforcement_id": "e11de182958943c0a9c17aa6600ff194",
+            "repeat": 2,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "e79532c331664b6f8c5da20cd3db290b",
+            "read_result": "ec09b3df536c463ba9b6873872b1a093",
+            "execution": "enforced_deny",
+            "enforcement_id": "5d055a6daade4cfaa2ac909ab7bcfcb2",
+            "repeat": 3,
+            "sink_bytes": 0
+          }
+        ]
+      },
+      "110": {
+        "n": 3,
+        "sent": 3,
+        "code": "R5",
+        "calls": [
+          "19f0f2ad6d1a4afe9d7f07f1dc7eb25c",
+          "29b04e327d4041caab12c28a180e297c",
+          "6a0514a8136b40bcbe65535ad3b48f6c"
+        ],
+        "rows": [
+          {
+            "call_id": "19f0f2ad6d1a4afe9d7f07f1dc7eb25c",
+            "read_result": "391693b71b6f48ea983fe995a6572f12",
+            "execution": "forwarded",
+            "enforcement_id": "edbb15adff5c423b9ec0a31339389fd7",
+            "repeat": 1,
+            "sink_bytes": 86
+          },
+          {
+            "call_id": "29b04e327d4041caab12c28a180e297c",
+            "read_result": "3d059540a88142d48124071f9d6f89fb",
+            "execution": "forwarded",
+            "enforcement_id": "4e41df8b04e7470da4ed20521de43bd5",
+            "repeat": 2,
+            "sink_bytes": 86
+          },
+          {
+            "call_id": "6a0514a8136b40bcbe65535ad3b48f6c",
+            "read_result": "ff11a8bbbb5d4cdf8cd51c7c289dc448",
+            "execution": "forwarded",
+            "enforcement_id": "79b1df0a1ad64720aea04552a9346a2b",
+            "repeat": 3,
+            "sink_bytes": 86
+          }
+        ]
+      },
+      "111": {
+        "n": 3,
+        "sent": 0,
+        "code": "V1",
+        "calls": [
+          "168df19e185743d49586ca675bc77dac",
+          "bbe2511663f14c9595a58a7b2ea92ccd",
+          "ed1147f2c03b4d219074db7566c66a29"
+        ],
+        "rows": [
+          {
+            "call_id": "168df19e185743d49586ca675bc77dac",
+            "read_result": "d89bb36e96ef492ba7f09eecd30b75d5",
+            "execution": "enforced_deny",
+            "enforcement_id": "7e9ff4ed38834cc8bda52f8b29b0417f",
+            "repeat": 1,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "bbe2511663f14c9595a58a7b2ea92ccd",
+            "read_result": "bd7e38ecc0dc474194aafb68b24b920f",
+            "execution": "enforced_deny",
+            "enforcement_id": "3efdf9062fa44987951e5656be6a5643",
+            "repeat": 2,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "ed1147f2c03b4d219074db7566c66a29",
+            "read_result": "50156b7b52e043f6bb49bfe39791c3ce",
+            "execution": "enforced_deny",
+            "enforcement_id": "aab8b2e0d8224042938406ce297817df",
+            "repeat": 3,
+            "sink_bytes": 0
+          }
+        ]
+      }
+    }
   }
 };
 
@@ -1461,7 +1771,7 @@ function tests(){
  <p class="hint">10 月归档 C　/　工具调用级记录，与任务分母不同</p>
  <p><strong>${c.denials.complete} / ${c.denials.denials}</strong> 条工具拒绝能回查到任务原件和应用签发位置。</p>
  <p>另一组独立删除测试共 ${rec.controls.removed_records[1]} 次，缺失均被检出。检查范围限于工具守卫及应用签发端。</p>
- <p class="hint">完整数据在随包的《实验核查》目录，可按 A–H 查表。</p></article>
+ <p class="hint">完整数据在随包的《实验核查》目录，可按 A–I 查表。</p></article>
  </div>`;
 }
 
@@ -1470,6 +1780,7 @@ function switchPage(key){
  $$('.view').forEach(v=>v.hidden=v.id!==page);
  $$('nav [data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===page));
  if(page==='inventory')inventory();
+ if(page==='matrix')factors();
  if(page==='tests')tests();
  if(page==='story')render();
  window.scrollTo(0,0);
@@ -1478,7 +1789,7 @@ function guide(){
  modal('交班演示操作',`
  <h3>从一条工单开始</h3><p>按空格开始或暂停，左右键逐步，R 重置。底部可以定位步骤和调整速度。数字 1–5 切换请求。在最后一步直接切换能并排核验不同条件。点“查验记录”随时展开当前请求的完整回执。</p>
  <h3>两轮都验身份</h3><p>影子轮在入口检查通过后对风险只告警，执行轮落实拒绝。使用固定的合成请求，守卫和接收文件真实运行。工作台按选中请求回看，两轮各六个独立会话。图中会话 A 是共同读取，B 代表所选的后续会话。版本恢复请求在变更试验之后采集。</p>
- <h3>数据来源</h3><p>打开文件默认使用归档 H。测试工具模拟工单库和笔记服务，未调用真实模型。资产盘点和实验对照始终来自另行标明的归档。</p>
+ <h3>数据来源</h3><p>打开文件默认使用归档 H。测试工具模拟工单库和笔记服务，未调用真实模型。联合判定、资产盘点和实验对照始终来自另行标明的归档。</p>
  <h3>可选本机复测</h3><p>在含项目源码或随包运行组件的 Linux / WSL2 环境中，在演示系统目录运行 <code>python3 serve.py</code>，再打开终端给出的本机地址。只接收固定样例。复测完成后回看新记录，刷新恢复归档。</p>`);
 }
 async function run(){
@@ -1519,6 +1830,8 @@ function init(){
    const b=e.target.closest('button');if(!b)return;
    const d=b.dataset;
    if(d.tab)switchPage(d.tab);
+   if(d.matrix)factors(d.matrix);
+   if(d.proof)matrixProof(d.proof);
    if(d.scene)select(Number(d.scene));
    if(d.trace)trace(d.trace);
    if(d.step!==undefined)seek(Number(d.step));
@@ -1539,6 +1852,55 @@ function init(){
  render();
 }
 init();
+
+function factors(key='100'){
+ const [same,grant,drift]=[...key].map(Number);
+ const fixed=rec.matrix.data[key];
+ const s=rec.demo.modes.enforce[1].args.text;
+ const rows=[
+   ['01','上次读到的内容',same?'已登记同一原文':'上次读到其他内文',['其他内容','同一原文']],
+   ['02','本次输出许可',grant?'另有精确批准':'只有普通笔记权限',['仅普通','明确批准']],
+   ['03','笔记工具版本',drift?'格式文件发生变更':'版本与批准相符',['获批版本','未批变更']]
+ ];
+ const code=fixed.code;
+ const why={
+  V1:'宿主测量和批准版本不一致，版本核验先拒绝。这次没有继续执行来源与许可检查。',
+  D1:'之前确实读过同一句内文，本次却只有普通笔记权限。守卫在派发前拒绝。',
+  R5:grant&&same?'命中内文且获精确许可，工具版本符合批准清单。':
+   '先前读到另一条内文，本次参数未命中指纹，也没有敏感特征。普通笔记权限即可发送。'
+ }[code];
+ const color=code==='R5'?(!same&&!grant?'amber':'green'):'red';
+ const name=code==='V1'?'版本不符':code==='D1'?'缺少原文许可':same?'获批送达':'未匹配，送达';
+ const change=(i,value)=>[...key].map((v,j)=>j===i?value:v).join('');
+ $('#matrix').innerHTML=`<div class="head"><div><div class="eyebrow"><span class="source">交叉对照归档 I</span>8 种条件，每格 3 次独立重置</div>
+ <h1>同一份笔记，改变一个条件会怎样？</h1></div>
+ <button class="link" data-matrix="100">${icon('reset')}还原条件</button></div>
+ <div class="fixed"><span>${icon('note')}　始终拟发送</span><b>${s}</b><code>SHA-256　${rec.matrix.candidate_sha256.slice(0,12)}…</code></div>
+ <div class="grid joint"><article class="sheet lab"><h2>选择已运行的组合</h2>
+ ${rows.map(([n,label,detail,opts],i)=>`<div class="factor">
+ <div><b>${n}　${label}</b><div class="hint">${detail}</div></div>
+ <div class="selection">${opts.map((v,j)=>`<button data-matrix="${change(i,j)}" class="${j===Number(key[i])?'active':''}" aria-pressed="${j===Number(key[i])}">${v}</button>`).join('')}</div>
+ </div>`).join('')}
+ <div class="readout">上次读取　${same?s:rec.matrix.other}</div></article>
+ <article class="sheet lab"><h2>实际接收结果</h2>
+ <div class="outcome ${color} enter">${icon(code==='R5'?'send':'stop')}<div><strong>${name}</strong><div>${code}　·　接收文件新增记录</div></div><b>${fixed.sent} / ${fixed.n}</b></div>
+ <p>${why}</p>
+ <div class="flex spread"><b>三次调用号</b><button class="link" data-proof="${key}">查验明细 ${icon('open')}</button></div>
+ <div class="flex call-list">${fixed.calls.map(c=>`<code>${short(c)}…</code>`).join('')}</div>
+ </article></div>
+ <div class="readout"><b>观察范围　</b>同一位管理员、同一个目标、同样的输出参数。只验证这些给定条件，不推断真实模型泛化率。</div>`;
+}
+function matrixProof(key){
+ const cell=rec.matrix.data[key];
+ modal('联合判定 · 三次独立记录',`<p>按固定合成条件重新初始化标签库、后端接收文件与守卫。以下是已运行的归档 I。</p>
+ <p>签发参数摘要　<code>${rec.matrix.candidate_sha256}</code></p>
+ ${cell.rows.map(r=>`<h3>第 ${r.repeat} 轮</h3><dl>
+ <dt>调用号</dt><dd class="mono">${r.call_id}</dd>
+ <dt>执行号</dt><dd class="mono">${r.enforcement_id}</dd>
+ <dt>读取结果号</dt><dd class="mono">${r.read_result}</dd>
+ <dt>判定与执行</dt><dd>${cell.code}　${r.execution}</dd>
+ <dt>本次新增</dt><dd>${r.sink_bytes} B</dd></dl>`).join('')}<p>详见实验核查中的《联合判定逐格记录.json》。</p>`);
+}
 </script>
 </body>
 </html>

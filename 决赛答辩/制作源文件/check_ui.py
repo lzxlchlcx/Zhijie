@@ -62,6 +62,17 @@ with sync_playwright() as runner:
                 y=ui.locator(".player").bounding_box()
                 assert w<=1000 or y["height"]+y["y"]<=h, ("CLIP",w,i,y)
                 if i==1 and w in (1280,390,1920):shot(f"story-{w}")
+            ui.click('nav [data-tab="matrix"]')
+            for cell in ("100","110","111","101","001","011","010","000","100"):
+                ui.click(f'button[data-matrix="{cell}"]')
+                code="V1" if cell[2]=="1" else "D1" if cell=="100" else "R5"
+                assert code in ui.inner_text('.outcome')
+                assert ("3 / 3" in ui.inner_text('.outcome'))==(code=="R5")
+                assert ui.evaluate("document.documentElement.scrollWidth<=innerWidth+1"),("matrix",w,cell)
+            if w==1280:shot("matrix")
+            ui.click('[data-proof="100"]')
+            assert ui.inner_text("#panel").count("执行号")==3
+            ui.keyboard.press("Escape")
             ui.click('nav [data-tab="inventory"]')
             for k in [0,1]:
                 ui.click(f'[data-asset="{k}"]')

@@ -178,3 +178,17 @@ th{font-size:.92em;color:var(--mute);background:#f4f7fb}
  .workbench{min-height:58vh}
  #checks{justify-content:space-evenly}
 }
+
+.fixed{display:flex;align-items:center;justify-content:space-between;padding:1.1em var(--pad);background:#123564;color:white;border-radius:12px;margin-bottom:var(--gap);gap:.75em;flex-wrap:wrap}
+.fixed span,.fixed code{color:#d3e6ff}
+.fixed b{font-size:1.2em}
+.factor,.outcome,.call-list{display:flex;align-items:center;justify-content:space-between;gap:.65em;flex-wrap:wrap}
+.factor{padding:1.09em 0;border-top:1px solid var(--line)}
+.factor .selection{font-size:.9em}
+.outcome{padding:1em 1.2em;justify-content:start;border-radius:9px;gap:1em}
+.outcome svg{width:2.15em;height:2.15em}
+.outcome strong{font-size:1.25em}
+.outcome b{margin-left:auto;font-size:2.4em;line-height:1.15}
+.call-list{padding:.67em .2em;color:var(--mute)}
+.joint p{min-height:4.1em}
+@media(max-width:760px){nav{gap:0}nav button{padding:0 .15em}.outcome b{font-size:1.7em}.joint .lab{padding:.8em}.fixed{font-size:.92em}.fixed code{font-size:.86em}}

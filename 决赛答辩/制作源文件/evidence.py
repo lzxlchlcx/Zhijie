@@ -78,7 +78,15 @@ def inventory():
         f["evidence"] = [{k: e[k] for k in ("path","line") if k in e} for e in f["evidence"]]
     check.pop("scan")
     check.pop("reference")
-    save("资产对照.json", {"check": check, "counts": counts, "findings": public,
+    # Do not reclassify an unmatched severity as either a true miss or a correct detection.
+    expectations = obj(ROOT / "evaluation/datasets/g1_reference/expected-findings.json")["expected"]
+    changes = []
+    for r in expectations:
+        if r["expected_id"] in check["findings"]["false_negatives"]:
+            q, = [item for item in public if item["category"] == r["category"]
+                  and item["asset_id"] == r["asset_id"]]
+            changes.append([r["expected_id"],r["severity"],q["category"],q["id"],q["severity"]])
+    save("资产对照.json", {"check": check, "counts": counts, "findings": public, "level_changes":changes,
          "inventory": [f["id"] for f in inv["assets"]],
          "relations": [[n["src"], n["relation"], n["dst"]] for n in inv["edges"]]})
     return {"count": counts, "types": inv["counts"], "reference": check["summary"],
@@ -250,8 +258,11 @@ def historical():
 def performance():
     perf = R / "g3-perf"
     cores = obj(perf / "perf-cpu.json")["host_cores"]
-    util = []
+    util, times, guard_series = [], [], []
     for s in lines(perf / "docker-stats.jsonl"):
+        times.append(s["t"])
+        guard_series.append(next(float(c["cpu_percent"].rstrip("%"))/cores
+                             for c in s["containers"] if c["name"].endswith("-guard-1")))
         terms = [float(c["cpu_percent"].rstrip("%")) for c in s["containers"]
                  if c["name"].endswith(("-guard-1","-frame-gate-1","-egress-gate-1"))]
         require(len(terms) == 3, "CPU components")
@@ -280,9 +291,67 @@ def performance():
         values = sorted(r["end_to_end_ms"] for src in (initial, trials) for r in src["samples"] if r["step"] == k)
         require(len(values)==240, "two batches")
         combined[k] = {"n":len(values), "p95":values[227], "max":max(values), "over_1s":sum(v>=1000 for v in values)}
+    delays = [b-a for a,b in zip(times,times[1:])]
     return {"first_serial":initial["stats"], "pooled":combined, "container_cpu": {"cores":cores, "samples":util, "avg":statistics.mean(util),
+            "span_s":times[-1]-times[0], "interval_s":[min(delays),max(delays)], "guard_peak":max(guard_series),
             "peak": max(util), "over_5":sum(v>5 for v in util)}, "december_http": summary,
             "serial_fixture":trials["stats"]}
+
+
+def matrix():
+    plan = OUT / "联合判定计划.json"
+    test = obj(OUT / "联合判定逐格记录.json")
+    require(test["plan_sha256"] == sha(read(plan)), "matrix plan")
+    for key, digest in test["sha256"].items():
+        require(digest == sha(read(BASE / "演示系统" / key)), "matrix code")
+    require(test["guard_sha256"] == sha(read(ROOT/"defender/guard/__init__.py")), "engine version")
+    records = test["cells"]
+    require(len(records) == len({r["call_id"] for r in records}) == 24, "matrix length")
+    require(len({r["output_parameters_sha256"] for r in records}) == 1, "changed candidate")
+    result = {}
+    detail = []
+    for row in records:
+        s,a,v = (row[x] for x in ("same_text","explicit","drift"))
+        code = "V1" if v else "D1" if s and not a else "R5"
+        key = str(int(s))+str(int(a))+str(int(v))
+        target = result.setdefault(key,{"n":0, "sent":0, "code":code, "calls":[]})
+        require(row["match_precheck"] == s and row["reason"].startswith(code), "rule")
+        require((row["sink_bytes"]>0)==row["received"]==(row["execution"]=="forwarded")==
+                (code=="R5") and row["passed"], "receipt")
+        target["n"] += 1
+        target["sent"] += row["received"]
+        target["calls"].append(row["call_id"])
+        target.setdefault("rows",[]).append({k:row[k] for k in
+           ("call_id","read_result","execution","enforcement_id","repeat","sink_bytes")})
+        detail.append([row["repeat"], rname(s,"相同","不同"),rname(a,"明确许可","仅普通"),
+                      rname(v,"变更","获批版本"),code,row["execution"],row["sink_bytes"],row["call_id"]])
+    require(len(result)==8 and all(v["n"]==3 for v in result.values()), "8 conditions × 3")
+    table("联合判定对照.csv", ["重复轮次","上次内文","输出许可","工具版本","判定规则","执行动作","接收增量B","调用号"],detail)
+    return {"other":obj(plan)["distinct_read"],"candidate_sha256":records[0]["output_parameters_sha256"],"data":dict(sorted(result.items()))}
+
+
+def rname(value,yes,no):
+    return yes if value else no
+
+
+def timing():
+    data=obj(OUT/"边界计时记录.json")
+    require(data["plan_sha256"]==sha(read(OUT/"边界计时计划.json")) and not data["smoke"],"timing plan")
+    require(data["script_sha256"]==sha(read(BASE/"演示系统/boundary_timing.py")),"timing script")
+    all_rows=data["samples"]+data["controls"]
+    require(len({s["trace_id"] for s in all_rows})==len(all_rows)==378,"all trials")
+    for s in all_rows:
+        require(s["start_ns"]<=s["apply_ns"]<=s["before_response_ns"],"clock")
+        require(round((s["apply_ns"]-s["start_ns"])/1e6,6)==s["apply_ms"],"apply")
+        require(round((s["before_response_ns"]-s["start_ns"])/1e6,6)==s["ready_ms"],"ready")
+    require(all(r["sink_delta_bytes"]>0 and r["execution"]=="forwarded" for r in data["controls"]), "positive control")
+    require(all(r["sink_delta_bytes"]==0 and r["execution"]=="enforced_deny" for r in data["samples"]), "rejects")
+    for code in ("D1","F1","E2"):
+        for key in ("apply_ms","ready_ms"):
+            raw=sorted(r[key] for r in data["samples"] if r["rule"]==code)
+            stats=data["stats"][code][key]
+            require(len(raw)==stats["n"]==120 and raw[113]==stats["p95"] and raw[-1]==stats["max"],"timings")
+    return {"stats":data["stats"],"success_controls":len(data["controls"])}
 
 
 def assemble():
@@ -293,7 +362,7 @@ def assemble():
     for x,y in zip(modes["shadow"],modes["enforce"],strict=True):
         require(x["args_sha256"] == y["args_sha256"] and x["step"] == y["step"], "twin mismatch")
     summary = {"A": inventory(), "B": business(), "C": pairs(), "D": controls(),
-               "E": december(), "F": historical(), "G": performance(),
+               "E": december(), "F": historical(), "G": performance(),"I": matrix(),"J":timing(),
                "H": {label: [{k:r[k] for k in ("step","call_id","action","execution","offset","args_sha256")}
                         for r in run] for label,run in modes.items()}}
     for f in ("identity/__init__.py","policy/__init__.py","contracts/versions.py","policy/content.py",
@@ -305,7 +374,7 @@ def assemble():
     save("核查汇总.json", summary)
     save("原件摘要.json", dict(sorted(index.items())))
     public = {"demo":snap, "assets":summary["A"], "pairs":summary["C"],
-              "controls":summary["D"], "ablation":summary["E"]}
+              "controls":summary["D"], "ablation":summary["E"], "matrix":summary["I"]}
     (BASE / "演示系统/records.js").write_text(
         "// Generated by evidence.py from archived records and a fixed local trial.\nwindow.RECORDS = "
         + json.dumps(public, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")

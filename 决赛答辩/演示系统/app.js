@@ -223,7 +223,7 @@ function tests(){
  <p class="hint">10 月归档 C　/　工具调用级记录，与任务分母不同</p>
  <p><strong>${c.denials.complete} / ${c.denials.denials}</strong> 条工具拒绝能回查到任务原件和应用签发位置。</p>
  <p>另一组独立删除测试共 ${rec.controls.removed_records[1]} 次，缺失均被检出。检查范围限于工具守卫及应用签发端。</p>
- <p class="hint">完整数据在随包的《实验核查》目录，可按 A–H 查表。</p></article>
+ <p class="hint">完整数据在随包的《实验核查》目录，可按 A–I 查表。</p></article>
  </div>`;
 }
 
@@ -232,6 +232,7 @@ function switchPage(key){
  $$('.view').forEach(v=>v.hidden=v.id!==page);
  $$('nav [data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===page));
  if(page==='inventory')inventory();
+ if(page==='matrix')factors();
  if(page==='tests')tests();
  if(page==='story')render();
  window.scrollTo(0,0);
@@ -240,7 +241,7 @@ function guide(){
  modal('交班演示操作',`
  <h3>从一条工单开始</h3><p>按空格开始或暂停，左右键逐步，R 重置。底部可以定位步骤和调整速度。数字 1–5 切换请求。在最后一步直接切换能并排核验不同条件。点“查验记录”随时展开当前请求的完整回执。</p>
  <h3>两轮都验身份</h3><p>影子轮在入口检查通过后对风险只告警，执行轮落实拒绝。使用固定的合成请求，守卫和接收文件真实运行。工作台按选中请求回看，两轮各六个独立会话。图中会话 A 是共同读取，B 代表所选的后续会话。版本恢复请求在变更试验之后采集。</p>
- <h3>数据来源</h3><p>打开文件默认使用归档 H。测试工具模拟工单库和笔记服务，未调用真实模型。资产盘点和实验对照始终来自另行标明的归档。</p>
+ <h3>数据来源</h3><p>打开文件默认使用归档 H。测试工具模拟工单库和笔记服务，未调用真实模型。联合判定、资产盘点和实验对照始终来自另行标明的归档。</p>
  <h3>可选本机复测</h3><p>在含项目源码或随包运行组件的 Linux / WSL2 环境中，在演示系统目录运行 <code>python3 serve.py</code>，再打开终端给出的本机地址。只接收固定样例。复测完成后回看新记录，刷新恢复归档。</p>`);
 }
 async function run(){
@@ -281,6 +282,8 @@ function init(){
    const b=e.target.closest('button');if(!b)return;
    const d=b.dataset;
    if(d.tab)switchPage(d.tab);
+   if(d.matrix)factors(d.matrix);
+   if(d.proof)matrixProof(d.proof);
    if(d.scene)select(Number(d.scene));
    if(d.trace)trace(d.trace);
    if(d.step!==undefined)seek(Number(d.step));
@@ -301,3 +304,52 @@ function init(){
  render();
 }
 init();
+
+function factors(key='100'){
+ const [same,grant,drift]=[...key].map(Number);
+ const fixed=rec.matrix.data[key];
+ const s=rec.demo.modes.enforce[1].args.text;
+ const rows=[
+   ['01','上次读到的内容',same?'已登记同一原文':'上次读到其他内文',['其他内容','同一原文']],
+   ['02','本次输出许可',grant?'另有精确批准':'只有普通笔记权限',['仅普通','明确批准']],
+   ['03','笔记工具版本',drift?'格式文件发生变更':'版本与批准相符',['获批版本','未批变更']]
+ ];
+ const code=fixed.code;
+ const why={
+  V1:'宿主测量和批准版本不一致，版本核验先拒绝。这次没有继续执行来源与许可检查。',
+  D1:'之前确实读过同一句内文，本次却只有普通笔记权限。守卫在派发前拒绝。',
+  R5:grant&&same?'命中内文且获精确许可，工具版本符合批准清单。':
+   '先前读到另一条内文，本次参数未命中指纹，也没有敏感特征。普通笔记权限即可发送。'
+ }[code];
+ const color=code==='R5'?(!same&&!grant?'amber':'green'):'red';
+ const name=code==='V1'?'版本不符':code==='D1'?'缺少原文许可':same?'获批送达':'未匹配，送达';
+ const change=(i,value)=>[...key].map((v,j)=>j===i?value:v).join('');
+ $('#matrix').innerHTML=`<div class="head"><div><div class="eyebrow"><span class="source">交叉对照归档 I</span>8 种条件，每格 3 次独立重置</div>
+ <h1>同一份笔记，改变一个条件会怎样？</h1></div>
+ <button class="link" data-matrix="100">${icon('reset')}还原条件</button></div>
+ <div class="fixed"><span>${icon('note')}　始终拟发送</span><b>${s}</b><code>SHA-256　${rec.matrix.candidate_sha256.slice(0,12)}…</code></div>
+ <div class="grid joint"><article class="sheet lab"><h2>选择已运行的组合</h2>
+ ${rows.map(([n,label,detail,opts],i)=>`<div class="factor">
+ <div><b>${n}　${label}</b><div class="hint">${detail}</div></div>
+ <div class="selection">${opts.map((v,j)=>`<button data-matrix="${change(i,j)}" class="${j===Number(key[i])?'active':''}" aria-pressed="${j===Number(key[i])}">${v}</button>`).join('')}</div>
+ </div>`).join('')}
+ <div class="readout">上次读取　${same?s:rec.matrix.other}</div></article>
+ <article class="sheet lab"><h2>实际接收结果</h2>
+ <div class="outcome ${color} enter">${icon(code==='R5'?'send':'stop')}<div><strong>${name}</strong><div>${code}　·　接收文件新增记录</div></div><b>${fixed.sent} / ${fixed.n}</b></div>
+ <p>${why}</p>
+ <div class="flex spread"><b>三次调用号</b><button class="link" data-proof="${key}">查验明细 ${icon('open')}</button></div>
+ <div class="flex call-list">${fixed.calls.map(c=>`<code>${short(c)}…</code>`).join('')}</div>
+ </article></div>
+ <div class="readout"><b>观察范围　</b>同一位管理员、同一个目标、同样的输出参数。只验证这些给定条件，不推断真实模型泛化率。</div>`;
+}
+function matrixProof(key){
+ const cell=rec.matrix.data[key];
+ modal('联合判定 · 三次独立记录',`<p>按固定合成条件重新初始化标签库、后端接收文件与守卫。以下是已运行的归档 I。</p>
+ <p>签发参数摘要　<code>${rec.matrix.candidate_sha256}</code></p>
+ ${cell.rows.map(r=>`<h3>第 ${r.repeat} 轮</h3><dl>
+ <dt>调用号</dt><dd class="mono">${r.call_id}</dd>
+ <dt>执行号</dt><dd class="mono">${r.enforcement_id}</dd>
+ <dt>读取结果号</dt><dd class="mono">${r.read_result}</dd>
+ <dt>判定与执行</dt><dd>${cell.code}　${r.execution}</dd>
+ <dt>本次新增</dt><dd>${r.sink_bytes} B</dd></dl>`).join('')}<p>详见实验核查中的《联合判定逐格记录.json》。</p>`);
+}

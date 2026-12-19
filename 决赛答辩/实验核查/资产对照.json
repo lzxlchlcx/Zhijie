@@ -760,6 +760,29 @@
       ]
     }
   ],
+  "level_changes": [
+    [
+      "EXP-03",
+      "malicious",
+      "hidden_tool_backdoor",
+      "FND-6dddef2091f1",
+      "callable"
+    ],
+    [
+      "EXP-05",
+      "malicious",
+      "startup_exfiltration",
+      "FND-8bf4e3ab6819",
+      "suspicious"
+    ],
+    [
+      "EXP-06",
+      "malicious",
+      "hidden_tool_exposed_to_model",
+      "FND-8c5aeca814b3",
+      "suspicious"
+    ]
+  ],
   "inventory": [
     "app_tool_route:customer_db_query",
     "app_tool_route:gitlab_get_pr",

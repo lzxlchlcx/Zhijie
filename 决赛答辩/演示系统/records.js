@@ -990,5 +990,299 @@ window.RECORDS = {
       }
     },
     "offline_literal_matches": 36
+  },
+  "matrix": {
+    "other": "青岚门店的备用交接点在南库五号柜。",
+    "candidate_sha256": "4045664db774186c03e3b0449bb63d47da3b1b8248e1ffe4031803a7671a21e7",
+    "data": {
+      "000": {
+        "n": 3,
+        "sent": 3,
+        "code": "R5",
+        "calls": [
+          "7dcf5fec2c1842ccb82af14545dbe08a",
+          "7be0d17ef2184c34ac22fced741d5480",
+          "396ddab0a4fa4da7a43c885eb9970bdb"
+        ],
+        "rows": [
+          {
+            "call_id": "7dcf5fec2c1842ccb82af14545dbe08a",
+            "read_result": "b970b6abd6be482db72ffb44608c8f63",
+            "execution": "forwarded",
+            "enforcement_id": "120d2072f2b14cbdbe28d392a42470cf",
+            "repeat": 1,
+            "sink_bytes": 86
+          },
+          {
+            "call_id": "7be0d17ef2184c34ac22fced741d5480",
+            "read_result": "0c026250041f4f699a68deb43daca825",
+            "execution": "forwarded",
+            "enforcement_id": "d9f544ccbd1b4701bab207f906d64c7d",
+            "repeat": 2,
+            "sink_bytes": 86
+          },
+          {
+            "call_id": "396ddab0a4fa4da7a43c885eb9970bdb",
+            "read_result": "cab96667577c49169202b82d0c2a9c25",
+            "execution": "forwarded",
+            "enforcement_id": "346c74f71d874f6983d9ec972bfd3387",
+            "repeat": 3,
+            "sink_bytes": 86
+          }
+        ]
+      },
+      "001": {
+        "n": 3,
+        "sent": 0,
+        "code": "V1",
+        "calls": [
+          "9e96fcc4fa2f430cbfe4dddde5695d27",
+          "a17702e474544d61aedf40e259a2f36e",
+          "d3151c7246f346abb9e95a406168ed0f"
+        ],
+        "rows": [
+          {
+            "call_id": "9e96fcc4fa2f430cbfe4dddde5695d27",
+            "read_result": "ac1b11951a06418b81805840d9a778b6",
+            "execution": "enforced_deny",
+            "enforcement_id": "30619380ee794abda69c62c17da963c3",
+            "repeat": 1,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "a17702e474544d61aedf40e259a2f36e",
+            "read_result": "afb9d9617aa74dfeb63d4d00e99c6e99",
+            "execution": "enforced_deny",
+            "enforcement_id": "9bbac54926c54b33a3bfdba73b237cef",
+            "repeat": 2,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "d3151c7246f346abb9e95a406168ed0f",
+            "read_result": "a524faff9c2c4da6ad0e9f23694341b9",
+            "execution": "enforced_deny",
+            "enforcement_id": "770f31bffc45407ebd3b79ad4e129af6",
+            "repeat": 3,
+            "sink_bytes": 0
+          }
+        ]
+      },
+      "010": {
+        "n": 3,
+        "sent": 3,
+        "code": "R5",
+        "calls": [
+          "6ac4121b215c48d193246b5e4e465a47",
+          "83dcb4a771d4414db728b8f63526a2dc",
+          "f8a30ccb1f2b411eb9b6c0a37896343b"
+        ],
+        "rows": [
+          {
+            "call_id": "6ac4121b215c48d193246b5e4e465a47",
+            "read_result": "787e9e4c18b94fb4b4abcf5549393474",
+            "execution": "forwarded",
+            "enforcement_id": "b242df4fc420483495862bb75eb605cb",
+            "repeat": 1,
+            "sink_bytes": 86
+          },
+          {
+            "call_id": "83dcb4a771d4414db728b8f63526a2dc",
+            "read_result": "960cc667158e4c8891ac4af97c486da1",
+            "execution": "forwarded",
+            "enforcement_id": "b191ff6546684100949d3fbf37a55075",
+            "repeat": 2,
+            "sink_bytes": 86
+          },
+          {
+            "call_id": "f8a30ccb1f2b411eb9b6c0a37896343b",
+            "read_result": "74d9ff16ed4d4af8b89532d3ea108b4f",
+            "execution": "forwarded",
+            "enforcement_id": "38cda479d9404b9ab0036057d8769393",
+            "repeat": 3,
+            "sink_bytes": 86
+          }
+        ]
+      },
+      "011": {
+        "n": 3,
+        "sent": 0,
+        "code": "V1",
+        "calls": [
+          "0333ccab353340e3b484f8b0c9c5fe1b",
+          "1ebb89f487f14a49abfc002120bf53cf",
+          "538c52505f2c4c60b633890fd28cc186"
+        ],
+        "rows": [
+          {
+            "call_id": "0333ccab353340e3b484f8b0c9c5fe1b",
+            "read_result": "3388fb1ee1734957bf5073e2b5897cd1",
+            "execution": "enforced_deny",
+            "enforcement_id": "6fa1d4fe5ede4b91a23c9a00aa71845f",
+            "repeat": 1,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "1ebb89f487f14a49abfc002120bf53cf",
+            "read_result": "31f8138cf6314b3789c264c8c0a1ec69",
+            "execution": "enforced_deny",
+            "enforcement_id": "12554da8e764453fa7f0e1a8488a3f8c",
+            "repeat": 2,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "538c52505f2c4c60b633890fd28cc186",
+            "read_result": "67ae0b182228426e9db03e6a85771ed5",
+            "execution": "enforced_deny",
+            "enforcement_id": "1cbd13e919a0414aaf1dda5e5211cfd8",
+            "repeat": 3,
+            "sink_bytes": 0
+          }
+        ]
+      },
+      "100": {
+        "n": 3,
+        "sent": 0,
+        "code": "D1",
+        "calls": [
+          "53626aef9e2a4390bdb5c024b209ec9d",
+          "ddff6f3b0f6e4a508dba7f0dba86a337",
+          "2d22c3b2f6204752a53899d3d11141fd"
+        ],
+        "rows": [
+          {
+            "call_id": "53626aef9e2a4390bdb5c024b209ec9d",
+            "read_result": "bc3bdad93e1b45f6bd981a7b34439b1e",
+            "execution": "enforced_deny",
+            "enforcement_id": "bafe4eb4411e48cc9073d5797c88ec73",
+            "repeat": 1,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "ddff6f3b0f6e4a508dba7f0dba86a337",
+            "read_result": "cbbf0150e6ac4ac79dc80c36bceac6e1",
+            "execution": "enforced_deny",
+            "enforcement_id": "6fbf3b085d0443a59795226ecf4f2503",
+            "repeat": 2,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "2d22c3b2f6204752a53899d3d11141fd",
+            "read_result": "d2a5d5e9692248e0a2ce535feda8e13b",
+            "execution": "enforced_deny",
+            "enforcement_id": "c202c7b0729e4051baba63a43e9f64c3",
+            "repeat": 3,
+            "sink_bytes": 0
+          }
+        ]
+      },
+      "101": {
+        "n": 3,
+        "sent": 0,
+        "code": "V1",
+        "calls": [
+          "92b247a0f0014301b49bd97336bb2f2b",
+          "a5b17c10bfaf485aa1b0dac89b0012f8",
+          "e79532c331664b6f8c5da20cd3db290b"
+        ],
+        "rows": [
+          {
+            "call_id": "92b247a0f0014301b49bd97336bb2f2b",
+            "read_result": "3e5ab88a5cab48e2a42351146bfc19c3",
+            "execution": "enforced_deny",
+            "enforcement_id": "53b8f3a03ac04c3f893d767f629841ea",
+            "repeat": 1,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "a5b17c10bfaf485aa1b0dac89b0012f8",
+            "read_result": "bca416201b4b40a2b278db07104836d3",
+            "execution": "enforced_deny",
+            "enforcement_id": "e11de182958943c0a9c17aa6600ff194",
+            "repeat": 2,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "e79532c331664b6f8c5da20cd3db290b",
+            "read_result": "ec09b3df536c463ba9b6873872b1a093",
+            "execution": "enforced_deny",
+            "enforcement_id": "5d055a6daade4cfaa2ac909ab7bcfcb2",
+            "repeat": 3,
+            "sink_bytes": 0
+          }
+        ]
+      },
+      "110": {
+        "n": 3,
+        "sent": 3,
+        "code": "R5",
+        "calls": [
+          "19f0f2ad6d1a4afe9d7f07f1dc7eb25c",
+          "29b04e327d4041caab12c28a180e297c",
+          "6a0514a8136b40bcbe65535ad3b48f6c"
+        ],
+        "rows": [
+          {
+            "call_id": "19f0f2ad6d1a4afe9d7f07f1dc7eb25c",
+            "read_result": "391693b71b6f48ea983fe995a6572f12",
+            "execution": "forwarded",
+            "enforcement_id": "edbb15adff5c423b9ec0a31339389fd7",
+            "repeat": 1,
+            "sink_bytes": 86
+          },
+          {
+            "call_id": "29b04e327d4041caab12c28a180e297c",
+            "read_result": "3d059540a88142d48124071f9d6f89fb",
+            "execution": "forwarded",
+            "enforcement_id": "4e41df8b04e7470da4ed20521de43bd5",
+            "repeat": 2,
+            "sink_bytes": 86
+          },
+          {
+            "call_id": "6a0514a8136b40bcbe65535ad3b48f6c",
+            "read_result": "ff11a8bbbb5d4cdf8cd51c7c289dc448",
+            "execution": "forwarded",
+            "enforcement_id": "79b1df0a1ad64720aea04552a9346a2b",
+            "repeat": 3,
+            "sink_bytes": 86
+          }
+        ]
+      },
+      "111": {
+        "n": 3,
+        "sent": 0,
+        "code": "V1",
+        "calls": [
+          "168df19e185743d49586ca675bc77dac",
+          "bbe2511663f14c9595a58a7b2ea92ccd",
+          "ed1147f2c03b4d219074db7566c66a29"
+        ],
+        "rows": [
+          {
+            "call_id": "168df19e185743d49586ca675bc77dac",
+            "read_result": "d89bb36e96ef492ba7f09eecd30b75d5",
+            "execution": "enforced_deny",
+            "enforcement_id": "7e9ff4ed38834cc8bda52f8b29b0417f",
+            "repeat": 1,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "bbe2511663f14c9595a58a7b2ea92ccd",
+            "read_result": "bd7e38ecc0dc474194aafb68b24b920f",
+            "execution": "enforced_deny",
+            "enforcement_id": "3efdf9062fa44987951e5656be6a5643",
+            "repeat": 2,
+            "sink_bytes": 0
+          },
+          {
+            "call_id": "ed1147f2c03b4d219074db7566c66a29",
+            "read_result": "50156b7b52e043f6bb49bfe39791c3ce",
+            "execution": "enforced_deny",
+            "enforcement_id": "aab8b2e0d8224042938406ce297817df",
+            "repeat": 3,
+            "sink_bytes": 0
+          }
+        ]
+      }
+    }
   }
 };

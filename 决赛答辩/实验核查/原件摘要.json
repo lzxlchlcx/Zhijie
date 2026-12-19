@@ -48,5 +48,11 @@
   "决赛答辩/实验核查/交班回执.json": "27641867fa8516104343efa2c655be051ad6f9937ecd37e2d8acc044951d458c",
   "决赛答辩/实验核查/本机串行测量.json": "10996fefe0cc57d58ebed155af50b2312dbda0a5f9e945ffb04a078396486643",
   "决赛答辩/实验核查/本机首测.json": "2b32dcfe947cae5fc9808340d7beef9e1a3270623f498436c7a3f172f169ebf6",
+  "决赛答辩/实验核查/联合判定计划.json": "596ef2993a80fe0977f337f14eeb7ebde2b8e20425bd7ee248786a8c82731330",
+  "决赛答辩/实验核查/联合判定逐格记录.json": "83c5976ffccf38a4d65588031b7c98351bc05aa1904d8e04496d520d960702f4",
+  "决赛答辩/实验核查/边界计时计划.json": "c39cc268944d0c0ba0132a294d63e39c484137feb952db8e75166c38489bbc21",
+  "决赛答辩/实验核查/边界计时记录.json": "98d72c56d9f65e02feaad173d2336e93851fba74fe770285a2855482d4356eb0",
+  "决赛答辩/演示系统/boundary_timing.py": "ccdf141c1dc8a7387d05ba4656d07a196bf6d1d45525958051e12a4bc2b0d6a3",
+  "决赛答辩/演示系统/matrix.py": "ba7837a9a4ffb3389cec48a66c4d9cd2db28bcb65cabd598e7c52a2aae0d08ff",
   "决赛答辩/演示系统/trial.py": "52bec273fa7b3ef5c37e58f4c9f492506c7e29d12725b86d8ebb99e7a380d8c6"
 }
