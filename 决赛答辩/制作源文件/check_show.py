@@ -8,7 +8,6 @@ import hashlib
 import json
 import os
 from pathlib import Path
-import sys
 import time
 import uno
 import render
@@ -61,6 +60,11 @@ def play(args,desktop):
     report=dict(sha256=hashlib.sha256(src.read_bytes()).hexdigest(),viewer="LibreOffice Impress · Xvfb 1440×810",
                 method="Manual advance commands via XSlideShowController; visual change hashes cover the virtual test window only",
                 steps=[],success=False)
+    out=Path(args.output)
+    def checkpoint():
+        tmp=out.with_suffix(".partial.json")
+        tmp.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        tmp.replace(out)
     try:
         player.IsFullScreen=False
         player.IsAutomatic=False
@@ -75,6 +79,8 @@ def play(args,desktop):
         paced=os.getenv("ZJ_PACED")=="1"
         report["paced"]=paced
         report["human_narration"]=False
+        if paced and os.getenv("ZJ_TEST_LINKS")=="1":
+            raise ValueError("Use separate runs for real-time delivery and hyperlink checks")
         start=time.monotonic()
         for k,(i,j) in enumerate(expected):
             m=meta[i-1]
@@ -92,12 +98,18 @@ def play(args,desktop):
             if k:
                 assert digest!=report["steps"][-1]["pixels_sha256"],("unchanged display",i,j)
             report["steps"].append({"slide":actual,"build":j,"plan_s":target_time,"command_s":trigger,"pixels_sha256":digest})
+            checkpoint()
             if j==0:print("Slide",actual,flush=True)
         report["next_after_main"]=ctrl.getNextSlideIndex()
         if paced:time.sleep(max(0,start+870-time.monotonic()))
         report["main_end_s"]=round(time.monotonic()-start,3)
+        report["main_complete"]=len(report["steps"])==67
+        checkpoint()
         assert report["next_after_main"]==-1
         assert len({item["pixels_sha256"] for item in report["steps"]})==67
+        if paced:
+            assert 870<=report["main_end_s"]<872
+            assert max(abs(q["command_s"]-q["plan_s"]) for q in report["steps"])<2
         physical=ImageGrab.grab(xdisplay=os.environ["DISPLAY"])
         if physical.size!=(1440,810): raise ValueError("Use isolated Xvfb at 1440x810")
         if os.getenv("ZJ_TEST_LINKS")=="1":
@@ -105,7 +117,7 @@ def play(args,desktop):
             assert len(report["clicks"])==43
         report["success"]=len(report["steps"])==67
     finally:
-        Path(args.output).write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
+        checkpoint()
         if player.isRunning():player.end()
         doc.close(True)
 
