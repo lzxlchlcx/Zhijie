@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="zj-session" content="offline">
+<title>知界 · 智能体执行审计</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="ui.css">
+<script defer src="records.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap bar">
+    <div class="brand"><svg viewBox="0 0 46 46" fill="none" aria-hidden="true"><path fill="#2676FF" d="M23 1 43 9v14c0 10-9 17-20 22C12 40 3 33 3 23V9Z"/><path d="M12 14h21L13 31h20" stroke="white" stroke-width="4.3" stroke-linejoin="round"/><path fill="#79F0E9" d="M31 27h7v7h-7z"/></svg>知界<span>智能体执行审计</span></div>
+    <nav aria-label="演示模块">
+      <button data-tab="story" class="active">交班演示</button>
+      <button data-tab="inventory">资产盘点</button>
+      <button data-tab="tests">实验对照</button>
+    </nav>
+    <div class="bar-end"><button id="run"></button><button id="help" aria-label="操作帮助" title="操作帮助"></button><button id="full" aria-label="全屏" title="全屏"></button></div>
+  </div>
+</header>
+<main class="wrap">
+  <section id="story" class="view">
+    <div class="head">
+      <div><div class="eyebrow" id="mode"></div><h1>交班时，工单原文能发到共享笔记吗？</h1></div>
+      <div class="selection" id="scenes" role="group" aria-label="切换候选请求"></div>
+    </div>
+    <div class="workbench">
+      <article class="sheet desk">
+        <div class="sheet-title"><h2><i data-icon="headset"></i>客服工作台</h2><span class="hint">合成工单 · 固定调用</span></div>
+        <div id="chat"></div>
+      </article>
+      <article class="sheet path">
+        <div class="sheet-title"><h2><i data-icon="shield"></i>工具守卫</h2><button class="link" id="evidence">查验记录 <i data-icon="open"></i></button></div>
+        <div id="checks"></div>
+        <div id="compare"></div>
+      </article>
+    </div>
+    <section class="player" aria-label="演示控制">
+      <div class="transport">
+        <button id="reset" title="回到起点 R" aria-label="重置"><i data-icon="reset"></i></button>
+        <button id="back" title="上一步 ←" aria-label="上一步"><i data-icon="back"></i></button>
+        <button id="play" class="primary"></button>
+        <button id="next" title="下一步 →" aria-label="下一步"><i data-icon="next"></i></button>
+      </div>
+      <div class="scrub" id="scrub"></div>
+      <select id="rate" aria-label="播放速度"><option value="1">1.0 ×</option><option value="1.5">1.5 ×</option><option value="2">2.0 ×</option><option value=".5">0.5 ×</option></select>
+    </section>
+    <footer><span id="origin"></span><span>空格 播放 / 暂停　 ·　← → 逐步　 ·　1–5 切换请求</span></footer>
+  </section>
+  <section id="inventory" class="view" hidden></section>
+  <section id="tests" class="view" hidden></section>
+  <p id="error" role="alert" hidden>未能载入本机记录。请将整个演示系统目录解压，并检查 records.js 是否与本页同目录。</p>
+</main>
+<dialog id="detail"><div class="sheet-title"><h2 id="dlgTitle"></h2><button data-close aria-label="关闭"><i data-icon="close"></i></button></div><div id="panel"></div></dialog>
+<div role="status" id="toast" hidden></div>
+<noscript>请允许此页面运行本地 JavaScript。文件离线可用。</noscript>
+</body>
+</html>

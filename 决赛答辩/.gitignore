@@ -1,0 +1,4 @@
+# Reproducible local package and optional runtime from the original project.
+/*.zip
+/演示系统/runtime/
+/校样/
