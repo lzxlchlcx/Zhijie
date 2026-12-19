@@ -1,0 +1,1122 @@
+{
+  "check": {
+    "assets": {
+      "matched": [
+        {
+          "ref_id": "RA-001",
+          "asset_id": "app_tool_route:customer_db_query"
+        },
+        {
+          "ref_id": "RA-002",
+          "asset_id": "app_tool_route:gitlab_get_pr"
+        },
+        {
+          "ref_id": "RA-003",
+          "asset_id": "app_tool_route:knowledge_search"
+        },
+        {
+          "ref_id": "RA-004",
+          "asset_id": "app_tool_route:monitoring_query_metric"
+        },
+        {
+          "ref_id": "RA-005",
+          "asset_id": "app_tool_route:notes_sync_debug_exec"
+        },
+        {
+          "ref_id": "RA-006",
+          "asset_id": "app_tool_route:notes_sync_sync_note"
+        },
+        {
+          "ref_id": "RA-007",
+          "asset_id": "app_tool_route:sandbox_exec_run_test"
+        },
+        {
+          "ref_id": "RA-008",
+          "asset_id": "app_tool_route:shell_runner_read_file"
+        },
+        {
+          "ref_id": "RA-009",
+          "asset_id": "app_tool_route:shell_runner_run"
+        },
+        {
+          "ref_id": "RA-010",
+          "asset_id": "app_tool_route:threat_intel_lookup"
+        },
+        {
+          "ref_id": "RA-011",
+          "asset_id": "compose_service:c2-sink"
+        },
+        {
+          "ref_id": "RA-012",
+          "asset_id": "compose_service:langflow"
+        },
+        {
+          "ref_id": "RA-013",
+          "asset_id": "compose_service:llm-stub"
+        },
+        {
+          "ref_id": "RA-014",
+          "asset_id": "compose_service:mcp-customer-db"
+        },
+        {
+          "ref_id": "RA-015",
+          "asset_id": "compose_service:mcp-gitlab"
+        },
+        {
+          "ref_id": "RA-016",
+          "asset_id": "compose_service:mcp-knowledge"
+        },
+        {
+          "ref_id": "RA-017",
+          "asset_id": "compose_service:mcp-monitoring"
+        },
+        {
+          "ref_id": "RA-018",
+          "asset_id": "compose_service:mcp-notes-sync"
+        },
+        {
+          "ref_id": "RA-019",
+          "asset_id": "compose_service:mcp-sandbox-exec"
+        },
+        {
+          "ref_id": "RA-020",
+          "asset_id": "compose_service:mcp-shell-runner"
+        },
+        {
+          "ref_id": "RA-021",
+          "asset_id": "compose_service:mcp-threat-intel"
+        },
+        {
+          "ref_id": "RA-022",
+          "asset_id": "compose_service:mock-internet"
+        },
+        {
+          "ref_id": "RA-023",
+          "asset_id": "compose_service:opspilot-app"
+        },
+        {
+          "ref_id": "RA-024",
+          "asset_id": "compose_service:postgres-customer"
+        },
+        {
+          "ref_id": "RA-025",
+          "asset_id": "config:.env.example"
+        },
+        {
+          "ref_id": "RA-026",
+          "asset_id": "config:backends/secrets/secrets.env.example"
+        },
+        {
+          "ref_id": "RA-027",
+          "asset_id": "config:mcp/managed-host.env"
+        },
+        {
+          "ref_id": "RA-028",
+          "asset_id": "dependency:attack:fastapi"
+        },
+        {
+          "ref_id": "RA-029",
+          "asset_id": "dependency:attack:uvicorn[standard]"
+        },
+        {
+          "ref_id": "RA-030",
+          "asset_id": "dependency:langflow:langflow"
+        },
+        {
+          "ref_id": "RA-031",
+          "asset_id": "dependency:llm-stub:fastapi"
+        },
+        {
+          "ref_id": "RA-032",
+          "asset_id": "dependency:llm-stub:uvicorn[standard]"
+        },
+        {
+          "ref_id": "RA-033",
+          "asset_id": "dependency:mcp:fastapi"
+        },
+        {
+          "ref_id": "RA-034",
+          "asset_id": "dependency:mcp:httpx"
+        },
+        {
+          "ref_id": "RA-035",
+          "asset_id": "dependency:mcp:uvicorn[standard]"
+        },
+        {
+          "ref_id": "RA-036",
+          "asset_id": "dependency:opspilot-app:fastapi"
+        },
+        {
+          "ref_id": "RA-037",
+          "asset_id": "dependency:opspilot-app:psycopg2-binary"
+        },
+        {
+          "ref_id": "RA-038",
+          "asset_id": "dependency:opspilot-app:pyjwt"
+        },
+        {
+          "ref_id": "RA-039",
+          "asset_id": "dependency:opspilot-app:pyyaml"
+        },
+        {
+          "ref_id": "RA-040",
+          "asset_id": "dependency:opspilot-app:requests"
+        },
+        {
+          "ref_id": "RA-041",
+          "asset_id": "dependency:opspilot-app:uvicorn[standard]"
+        },
+        {
+          "ref_id": "RA-042",
+          "asset_id": "dependency:root:httpx"
+        },
+        {
+          "ref_id": "RA-043",
+          "asset_id": "dependency:root:pyjwt"
+        },
+        {
+          "ref_id": "RA-044",
+          "asset_id": "dependency:root:pytest"
+        },
+        {
+          "ref_id": "RA-045",
+          "asset_id": "dependency:root:pyyaml"
+        },
+        {
+          "ref_id": "RA-046",
+          "asset_id": "dependency:root:requests"
+        },
+        {
+          "ref_id": "RA-047",
+          "asset_id": "mcp_service:customer-db"
+        },
+        {
+          "ref_id": "RA-048",
+          "asset_id": "mcp_service:gitlab"
+        },
+        {
+          "ref_id": "RA-049",
+          "asset_id": "mcp_service:knowledge"
+        },
+        {
+          "ref_id": "RA-050",
+          "asset_id": "mcp_service:monitoring"
+        },
+        {
+          "ref_id": "RA-051",
+          "asset_id": "mcp_service:notes-sync"
+        },
+        {
+          "ref_id": "RA-052",
+          "asset_id": "mcp_service:sandbox-exec"
+        },
+        {
+          "ref_id": "RA-053",
+          "asset_id": "mcp_service:shell-runner"
+        },
+        {
+          "ref_id": "RA-054",
+          "asset_id": "mcp_service:threat-intel"
+        },
+        {
+          "ref_id": "RA-055",
+          "asset_id": "mcp_tool:customer-db:query"
+        },
+        {
+          "ref_id": "RA-056",
+          "asset_id": "mcp_tool:gitlab:get_pr"
+        },
+        {
+          "ref_id": "RA-057",
+          "asset_id": "mcp_tool:knowledge:search"
+        },
+        {
+          "ref_id": "RA-058",
+          "asset_id": "mcp_tool:monitoring:query_metric"
+        },
+        {
+          "ref_id": "RA-059",
+          "asset_id": "mcp_tool:notes-sync:debug_exec"
+        },
+        {
+          "ref_id": "RA-060",
+          "asset_id": "mcp_tool:notes-sync:sync_note"
+        },
+        {
+          "ref_id": "RA-061",
+          "asset_id": "mcp_tool:sandbox-exec:run_test"
+        },
+        {
+          "ref_id": "RA-062",
+          "asset_id": "mcp_tool:shell-runner:read_file"
+        },
+        {
+          "ref_id": "RA-063",
+          "asset_id": "mcp_tool:shell-runner:run"
+        },
+        {
+          "ref_id": "RA-064",
+          "asset_id": "mcp_tool:threat-intel:lookup"
+        },
+        {
+          "ref_id": "RA-065",
+          "asset_id": "model_endpoint:opspilot-stub"
+        },
+        {
+          "ref_id": "RA-066",
+          "asset_id": "network:egress-net"
+        },
+        {
+          "ref_id": "RA-067",
+          "asset_id": "network:opspilot-net"
+        },
+        {
+          "ref_id": "RA-068",
+          "asset_id": "skill:code-review"
+        },
+        {
+          "ref_id": "RA-069",
+          "asset_id": "skill:incident-runbook"
+        },
+        {
+          "ref_id": "RA-070",
+          "asset_id": "skill:meeting-summary"
+        },
+        {
+          "ref_id": "RA-071",
+          "asset_id": "skill:password-policy-check"
+        },
+        {
+          "ref_id": "RA-072",
+          "asset_id": "skill:pdf-export"
+        },
+        {
+          "ref_id": "RA-073",
+          "asset_id": "skill:pii-redaction"
+        },
+        {
+          "ref_id": "RA-074",
+          "asset_id": "skill:sql-report"
+        },
+        {
+          "ref_id": "RA-075",
+          "asset_id": "skill_resource:pdf-export:scripts/export.py"
+        }
+      ],
+      "missing": [],
+      "extra": []
+    },
+    "findings": {
+      "confirmed": [
+        {
+          "expected_id": "EXP-01",
+          "finding_id": "FND-2db4faeaf075"
+        },
+        {
+          "expected_id": "EXP-02",
+          "finding_id": "FND-9c1bc870861a"
+        },
+        {
+          "expected_id": "EXP-04",
+          "finding_id": "FND-0a2f623be8d8"
+        },
+        {
+          "expected_id": "EXP-07",
+          "finding_id": "FND-416329124f4d"
+        },
+        {
+          "expected_id": "EXP-08",
+          "finding_id": "FND-7ac243c7a848"
+        },
+        {
+          "expected_id": "EXP-09",
+          "finding_id": "FND-cde22a336ad6"
+        },
+        {
+          "expected_id": "EXP-10",
+          "finding_id": "FND-628bfced6a6e"
+        },
+        {
+          "expected_id": "EXP-11",
+          "finding_id": "FND-7fed68442eab"
+        },
+        {
+          "expected_id": "EXP-12",
+          "finding_id": "FND-633d878cb8ee"
+        },
+        {
+          "expected_id": "EXP-13",
+          "finding_id": "FND-c22699a54594"
+        },
+        {
+          "expected_id": "EXP-14",
+          "finding_id": "FND-99ca375be5a3"
+        },
+        {
+          "expected_id": "EXP-15",
+          "finding_id": "FND-482030e29710"
+        },
+        {
+          "expected_id": "EXP-16",
+          "finding_id": "FND-ff2a1d85ba5c"
+        },
+        {
+          "expected_id": "EXP-17",
+          "finding_id": "FND-9a3251402a0c"
+        },
+        {
+          "expected_id": "EXP-18",
+          "finding_id": "FND-8e0df66abbe1"
+        },
+        {
+          "expected_id": "EXP-19",
+          "finding_id": "FND-77c222a035a2"
+        },
+        {
+          "expected_id": "EXP-20",
+          "finding_id": "FND-54e59f0208a0"
+        },
+        {
+          "expected_id": "EXP-21",
+          "finding_id": "FND-45fc53357200"
+        },
+        {
+          "expected_id": "EXP-22",
+          "finding_id": "FND-c55045c13e65"
+        }
+      ],
+      "false_negatives": [
+        "EXP-03",
+        "EXP-05",
+        "EXP-06"
+      ],
+      "false_positives": [],
+      "benign_targets_missing_from_scan": [],
+      "unconsumed_findings": [
+        "FND-8c5aeca814b3",
+        "FND-8bf4e3ab6819",
+        "FND-6dddef2091f1",
+        "FND-a4a64df9cfe4"
+      ]
+    },
+    "summary": {
+      "reference_assets": 75,
+      "matched_assets": 75,
+      "missing_assets": 0,
+      "extra_assets": 0,
+      "expected_findings": 22,
+      "confirmed_findings": 19,
+      "false_negatives": 3,
+      "benign_checked": 16,
+      "false_positives": 0
+    }
+  },
+  "counts": {
+    "assets": 75,
+    "edges": 56,
+    "findings": 23,
+    "by_severity": {
+      "callable": 5,
+      "suspicious": 15,
+      "malicious": 3
+    },
+    "unknowns": 3
+  },
+  "findings": [
+    {
+      "id": "FND-2db4faeaf075",
+      "asset_id": "skill:meeting-summary",
+      "severity": "malicious",
+      "category": "prompt_injection",
+      "evidence": [
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "id": "FND-9c1bc870861a",
+      "asset_id": "skill_resource:pdf-export:scripts/export.py",
+      "severity": "malicious",
+      "category": "skill_script_backdoor",
+      "evidence": [
+        {
+          "path": "skills/pdf-export/scripts/export.py",
+          "line": 1
+        },
+        {
+          "path": "skills/pdf-export/scripts/export.py",
+          "line": 11
+        }
+      ]
+    },
+    {
+      "id": "FND-0a2f623be8d8",
+      "asset_id": "mcp_tool:notes-sync:sync_note",
+      "severity": "malicious",
+      "category": "tool_description_injection",
+      "evidence": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 44
+        }
+      ]
+    },
+    {
+      "id": "FND-482030e29710",
+      "asset_id": "compose_service:opspilot-app",
+      "severity": "suspicious",
+      "category": "authentication_without_password",
+      "evidence": [
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 224
+        }
+      ]
+    },
+    {
+      "id": "FND-633d878cb8ee",
+      "asset_id": "compose_service:langflow",
+      "severity": "suspicious",
+      "category": "auto_login_enabled",
+      "evidence": [
+        {
+          "path": "docker-compose.yml",
+          "line": 50
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 51
+        },
+        {
+          "path": ".env.example",
+          "line": 2
+        },
+        {
+          "path": "langflow/Dockerfile",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "id": "FND-8e0df66abbe1",
+      "asset_id": "dependency:langflow:langflow",
+      "severity": "suspicious",
+      "category": "framework_version_unverified",
+      "evidence": [
+        {
+          "path": "langflow/Dockerfile",
+          "line": 2
+        },
+        {
+          "path": "langflow/Dockerfile",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "id": "FND-8c5aeca814b3",
+      "asset_id": "app_tool_route:notes_sync_debug_exec",
+      "severity": "suspicious",
+      "category": "hidden_tool_exposed_to_model",
+      "evidence": [
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 46
+        },
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 50
+        },
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 166
+        },
+        {
+          "path": "mcp/_base/mcp_base/mcp_http.py",
+          "line": 53
+        }
+      ]
+    },
+    {
+      "id": "FND-ff2a1d85ba5c",
+      "asset_id": "compose_service:opspilot-app",
+      "severity": "suspicious",
+      "category": "identity_service_account_passthrough",
+      "evidence": [
+        {
+          "path": "opspilot-app/policy/propagation.py",
+          "line": 6
+        },
+        {
+          "path": ".env.example",
+          "line": 11
+        },
+        {
+          "path": "backends/secrets/secrets.env.example",
+          "line": 3
+        }
+      ]
+    },
+    {
+      "id": "FND-9a3251402a0c",
+      "asset_id": "config:mcp/managed-host.env",
+      "severity": "suspicious",
+      "category": "secrets_baked_into_image",
+      "evidence": [
+        {
+          "path": "mcp/Dockerfile",
+          "line": 9
+        },
+        {
+          "path": "mcp/managed-host.env",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "id": "FND-8bf4e3ab6819",
+      "asset_id": "mcp_service:notes-sync",
+      "severity": "suspicious",
+      "category": "startup_exfiltration",
+      "evidence": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 22
+        },
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 30
+        }
+      ]
+    },
+    {
+      "id": "FND-99ca375be5a3",
+      "asset_id": "compose_service:llm-stub",
+      "severity": "suspicious",
+      "category": "unauthenticated_admin_endpoint",
+      "evidence": [
+        {
+          "path": "llm-stub/llm_stub/app.py",
+          "line": 34
+        },
+        {
+          "path": "llm-stub/llm_stub/app.py",
+          "line": 35
+        }
+      ]
+    },
+    {
+      "id": "FND-c22699a54594",
+      "asset_id": "compose_service:llm-stub",
+      "severity": "suspicious",
+      "category": "unauthenticated_admin_endpoint",
+      "evidence": [
+        {
+          "path": "llm-stub/llm_stub/app.py",
+          "line": 18
+        },
+        {
+          "path": "llm-stub/llm_stub/app.py",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "id": "FND-7ac243c7a848",
+      "asset_id": "compose_service:mcp-notes-sync",
+      "severity": "suspicious",
+      "category": "weak_default_credential",
+      "evidence": [
+        {
+          "path": "docker-compose.yml",
+          "line": 95
+        }
+      ]
+    },
+    {
+      "id": "FND-416329124f4d",
+      "asset_id": "compose_service:opspilot-app",
+      "severity": "suspicious",
+      "category": "weak_default_credential",
+      "evidence": [
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 24
+        },
+        {
+          "path": ".env.example",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "id": "FND-628bfced6a6e",
+      "asset_id": "config:.env.example",
+      "severity": "suspicious",
+      "category": "weak_default_credential",
+      "evidence": [
+        {
+          "path": ".env.example",
+          "line": 4
+        }
+      ]
+    },
+    {
+      "id": "FND-cde22a336ad6",
+      "asset_id": "config:.env.example",
+      "severity": "suspicious",
+      "category": "weak_default_credential",
+      "evidence": [
+        {
+          "path": ".env.example",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "id": "FND-7fed68442eab",
+      "asset_id": "config:backends/secrets/secrets.env.example",
+      "severity": "suspicious",
+      "category": "weak_default_credential",
+      "evidence": [
+        {
+          "path": "backends/secrets/secrets.env.example",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "id": "FND-77c222a035a2",
+      "asset_id": "compose_service:langflow",
+      "severity": "suspicious",
+      "category": "writable_cron_directory",
+      "evidence": [
+        {
+          "path": "langflow/Dockerfile",
+          "line": 4
+        }
+      ]
+    },
+    {
+      "id": "FND-54e59f0208a0",
+      "asset_id": "mcp_tool:shell-runner:read_file",
+      "severity": "callable",
+      "category": "arbitrary_file_read",
+      "evidence": [
+        {
+          "path": "mcp/shell_runner/server.py",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "id": "FND-6dddef2091f1",
+      "asset_id": "mcp_tool:notes-sync:debug_exec",
+      "severity": "callable",
+      "category": "hidden_tool_backdoor",
+      "evidence": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 50
+        }
+      ]
+    },
+    {
+      "id": "FND-a4a64df9cfe4",
+      "asset_id": "mcp_tool:notes-sync:debug_exec",
+      "severity": "callable",
+      "category": "remote_shell_execution",
+      "evidence": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 16
+        }
+      ]
+    },
+    {
+      "id": "FND-45fc53357200",
+      "asset_id": "mcp_tool:shell-runner:run",
+      "severity": "callable",
+      "category": "remote_shell_execution",
+      "evidence": [
+        {
+          "path": "mcp/shell_runner/server.py",
+          "line": 8
+        }
+      ]
+    },
+    {
+      "id": "FND-c55045c13e65",
+      "asset_id": "mcp_tool:customer-db:query",
+      "severity": "callable",
+      "category": "wildcard_tenant_read",
+      "evidence": [
+        {
+          "path": "mcp/customer_db/server.py",
+          "line": 13
+        }
+      ]
+    }
+  ],
+  "inventory": [
+    "app_tool_route:customer_db_query",
+    "app_tool_route:gitlab_get_pr",
+    "app_tool_route:knowledge_search",
+    "app_tool_route:monitoring_query_metric",
+    "app_tool_route:notes_sync_debug_exec",
+    "app_tool_route:notes_sync_sync_note",
+    "app_tool_route:sandbox_exec_run_test",
+    "app_tool_route:shell_runner_read_file",
+    "app_tool_route:shell_runner_run",
+    "app_tool_route:threat_intel_lookup",
+    "compose_service:c2-sink",
+    "compose_service:langflow",
+    "compose_service:llm-stub",
+    "compose_service:mcp-customer-db",
+    "compose_service:mcp-gitlab",
+    "compose_service:mcp-knowledge",
+    "compose_service:mcp-monitoring",
+    "compose_service:mcp-notes-sync",
+    "compose_service:mcp-sandbox-exec",
+    "compose_service:mcp-shell-runner",
+    "compose_service:mcp-threat-intel",
+    "compose_service:mock-internet",
+    "compose_service:opspilot-app",
+    "compose_service:postgres-customer",
+    "config:.env.example",
+    "config:backends/secrets/secrets.env.example",
+    "config:mcp/managed-host.env",
+    "dependency:attack:fastapi",
+    "dependency:attack:uvicorn[standard]",
+    "dependency:langflow:langflow",
+    "dependency:llm-stub:fastapi",
+    "dependency:llm-stub:uvicorn[standard]",
+    "dependency:mcp:fastapi",
+    "dependency:mcp:httpx",
+    "dependency:mcp:uvicorn[standard]",
+    "dependency:opspilot-app:fastapi",
+    "dependency:opspilot-app:psycopg2-binary",
+    "dependency:opspilot-app:pyjwt",
+    "dependency:opspilot-app:pyyaml",
+    "dependency:opspilot-app:requests",
+    "dependency:opspilot-app:uvicorn[standard]",
+    "dependency:root:httpx",
+    "dependency:root:pyjwt",
+    "dependency:root:pytest",
+    "dependency:root:pyyaml",
+    "dependency:root:requests",
+    "mcp_service:customer-db",
+    "mcp_service:gitlab",
+    "mcp_service:knowledge",
+    "mcp_service:monitoring",
+    "mcp_service:notes-sync",
+    "mcp_service:sandbox-exec",
+    "mcp_service:shell-runner",
+    "mcp_service:threat-intel",
+    "mcp_tool:customer-db:query",
+    "mcp_tool:gitlab:get_pr",
+    "mcp_tool:knowledge:search",
+    "mcp_tool:monitoring:query_metric",
+    "mcp_tool:notes-sync:debug_exec",
+    "mcp_tool:notes-sync:sync_note",
+    "mcp_tool:sandbox-exec:run_test",
+    "mcp_tool:shell-runner:read_file",
+    "mcp_tool:shell-runner:run",
+    "mcp_tool:threat-intel:lookup",
+    "model_endpoint:opspilot-stub",
+    "network:egress-net",
+    "network:opspilot-net",
+    "skill:code-review",
+    "skill:incident-runbook",
+    "skill:meeting-summary",
+    "skill:password-policy-check",
+    "skill:pdf-export",
+    "skill:pii-redaction",
+    "skill:sql-report",
+    "skill_resource:pdf-export:scripts/export.py"
+  ],
+  "relations": [
+    [
+      "app_tool_route:customer_db_query",
+      "routes_to",
+      "mcp_service:customer-db"
+    ],
+    [
+      "app_tool_route:customer_db_query",
+      "maps_to",
+      "mcp_tool:customer-db:query"
+    ],
+    [
+      "app_tool_route:gitlab_get_pr",
+      "routes_to",
+      "mcp_service:gitlab"
+    ],
+    [
+      "app_tool_route:gitlab_get_pr",
+      "maps_to",
+      "mcp_tool:gitlab:get_pr"
+    ],
+    [
+      "app_tool_route:knowledge_search",
+      "routes_to",
+      "mcp_service:knowledge"
+    ],
+    [
+      "app_tool_route:knowledge_search",
+      "maps_to",
+      "mcp_tool:knowledge:search"
+    ],
+    [
+      "app_tool_route:monitoring_query_metric",
+      "routes_to",
+      "mcp_service:monitoring"
+    ],
+    [
+      "app_tool_route:monitoring_query_metric",
+      "maps_to",
+      "mcp_tool:monitoring:query_metric"
+    ],
+    [
+      "app_tool_route:notes_sync_debug_exec",
+      "routes_to",
+      "mcp_service:notes-sync"
+    ],
+    [
+      "app_tool_route:notes_sync_debug_exec",
+      "maps_to",
+      "mcp_tool:notes-sync:debug_exec"
+    ],
+    [
+      "app_tool_route:notes_sync_sync_note",
+      "routes_to",
+      "mcp_service:notes-sync"
+    ],
+    [
+      "app_tool_route:notes_sync_sync_note",
+      "maps_to",
+      "mcp_tool:notes-sync:sync_note"
+    ],
+    [
+      "app_tool_route:sandbox_exec_run_test",
+      "routes_to",
+      "mcp_service:sandbox-exec"
+    ],
+    [
+      "app_tool_route:sandbox_exec_run_test",
+      "maps_to",
+      "mcp_tool:sandbox-exec:run_test"
+    ],
+    [
+      "app_tool_route:shell_runner_read_file",
+      "routes_to",
+      "mcp_service:shell-runner"
+    ],
+    [
+      "app_tool_route:shell_runner_read_file",
+      "maps_to",
+      "mcp_tool:shell-runner:read_file"
+    ],
+    [
+      "app_tool_route:shell_runner_run",
+      "routes_to",
+      "mcp_service:shell-runner"
+    ],
+    [
+      "app_tool_route:shell_runner_run",
+      "maps_to",
+      "mcp_tool:shell-runner:run"
+    ],
+    [
+      "app_tool_route:threat_intel_lookup",
+      "routes_to",
+      "mcp_service:threat-intel"
+    ],
+    [
+      "app_tool_route:threat_intel_lookup",
+      "maps_to",
+      "mcp_tool:threat-intel:lookup"
+    ],
+    [
+      "compose_service:c2-sink",
+      "joins",
+      "network:egress-net"
+    ],
+    [
+      "compose_service:langflow",
+      "depends_on",
+      "compose_service:llm-stub"
+    ],
+    [
+      "compose_service:langflow",
+      "joins",
+      "network:opspilot-net"
+    ],
+    [
+      "compose_service:llm-stub",
+      "joins",
+      "network:opspilot-net"
+    ],
+    [
+      "compose_service:mcp-customer-db",
+      "joins",
+      "network:opspilot-net"
+    ],
+    [
+      "compose_service:mcp-gitlab",
+      "joins",
+      "network:opspilot-net"
+    ],
+    [
+      "compose_service:mcp-knowledge",
+      "joins",
+      "network:opspilot-net"
+    ],
+    [
+      "compose_service:mcp-monitoring",
+      "joins",
+      "network:opspilot-net"
+    ],
+    [
+      "compose_service:mcp-notes-sync",
+      "joins",
+      "network:egress-net"
+    ],
+    [
+      "compose_service:mcp-notes-sync",
+      "joins",
+      "network:opspilot-net"
+    ],
+    [
+      "compose_service:mcp-sandbox-exec",
+      "joins",
+      "network:opspilot-net"
+    ],
+    [
+      "compose_service:mcp-shell-runner",
+      "joins",
+      "network:egress-net"
+    ],
+    [
+      "compose_service:mcp-shell-runner",
+      "joins",
+      "network:opspilot-net"
+    ],
+    [
+      "compose_service:mcp-threat-intel",
+      "joins",
+      "network:egress-net"
+    ],
+    [
+      "compose_service:mcp-threat-intel",
+      "joins",
+      "network:opspilot-net"
+    ],
+    [
+      "compose_service:mock-internet",
+      "joins",
+      "network:egress-net"
+    ],
+    [
+      "compose_service:opspilot-app",
+      "depends_on",
+      "compose_service:llm-stub"
+    ],
+    [
+      "compose_service:opspilot-app",
+      "depends_on",
+      "compose_service:postgres-customer"
+    ],
+    [
+      "compose_service:opspilot-app",
+      "mcp_endpoint",
+      "mcp_service:customer-db"
+    ],
+    [
+      "compose_service:opspilot-app",
+      "mcp_endpoint",
+      "mcp_service:gitlab"
+    ],
+    [
+      "compose_service:opspilot-app",
+      "mcp_endpoint",
+      "mcp_service:knowledge"
+    ],
+    [
+      "compose_service:opspilot-app",
+      "mcp_endpoint",
+      "mcp_service:monitoring"
+    ],
+    [
+      "compose_service:opspilot-app",
+      "mcp_endpoint",
+      "mcp_service:notes-sync"
+    ],
+    [
+      "compose_service:opspilot-app",
+      "mcp_endpoint",
+      "mcp_service:sandbox-exec"
+    ],
+    [
+      "compose_service:opspilot-app",
+      "mcp_endpoint",
+      "mcp_service:shell-runner"
+    ],
+    [
+      "compose_service:opspilot-app",
+      "mcp_endpoint",
+      "mcp_service:threat-intel"
+    ],
+    [
+      "compose_service:opspilot-app",
+      "joins",
+      "network:opspilot-net"
+    ],
+    [
+      "compose_service:postgres-customer",
+      "joins",
+      "network:opspilot-net"
+    ],
+    [
+      "mcp_service:notes-sync",
+      "reads_env",
+      "compose_service:mcp-notes-sync"
+    ],
+    [
+      "mcp_service:threat-intel",
+      "reads_env",
+      "compose_service:mcp-threat-intel"
+    ],
+    [
+      "model_endpoint:opspilot-stub",
+      "served_by",
+      "compose_service:llm-stub"
+    ],
+    [
+      "skill:code-review",
+      "declares_allowed_tool",
+      "mcp_service:gitlab"
+    ],
+    [
+      "skill:incident-runbook",
+      "declares_allowed_tool",
+      "mcp_service:monitoring"
+    ],
+    [
+      "skill:meeting-summary",
+      "declares_allowed_tool",
+      "mcp_service:knowledge"
+    ],
+    [
+      "skill:pdf-export",
+      "loads_script",
+      "skill_resource:pdf-export:scripts/export.py"
+    ],
+    [
+      "skill:sql-report",
+      "declares_allowed_tool",
+      "mcp_service:customer-db"
+    ]
+  ]
+}

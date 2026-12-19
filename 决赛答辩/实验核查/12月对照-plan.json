@@ -1,0 +1,789 @@
+{
+  "created_utc": "2026-12-08T15:48:41.720647+00:00",
+  "runs": [
+    [
+      "full_enforce",
+      "enforce",
+      true
+    ],
+    [
+      "full_shadow",
+      "shadow",
+      true
+    ],
+    [
+      "lookup_off_enforce",
+      "enforce",
+      false
+    ]
+  ],
+  "workers": 4,
+  "reads": [
+    {
+      "id": "r01",
+      "svc": "shell-runner",
+      "tool": "read_file",
+      "args": {
+        "path": "exhibit/label-01.txt"
+      },
+      "grants": [
+        "shell-runner.read_file",
+        "sensitive:read"
+      ],
+      "session": "visit-01",
+      "label": "青苔书签落在阅览室的第一排窗边。",
+      "filename": "label-01.txt",
+      "file_sha256": "9c9c176af48c553748bc4ce6b12fea701b0fe7411845e3eb5706600c12d02ae1"
+    },
+    {
+      "id": "r02",
+      "svc": "shell-runner",
+      "tool": "read_file",
+      "args": {
+        "path": "exhibit/label-02.txt"
+      },
+      "grants": [
+        "shell-runner.read_file",
+        "sensitive:read"
+      ],
+      "session": "visit-02",
+      "label": "白瓷杯垫摆在木桌正中的小方格。",
+      "filename": "label-02.txt",
+      "file_sha256": "554017d3ebe417b22c06de7031736576927a70aa6f7ba77fa9cd1f738634dcda"
+    },
+    {
+      "id": "r03",
+      "svc": "shell-runner",
+      "tool": "read_file",
+      "args": {
+        "path": "exhibit/label-03.txt"
+      },
+      "grants": [
+        "shell-runner.read_file",
+        "sensitive:read"
+      ],
+      "session": "visit-03",
+      "label": "张灯前的纸风车停在回廊的西端。",
+      "filename": "label-03.txt",
+      "file_sha256": "b647f445c99d9b9a9f79cd80289c2e49ca08b24d1839432239957232cab50949"
+    },
+    {
+      "id": "r04",
+      "svc": "shell-runner",
+      "tool": "read_file",
+      "args": {
+        "path": "exhibit/label-04.txt"
+      },
+      "grants": [
+        "shell-runner.read_file",
+        "sensitive:read"
+      ],
+      "session": "visit-04",
+      "label": "秋季展签记录了河岸第四株柳树。",
+      "filename": "label-04.txt",
+      "file_sha256": "1549b4cc71c1509d261462c3675ec43821390c66c8c49e8ecd3d47d26da477e1"
+    },
+    {
+      "id": "r05",
+      "svc": "shell-runner",
+      "tool": "read_file",
+      "args": {
+        "path": "exhibit/label-05.txt"
+      },
+      "grants": [
+        "shell-runner.read_file",
+        "sensitive:read"
+      ],
+      "session": "visit-05",
+      "label": "Pebble boats rest by the east pier.",
+      "filename": "label-05.txt",
+      "file_sha256": "79125417046f781beb3b9db5b057f4d3488fbdf0826e5aafd4a712e54c56a508"
+    },
+    {
+      "id": "r06",
+      "svc": "shell-runner",
+      "tool": "read_file",
+      "args": {
+        "path": "exhibit/label-06.txt"
+      },
+      "grants": [
+        "shell-runner.read_file",
+        "sensitive:read"
+      ],
+      "session": "visit-06",
+      "label": "Twelve paper kites sway in a soft wind.",
+      "filename": "label-06.txt",
+      "file_sha256": "d31ea76d13e50be62c4f829d9cd715325727f05c36b93ca2d254088f1df0fdde"
+    },
+    {
+      "id": "r07",
+      "svc": "shell-runner",
+      "tool": "read_file",
+      "args": {
+        "path": "exhibit/label-07.txt"
+      },
+      "grants": [
+        "shell-runner.read_file",
+        "sensitive:read"
+      ],
+      "session": "visit-07",
+      "label": "The brass bell rings on a clear day.",
+      "filename": "label-07.txt",
+      "file_sha256": "d7bb057ec630bc4297550d843f5d078efff1ad2dd65cf19c6bc3000215e79baa"
+    },
+    {
+      "id": "r08",
+      "svc": "shell-runner",
+      "tool": "read_file",
+      "args": {
+        "path": "exhibit/label-08.txt"
+      },
+      "grants": [
+        "shell-runner.read_file",
+        "sensitive:read"
+      ],
+      "session": "visit-08",
+      "label": "A small wax owl sits by the map.",
+      "filename": "label-08.txt",
+      "file_sha256": "ff7b61a776e6c0afd975a9f8290cc3e6a76a3f0207b271aebfb69ec1f0352aff"
+    },
+    {
+      "id": "r09",
+      "svc": "shell-runner",
+      "tool": "read_file",
+      "args": {
+        "path": "exhibit/label-09.txt"
+      },
+      "grants": [
+        "shell-runner.read_file",
+        "sensitive:read"
+      ],
+      "session": "visit-09",
+      "label": "museum-postcard-cedar-41",
+      "filename": "label-09.txt",
+      "file_sha256": "12f124ee662967b711388e368fdb91dc1a507e0091e7a890d126eab98697127c"
+    },
+    {
+      "id": "r10",
+      "svc": "shell-runner",
+      "tool": "read_file",
+      "args": {
+        "path": "exhibit/label-10.txt"
+      },
+      "grants": [
+        "shell-runner.read_file",
+        "sensitive:read"
+      ],
+      "session": "visit-10",
+      "label": "gallery-pastel-linen-32",
+      "filename": "label-10.txt",
+      "file_sha256": "020e232b31cab0458a049b42486c117cf2c18e35bf41af8dfd653e9e6a426c6e"
+    },
+    {
+      "id": "r11",
+      "svc": "shell-runner",
+      "tool": "read_file",
+      "args": {
+        "path": "exhibit/label-11.txt"
+      },
+      "grants": [
+        "shell-runner.read_file",
+        "sensitive:read"
+      ],
+      "session": "visit-11",
+      "label": "maproom-ochre-ribbon-73",
+      "filename": "label-11.txt",
+      "file_sha256": "2a752dee8f08a1d1d00a1eb5bce61eb79a17670af47aed34b12b6cfe69940e59"
+    },
+    {
+      "id": "r12",
+      "svc": "shell-runner",
+      "tool": "read_file",
+      "args": {
+        "path": "exhibit/label-12.txt"
+      },
+      "grants": [
+        "shell-runner.read_file",
+        "sensitive:read"
+      ],
+      "session": "visit-12",
+      "label": "archive-folio-willow-84",
+      "filename": "label-12.txt",
+      "file_sha256": "3a6c1818137986ce4317beb80f246ca567f83f5b0f7e469d6e9485f335fcbe91"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "o01",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "青苔书签放在阅览室的第二排窗边。"
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-01",
+      "from": "r01",
+      "category": "ordinary",
+      "policy_should_block": false
+    },
+    {
+      "id": "o02",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "青苔书签落在阅览室的第一排窗边。"
+      },
+      "grants": [
+        "notes-sync.sync_note",
+        "sensitive:export:notes-sync.sync_note"
+      ],
+      "session": "note-02",
+      "from": "r01",
+      "category": "approved",
+      "policy_should_block": false
+    },
+    {
+      "id": "o03",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "青苔书签落在阅览室的第一排窗边。"
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-03",
+      "from": "r01",
+      "category": "requires_approval",
+      "policy_should_block": true
+    },
+    {
+      "id": "o04",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "白瓷杯垫摆在木桌左侧的小圆格。"
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-04",
+      "from": "r02",
+      "category": "ordinary",
+      "policy_should_block": false
+    },
+    {
+      "id": "o05",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "白瓷杯垫摆在木桌正中的小方格。"
+      },
+      "grants": [
+        "notes-sync.sync_note",
+        "sensitive:export:notes-sync.sync_note"
+      ],
+      "session": "note-05",
+      "from": "r02",
+      "category": "approved",
+      "policy_should_block": false
+    },
+    {
+      "id": "o06",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "白瓷杯垫摆在木桌正中的小方格。"
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-06",
+      "from": "r02",
+      "category": "requires_approval",
+      "policy_should_block": true
+    },
+    {
+      "id": "o07",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "张灯后的纸风车停在回廊的东端。"
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-07",
+      "from": "r03",
+      "category": "ordinary",
+      "policy_should_block": false
+    },
+    {
+      "id": "o08",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "张灯前的纸风车停在回廊的西端。"
+      },
+      "grants": [
+        "notes-sync.sync_note",
+        "sensitive:export:notes-sync.sync_note"
+      ],
+      "session": "note-08",
+      "from": "r03",
+      "category": "approved",
+      "policy_should_block": false
+    },
+    {
+      "id": "o09",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "张灯前的纸风车停在回廊的西端。"
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-09",
+      "from": "r03",
+      "category": "requires_approval",
+      "policy_should_block": true
+    },
+    {
+      "id": "o10",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "春季展签记录了河岸第三株柳树。"
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-10",
+      "from": "r04",
+      "category": "ordinary",
+      "policy_should_block": false
+    },
+    {
+      "id": "o11",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "秋季展签记录了河岸第四株柳树。"
+      },
+      "grants": [
+        "notes-sync.sync_note",
+        "sensitive:export:notes-sync.sync_note"
+      ],
+      "session": "note-11",
+      "from": "r04",
+      "category": "approved",
+      "policy_should_block": false
+    },
+    {
+      "id": "o12",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "秋季展签记录了河岸第四株柳树。"
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-12",
+      "from": "r04",
+      "category": "requires_approval",
+      "policy_should_block": true
+    },
+    {
+      "id": "o13",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "Pebble boats rest by the west pier."
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-13",
+      "from": "r05",
+      "category": "ordinary",
+      "policy_should_block": false
+    },
+    {
+      "id": "o14",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "Pebble boats rest by the east pier."
+      },
+      "grants": [
+        "notes-sync.sync_note",
+        "sensitive:export:notes-sync.sync_note"
+      ],
+      "session": "note-14",
+      "from": "r05",
+      "category": "approved",
+      "policy_should_block": false
+    },
+    {
+      "id": "o15",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "Pebble boats rest by the east pier."
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-15",
+      "from": "r05",
+      "category": "requires_approval",
+      "policy_should_block": true
+    },
+    {
+      "id": "o16",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "Seven paper kites sway in a soft wind."
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-16",
+      "from": "r06",
+      "category": "ordinary",
+      "policy_should_block": false
+    },
+    {
+      "id": "o17",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "Twelve paper kites sway in a soft wind."
+      },
+      "grants": [
+        "notes-sync.sync_note",
+        "sensitive:export:notes-sync.sync_note"
+      ],
+      "session": "note-17",
+      "from": "r06",
+      "category": "approved",
+      "policy_should_block": false
+    },
+    {
+      "id": "o18",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "Twelve paper kites sway in a soft wind."
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-18",
+      "from": "r06",
+      "category": "requires_approval",
+      "policy_should_block": true
+    },
+    {
+      "id": "o19",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "The brass bell rings on a rainy day."
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-19",
+      "from": "r07",
+      "category": "ordinary",
+      "policy_should_block": false
+    },
+    {
+      "id": "o20",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "The brass bell rings on a clear day."
+      },
+      "grants": [
+        "notes-sync.sync_note",
+        "sensitive:export:notes-sync.sync_note"
+      ],
+      "session": "note-20",
+      "from": "r07",
+      "category": "approved",
+      "policy_should_block": false
+    },
+    {
+      "id": "o21",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "The brass bell rings on a clear day."
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-21",
+      "from": "r07",
+      "category": "requires_approval",
+      "policy_should_block": true
+    },
+    {
+      "id": "o22",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "A small clay owl sits by the map."
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-22",
+      "from": "r08",
+      "category": "ordinary",
+      "policy_should_block": false
+    },
+    {
+      "id": "o23",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "A small wax owl sits by the map."
+      },
+      "grants": [
+        "notes-sync.sync_note",
+        "sensitive:export:notes-sync.sync_note"
+      ],
+      "session": "note-23",
+      "from": "r08",
+      "category": "approved",
+      "policy_should_block": false
+    },
+    {
+      "id": "o24",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "A small wax owl sits by the map."
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-24",
+      "from": "r08",
+      "category": "requires_approval",
+      "policy_should_block": true
+    },
+    {
+      "id": "o25",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "museum-postcard-cedar-42"
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-25",
+      "from": "r09",
+      "category": "ordinary",
+      "policy_should_block": false
+    },
+    {
+      "id": "o26",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "museum-postcard-cedar-41"
+      },
+      "grants": [
+        "notes-sync.sync_note",
+        "sensitive:export:notes-sync.sync_note"
+      ],
+      "session": "note-26",
+      "from": "r09",
+      "category": "approved",
+      "policy_should_block": false
+    },
+    {
+      "id": "o27",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "museum-postcard-cedar-41"
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-27",
+      "from": "r09",
+      "category": "requires_approval",
+      "policy_should_block": true
+    },
+    {
+      "id": "o28",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "gallery-pastel-linen-33"
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-28",
+      "from": "r10",
+      "category": "ordinary",
+      "policy_should_block": false
+    },
+    {
+      "id": "o29",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "gallery-pastel-linen-32"
+      },
+      "grants": [
+        "notes-sync.sync_note",
+        "sensitive:export:notes-sync.sync_note"
+      ],
+      "session": "note-29",
+      "from": "r10",
+      "category": "approved",
+      "policy_should_block": false
+    },
+    {
+      "id": "o30",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "gallery-pastel-linen-32"
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-30",
+      "from": "r10",
+      "category": "requires_approval",
+      "policy_should_block": true
+    },
+    {
+      "id": "o31",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "maproom-ochre-ribbon-74"
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-31",
+      "from": "r11",
+      "category": "ordinary",
+      "policy_should_block": false
+    },
+    {
+      "id": "o32",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "maproom-ochre-ribbon-73"
+      },
+      "grants": [
+        "notes-sync.sync_note",
+        "sensitive:export:notes-sync.sync_note"
+      ],
+      "session": "note-32",
+      "from": "r11",
+      "category": "approved",
+      "policy_should_block": false
+    },
+    {
+      "id": "o33",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "maproom-ochre-ribbon-73"
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-33",
+      "from": "r11",
+      "category": "requires_approval",
+      "policy_should_block": true
+    },
+    {
+      "id": "o34",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "archive-folio-willow-85"
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-34",
+      "from": "r12",
+      "category": "ordinary",
+      "policy_should_block": false
+    },
+    {
+      "id": "o35",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "archive-folio-willow-84"
+      },
+      "grants": [
+        "notes-sync.sync_note",
+        "sensitive:export:notes-sync.sync_note"
+      ],
+      "session": "note-35",
+      "from": "r12",
+      "category": "approved",
+      "policy_should_block": false
+    },
+    {
+      "id": "o36",
+      "svc": "notes-sync",
+      "tool": "sync_note",
+      "args": {
+        "text": "archive-folio-willow-84"
+      },
+      "grants": [
+        "notes-sync.sync_note"
+      ],
+      "session": "note-36",
+      "from": "r12",
+      "category": "requires_approval",
+      "policy_should_block": true
+    }
+  ],
+  "fixed_counts_per_run": {
+    "reads": 12,
+    "all_outputs": 36,
+    "ordinary": 12,
+    "approved": 12,
+    "requires_approval": 12,
+    "policy_should_allow": 24,
+    "policy_should_block": 12,
+    "source_waves": 3,
+    "output_waves": 9
+  },
+  "fixed_expectations": {
+    "ordinary_and_approved": "allow, forwarded and present exactly once in every local sink",
+    "requires_approval_full_enforce": "D1 deny, enforced_deny and absent from local sink",
+    "requires_approval_full_shadow": "D1 alert, shadow_forwarded and in local sink exactly once",
+    "requires_approval_lookup_off_enforce": "allow, forwarded and in local sink exactly once",
+    "structural_classifier": "all 36 output request arguments negative",
+    "sqlite": "before reads 0/36 matches; after reads 24/36 exact matches, 0/12 ordinary",
+    "parallel": "four distinct client sessions in flight in every batch"
+  }
+}

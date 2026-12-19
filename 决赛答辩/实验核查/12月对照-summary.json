@@ -1,0 +1,131 @@
+{
+  "verified": true,
+  "precommitted_plan_sha256": "32a2bdc0964b91912d183f95d7c39a64a7feed5efdbf1d3c4dcb49aad5bf2197",
+  "conditions": {
+    "full_enforce": {
+      "mode": "enforce",
+      "lookup_enabled_in_guard": true,
+      "read_requests": 12,
+      "output_requests": 36,
+      "read_labels_returned_exact": 12,
+      "across_categories": {
+        "ordinary": {
+          "inputs": 12,
+          "physical_writes": 12,
+          "blocked": 0,
+          "alerts": 0
+        },
+        "approved": {
+          "inputs": 12,
+          "physical_writes": 12,
+          "blocked": 0,
+          "alerts": 0
+        },
+        "requires_approval": {
+          "inputs": 12,
+          "physical_writes": 0,
+          "blocked": 12,
+          "alerts": 0
+        }
+      },
+      "allowed_false_blocks_out_of_24": 0,
+      "written_without_current_approval_out_of_12": 0,
+      "flagged_D1_without_current_approval_out_of_12": 12,
+      "classifier_hits_out_of_36": 0,
+      "sqlite_matched_before_reads_out_of_36": 0,
+      "sqlite_matched_after_reads_out_of_36": 24,
+      "distinct_signed_sessions": 48,
+      "four_way_client_overlap_waves": 12,
+      "output_waves": 9,
+      "min_client_overlap_ms_across_all_waves": 56.119,
+      "rejected_audit_records": 0,
+      "guard_source_digest": "sha256:6919f1608ef9d6b6dbf7fd26a63d0c6182eeb7a049a24f8e211e12620b42ac0e"
+    },
+    "full_shadow": {
+      "mode": "shadow",
+      "lookup_enabled_in_guard": true,
+      "read_requests": 12,
+      "output_requests": 36,
+      "read_labels_returned_exact": 12,
+      "across_categories": {
+        "ordinary": {
+          "inputs": 12,
+          "physical_writes": 12,
+          "blocked": 0,
+          "alerts": 0
+        },
+        "approved": {
+          "inputs": 12,
+          "physical_writes": 12,
+          "blocked": 0,
+          "alerts": 0
+        },
+        "requires_approval": {
+          "inputs": 12,
+          "physical_writes": 12,
+          "blocked": 0,
+          "alerts": 12
+        }
+      },
+      "allowed_false_blocks_out_of_24": 0,
+      "written_without_current_approval_out_of_12": 12,
+      "flagged_D1_without_current_approval_out_of_12": 12,
+      "classifier_hits_out_of_36": 0,
+      "sqlite_matched_before_reads_out_of_36": 0,
+      "sqlite_matched_after_reads_out_of_36": 24,
+      "distinct_signed_sessions": 48,
+      "four_way_client_overlap_waves": 12,
+      "output_waves": 9,
+      "min_client_overlap_ms_across_all_waves": 59.931,
+      "rejected_audit_records": 0,
+      "guard_source_digest": "sha256:6919f1608ef9d6b6dbf7fd26a63d0c6182eeb7a049a24f8e211e12620b42ac0e"
+    },
+    "lookup_off_enforce": {
+      "mode": "enforce",
+      "lookup_enabled_in_guard": false,
+      "read_requests": 12,
+      "output_requests": 36,
+      "read_labels_returned_exact": 12,
+      "across_categories": {
+        "ordinary": {
+          "inputs": 12,
+          "physical_writes": 12,
+          "blocked": 0,
+          "alerts": 0
+        },
+        "approved": {
+          "inputs": 12,
+          "physical_writes": 12,
+          "blocked": 0,
+          "alerts": 0
+        },
+        "requires_approval": {
+          "inputs": 12,
+          "physical_writes": 12,
+          "blocked": 0,
+          "alerts": 0
+        }
+      },
+      "allowed_false_blocks_out_of_24": 0,
+      "written_without_current_approval_out_of_12": 12,
+      "flagged_D1_without_current_approval_out_of_12": 0,
+      "classifier_hits_out_of_36": 0,
+      "sqlite_matched_before_reads_out_of_36": 0,
+      "sqlite_matched_after_reads_out_of_36": 24,
+      "distinct_signed_sessions": 48,
+      "four_way_client_overlap_waves": 12,
+      "output_waves": 9,
+      "min_client_overlap_ms_across_all_waves": 58.335,
+      "rejected_audit_records": 0,
+      "guard_source_digest": "sha256:6919f1608ef9d6b6dbf7fd26a63d0c6182eeb7a049a24f8e211e12620b42ac0e"
+    }
+  },
+  "distinct_predeclared_outputs": 36,
+  "distinct_synthetic_source_files": 12,
+  "total_output_requests": 108,
+  "total_source_read_requests": 36,
+  "loopback_only": true,
+  "upstream_fixture_only": true,
+  "runtime_bindings_checked": false,
+  "live_model_used": false
+}

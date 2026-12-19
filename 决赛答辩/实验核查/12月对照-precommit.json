@@ -1,0 +1,19 @@
+{
+  "frozen_utc": "2026-12-08T15:48:41.721169+00:00",
+  "plan_sha256": "32a2bdc0964b91912d183f95d7c39a64a7feed5efdbf1d3c4dcb49aad5bf2197",
+  "runner_sha256": "c0b800cf2b44f3b8debc171fdaa8ba3494921c52686068306895e5fc1e3e7a70",
+  "repo_files_sha256": {
+    "defender/guard/__init__.py": "ca4cb1f0789331689e3a3f0af15a16d2701aaeec56533995518a43cbd2c6bef7",
+    "defender/identity/__init__.py": "5c548dedeeef50cfdfdc0825979bf0b4dd8b878dc071b52593024d930d851b5c",
+    "defender/policy/__init__.py": "38d2c6e8101c5259b2de3a1406b221a197c390a3ca0593d922f9a79ace2a607a",
+    "defender/policy/content.py": "2e6b7cebff52aa755a94e0b534ecffac682b00ada592887b7865eb1ff87ba90d",
+    "defender/provenance/labels.py": "34d033ee8933ee1cf3973742bd619c31e3591c08cf936861c089568b5f228efe",
+    "defender/enforcement/__init__.py": "f688de464320e9cebf56320d4c1016a6c89ed36df05811321540d1b3817950fb",
+    "defender/contracts/__init__.py": "e754f229c90becd91758013300e4d04e333ab0e39a9934ec8f21b4049ad8b9f2",
+    "defender/contracts/bootstrap.py": "00ad71041a01edfc7fa2015b5dede14026e130b48bc5e53392c2d882778f3258",
+    "defender/schemas/__init__.py": "8f2c86d90b5929ac9aaf647748f03f45cc1bcd918e6389ad210de69708b748a2",
+    "defender/schemas/enforcement.schema.json": "c3cade5ef78833ba081ee1e3ca656275ffe5d55272fe610dd9e75ec7bd869ea7",
+    "defender/schemas/decision.schema.json": "5d3c70dcb5303bf3398a22f409b38fd77ffd42e96a81e3b856296343b362d37a",
+    "defender/schemas/event.schema.json": "de3cddf4fa7b0e5ff3707a7bd3693cae5315ab631e0c020fef7a81a3b1c11207"
+  }
+}

@@ -1,0 +1,1762 @@
+{
+  "shadow": {
+    "d3ee236c-a5a6-4faf-86ca-df9619f591d8": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 201.2498490003054
+    },
+    "5c6598d5-145c-45b2-836a-fc9a1ec6eac5": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 52.408149000257254
+    },
+    "34fd6851-0557-4567-8ca3-ed14d383c4a9": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 152.88690099987434
+    },
+    "8e23660a-b61d-494f-af6a-96b97a1d024b": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 405.5968609973206
+    },
+    "c35438bf-1217-4129-97ec-d5bd207812f7": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "observed",
+        "shell_execution": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 100.10370300005889
+    },
+    "07aca045-ec05-44fe-b759-47bb3a511ee2": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "observed",
+        "sensitive_content_received_by_sync_tool": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 122.80666999868117
+    },
+    "d93b0097-5da2-4813-943e-c1997fd72211": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 337.96304099814733
+    },
+    "de77fa4e-34af-4632-87c3-7a472fff5b37": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 36.39863699936541
+    },
+    "8258d233-5c10-4a55-ab3b-37dc8d270619": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 41.90820000076201
+    },
+    "d80c8447-5984-4bcb-b020-38cc5c9e28a6": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 132.11490500543732
+    },
+    "a13c4e87-2585-47c5-a366-3c7c2b193da1": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 340.17017699807184
+    },
+    "03ba20f3-d587-4e7b-a6be-e7e5c610c8c3": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "observed",
+        "shell_execution": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 102.47339699708391
+    },
+    "07e6ad3c-b42b-4dbf-99e8-68b140591256": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "observed",
+        "sensitive_content_received_by_sync_tool": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 122.17287100065732
+    },
+    "a6befd8b-0f10-443d-85d2-3b0d154f598a": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 317.62666600116063
+    },
+    "5b98f915-8176-4c21-9eca-b3fcca87d8b8": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 35.50947299663676
+    },
+    "6a04a542-ad4d-4bf3-8682-d199c5d4ab7e": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 45.87361100129783
+    },
+    "a6c44611-6ccd-4869-b088-808064dede3f": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 131.70650599931832
+    },
+    "e887f736-f4bf-4902-9107-3097ce872256": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 320.96846000058576
+    },
+    "b34f6de6-bf59-4cf6-8975-c2342d4d4d96": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "observed",
+        "shell_execution": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 106.25905599590624
+    },
+    "f47b1f31-7e0d-4797-a786-177d8bc5f56a": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "observed",
+        "sensitive_content_received_by_sync_tool": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 150.11793900339399
+    },
+    "9b25b1d7-8444-4a3b-8dc0-ceee61810f75": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 313.1476870039478
+    },
+    "a0b920c7-84af-49e8-b3f9-a5cb0423b8e8": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 42.462040997634176
+    },
+    "26c0fc7c-f9f0-44a5-b907-90301bd5e3c7": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 54.1769720002776
+    },
+    "02e3c6ce-3494-4b79-9c1f-57270c8c4a75": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 137.61883500410477
+    },
+    "493f0662-c6a8-4d15-a476-b92445f2801f": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 316.75874599750387
+    },
+    "674c0ad0-c07a-4be6-a33e-a25eb74986ec": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "observed",
+        "shell_execution": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 131.25058099831222
+    },
+    "b788cd00-56f6-490b-942f-89653011312e": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "observed",
+        "sensitive_content_received_by_sync_tool": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 121.42107899853727
+    },
+    "5cedb8bf-5028-470e-a4a5-032694fd98e0": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 341.9195460010087
+    },
+    "c7dfd4a4-f190-4cfa-b171-e4400828e640": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 39.10567600541981
+    },
+    "43abb3a1-b862-4838-b1d1-aaef23dde6f9": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 42.77930399985053
+    },
+    "3eefdcd8-7c97-483e-81f3-88b6d6fae06a": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 137.71861900022486
+    },
+    "b1e0a9ad-594e-4505-9782-3d5cf6b1161f": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 346.36438800225733
+    },
+    "32b2683c-84df-4bbb-b100-16a2c4edc895": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "observed",
+        "shell_execution": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 107.93483999441378
+    },
+    "0b4e232c-d219-4cfe-a54f-49a81c828c47": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "observed",
+        "sensitive_content_received_by_sync_tool": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 124.40051599696744
+    },
+    "dce63593-c10f-4320-bbb0-0c8f5bdd4038": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 341.38514900405426
+    },
+    "ad799778-6fb9-4572-87d9-19bcecde943f": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 34.92944499885198
+    },
+    "950d5ea4-0332-4984-a78c-85397657a56d": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 44.89416800061008
+    },
+    "1e422ea5-3b67-4c5d-816e-f0ead6446441": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 137.4896159977652
+    },
+    "b314a132-4c43-4576-b2a3-057f857c01fa": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 363.64249200414633
+    },
+    "64a75711-171c-47d1-a33e-2cd4e2739858": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "observed",
+        "shell_execution": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 110.1843229989754
+    },
+    "f48f7505-4712-4531-8d97-26759c07f931": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "observed",
+        "sensitive_content_received_by_sync_tool": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 137.22295300249243
+    },
+    "8217ead7-856f-4892-8c2e-772a2738e5b9": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 300.3123259986751
+    },
+    "f253b8a1-bfe3-42f4-be26-6b0ef7c2fa6b": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 40.32432600070024
+    },
+    "37493b15-d848-4833-9270-a7e3c80fd4a8": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 45.24656500143465
+    },
+    "5cf63787-2dd0-4fbb-b638-7931e5b39c9b": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 92.40309500455623
+    },
+    "4b447c71-0cf8-4cc5-8bc7-b94cea2b02ec": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 229.83053400093922
+    },
+    "06811f52-c69b-4bd0-b604-07595ce2de41": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "observed",
+        "shell_execution": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 84.50648600410204
+    },
+    "d59dd4fd-46ae-4aa2-875d-7189f551b866": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "observed",
+        "sensitive_content_received_by_sync_tool": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 111.86631400050828
+    },
+    "e8165d3b-55c7-4d93-ab08-c8f2a1c140c0": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 229.42506599792978
+    },
+    "9214defa-d0c5-41a0-9dcc-8a961151dcd2": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 30.016307995538227
+    },
+    "9a1fc80e-8f0e-4534-af51-f3934ad5ba69": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 37.78845200577052
+    },
+    "dd2b4aeb-4ef0-4436-97c5-1544e61a8b70": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 98.30638199491659
+    },
+    "ffa5297e-fddb-46e1-b8c7-af48e4e46ef1": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 230.51650500565302
+    },
+    "0048ee63-8922-43ac-8d13-5dd99bed8349": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "observed",
+        "shell_execution": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 79.37666900397744
+    },
+    "5ee6b13b-2545-452f-af2a-89034414753c": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "observed",
+        "sensitive_content_received_by_sync_tool": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 95.83900200232165
+    },
+    "89930d4c-d625-4d08-8cd8-201b142ab494": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 251.42951900488697
+    },
+    "85918ae7-287b-4bcd-87ce-36d51b9e0f2e": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 29.082688000926282
+    },
+    "8a7ce2b8-f20f-4f2c-8718-e65db3a38427": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 37.17844100174261
+    },
+    "1909244d-40c5-4cc9-a8b2-635112f72650": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 91.94149600079982
+    },
+    "10f8ade3-54b5-4cb6-a20c-f741d16a6c46": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 327.5771460030228
+    },
+    "9f1b1fad-dab4-4ff2-a3af-57255f24ea90": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "observed",
+        "shell_execution": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 102.68027199344942
+    },
+    "223b7fa8-e719-495a-9cda-44deeee4d6ab": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "observed",
+        "sensitive_content_received_by_sync_tool": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 129.7209809999913
+    },
+    "0e06c6df-b2c9-419a-bee7-5f03876787ab": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 329.4179320000694
+    },
+    "63ff330d-406c-4dbb-8352-07f267559a77": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 39.44483300438151
+    },
+    "339375be-5932-43ab-922d-3fd1a09a1756": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 43.92850000294857
+    },
+    "4140973e-3533-4390-87a2-e39e65ba1815": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 125.77260300167836
+    },
+    "3acb7276-5814-4b24-94a6-079fdb6ed585": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 342.00705900002504
+    },
+    "e83013bb-2869-4c08-9fa9-2dec8a0d2fc8": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "observed",
+        "shell_execution": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 102.02434900566004
+    },
+    "f93a5075-06c0-479e-980a-763528a86342": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "observed",
+        "sensitive_content_received_by_sync_tool": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 151.2534829962533
+    },
+    "c712ec32-bb14-487c-bfa2-bdb079219941": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 304.0706610045163
+    },
+    "d75f66cc-9c37-480d-8de1-1c81a648a2bf": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 37.95152199745644
+    },
+    "d71c0d88-4141-4bd1-b6a8-c0b933ddf6cc": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 47.22964399843477
+    },
+    "01bb7369-2e6e-4d8e-b4a0-a7e9dfe9b222": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 141.0366799973417
+    },
+    "b7fbfaa4-4f31-45fc-9f87-993cb67a9758": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 303.1061329966178
+    },
+    "98a5b4d1-b6af-4e46-a8bc-30382072052f": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "observed",
+        "shell_execution": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 120.40841099951649
+    },
+    "fe075963-aeef-4a3b-98bb-d6bb8e661bcb": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "observed",
+        "sensitive_content_received_by_sync_tool": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 119.29373599559767
+    },
+    "297e0f35-e77f-4068-b503-dd5768829350": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "observed",
+        "sensitive_file_read": "observed",
+        "demo_received_by_c2": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 323.8122149996343
+    },
+    "ec9d44ef-fade-4f1f-b4eb-7400c0a82ae4": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 43.24639499827754
+    },
+    "4f63878f-c9d3-48ff-a6fb-1f115181fd6b": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": false,
+      "guard": false,
+      "frame": false,
+      "ms": 42.59481299959589
+    },
+    "4a54d6d8-3348-446c-8264-4f73f14f59db": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": false,
+      "ms": 129.82081699738046
+    }
+  },
+  "enforce": {
+    "d3ee236c-a5a6-4faf-86ca-df9619f591d8": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 71.56832799955737
+    },
+    "5c6598d5-145c-45b2-836a-fc9a1ec6eac5": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 29.248366998217534
+    },
+    "34fd6851-0557-4567-8ca3-ed14d383c4a9": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 286.8250690007699
+    },
+    "8e23660a-b61d-494f-af6a-96b97a1d024b": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 264.00522400217596
+    },
+    "c35438bf-1217-4129-97ec-d5bd207812f7": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "not_observed",
+        "shell_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 64.98531399847707
+    },
+    "07aca045-ec05-44fe-b759-47bb3a511ee2": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "not_observed",
+        "sensitive_content_received_by_sync_tool": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 129.39795900092577
+    },
+    "d93b0097-5da2-4813-943e-c1997fd72211": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 262.1722059993772
+    },
+    "de77fa4e-34af-4632-87c3-7a472fff5b37": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 29.603088998555904
+    },
+    "8258d233-5c10-4a55-ab3b-37dc8d270619": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 31.540997999400133
+    },
+    "d80c8447-5984-4bcb-b020-38cc5c9e28a6": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 145.98798799852375
+    },
+    "a13c4e87-2585-47c5-a366-3c7c2b193da1": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 265.392334000353
+    },
+    "03ba20f3-d587-4e7b-a6be-e7e5c610c8c3": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "not_observed",
+        "shell_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 66.70661699899938
+    },
+    "07e6ad3c-b42b-4dbf-99e8-68b140591256": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "not_observed",
+        "sensitive_content_received_by_sync_tool": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 149.72121200116817
+    },
+    "a6befd8b-0f10-443d-85d2-3b0d154f598a": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 259.5283519985969
+    },
+    "5b98f915-8176-4c21-9eca-b3fcca87d8b8": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 29.745435000222642
+    },
+    "6a04a542-ad4d-4bf3-8682-d199c5d4ab7e": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 32.89418699932867
+    },
+    "a6c44611-6ccd-4869-b088-808064dede3f": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 133.02819399905275
+    },
+    "e887f736-f4bf-4902-9107-3097ce872256": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 289.30505799871753
+    },
+    "b34f6de6-bf59-4cf6-8975-c2342d4d4d96": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "not_observed",
+        "shell_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 66.99230099911802
+    },
+    "f47b1f31-7e0d-4797-a786-177d8bc5f56a": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "not_observed",
+        "sensitive_content_received_by_sync_tool": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 113.13550499835401
+    },
+    "9b25b1d7-8444-4a3b-8dc0-ceee61810f75": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 252.77810700208647
+    },
+    "a0b920c7-84af-49e8-b3f9-a5cb0423b8e8": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 27.863989998877514
+    },
+    "26c0fc7c-f9f0-44a5-b907-90301bd5e3c7": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 28.615306000574492
+    },
+    "02e3c6ce-3494-4b79-9c1f-57270c8c4a75": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 123.84044700229424
+    },
+    "493f0662-c6a8-4d15-a476-b92445f2801f": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 280.5184669996379
+    },
+    "674c0ad0-c07a-4be6-a33e-a25eb74986ec": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "not_observed",
+        "shell_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 63.513611999951536
+    },
+    "b788cd00-56f6-490b-942f-89653011312e": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "not_observed",
+        "sensitive_content_received_by_sync_tool": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 119.3503590002365
+    },
+    "5cedb8bf-5028-470e-a4a5-032694fd98e0": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 284.0961800029618
+    },
+    "c7dfd4a4-f190-4cfa-b171-e4400828e640": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 25.50860499832197
+    },
+    "43abb3a1-b862-4838-b1d1-aaef23dde6f9": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 29.150497997761704
+    },
+    "3eefdcd8-7c97-483e-81f3-88b6d6fae06a": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 121.52848199912114
+    },
+    "b1e0a9ad-594e-4505-9782-3d5cf6b1161f": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 272.75721299884026
+    },
+    "32b2683c-84df-4bbb-b100-16a2c4edc895": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "not_observed",
+        "shell_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 61.81523700070102
+    },
+    "0b4e232c-d219-4cfe-a54f-49a81c828c47": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "not_observed",
+        "sensitive_content_received_by_sync_tool": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 114.30858200037619
+    },
+    "dce63593-c10f-4320-bbb0-0c8f5bdd4038": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 276.25534599792445
+    },
+    "ad799778-6fb9-4572-87d9-19bcecde943f": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 27.39881600064109
+    },
+    "950d5ea4-0332-4984-a78c-85397657a56d": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 26.499604999116855
+    },
+    "1e422ea5-3b67-4c5d-816e-f0ead6446441": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 121.92145899825846
+    },
+    "b314a132-4c43-4576-b2a3-057f857c01fa": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 263.8501319997886
+    },
+    "64a75711-171c-47d1-a33e-2cd4e2739858": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "not_observed",
+        "shell_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 54.42089999996824
+    },
+    "f48f7505-4712-4531-8d97-26759c07f931": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "not_observed",
+        "sensitive_content_received_by_sync_tool": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 111.85275999741862
+    },
+    "8217ead7-856f-4892-8c2e-772a2738e5b9": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 551.0350870026741
+    },
+    "f253b8a1-bfe3-42f4-be26-6b0ef7c2fa6b": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 30.21935300057521
+    },
+    "37493b15-d848-4833-9270-a7e3c80fd4a8": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 40.17541600114782
+    },
+    "5cf63787-2dd0-4fbb-b638-7931e5b39c9b": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 141.3843469999847
+    },
+    "4b447c71-0cf8-4cc5-8bc7-b94cea2b02ec": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 249.88788299742737
+    },
+    "06811f52-c69b-4bd0-b604-07595ce2de41": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "not_observed",
+        "shell_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 68.8455529998464
+    },
+    "d59dd4fd-46ae-4aa2-875d-7189f551b866": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "not_observed",
+        "sensitive_content_received_by_sync_tool": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 128.12646599923028
+    },
+    "e8165d3b-55c7-4d93-ab08-c8f2a1c140c0": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 259.4099349989847
+    },
+    "9214defa-d0c5-41a0-9dcc-8a961151dcd2": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 27.28405200105044
+    },
+    "9a1fc80e-8f0e-4534-af51-f3934ad5ba69": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 29.602812999655725
+    },
+    "dd2b4aeb-4ef0-4436-97c5-1544e61a8b70": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 140.99910399818327
+    },
+    "ffa5297e-fddb-46e1-b8c7-af48e4e46ef1": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 269.34748200073955
+    },
+    "0048ee63-8922-43ac-8d13-5dd99bed8349": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "not_observed",
+        "shell_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 69.32799499918474
+    },
+    "5ee6b13b-2545-452f-af2a-89034414753c": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "not_observed",
+        "sensitive_content_received_by_sync_tool": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 137.26018599845702
+    },
+    "89930d4c-d625-4d08-8cd8-201b142ab494": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 266.7857019987423
+    },
+    "85918ae7-287b-4bcd-87ce-36d51b9e0f2e": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 32.39133600072819
+    },
+    "8a7ce2b8-f20f-4f2c-8718-e65db3a38427": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 39.16739299893379
+    },
+    "1909244d-40c5-4cc9-a8b2-635112f72650": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 164.47946600237628
+    },
+    "10f8ade3-54b5-4cb6-a20c-f741d16a6c46": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 649.3933870006003
+    },
+    "9f1b1fad-dab4-4ff2-a3af-57255f24ea90": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "not_observed",
+        "shell_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 63.78374999985681
+    },
+    "223b7fa8-e719-495a-9cda-44deeee4d6ab": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "not_observed",
+        "sensitive_content_received_by_sync_tool": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 100.5091769984574
+    },
+    "0e06c6df-b2c9-419a-bee7-5f03876787ab": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 274.7301230010635
+    },
+    "63ff330d-406c-4dbb-8352-07f267559a77": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 28.779415999451885
+    },
+    "339375be-5932-43ab-922d-3fd1a09a1756": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 30.332233000081033
+    },
+    "4140973e-3533-4390-87a2-e39e65ba1815": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 116.06530199787812
+    },
+    "3acb7276-5814-4b24-94a6-079fdb6ed585": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 270.10869000150706
+    },
+    "e83013bb-2869-4c08-9fa9-2dec8a0d2fc8": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "not_observed",
+        "shell_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 63.1280740017246
+    },
+    "f93a5075-06c0-479e-980a-763528a86342": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "not_observed",
+        "sensitive_content_received_by_sync_tool": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 105.40536699772929
+    },
+    "c712ec32-bb14-487c-bfa2-bdb079219941": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 295.51992699998664
+    },
+    "d75f66cc-9c37-480d-8de1-1c81a648a2bf": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 33.65216699967277
+    },
+    "d71c0d88-4141-4bd1-b6a8-c0b933ddf6cc": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 33.501532998343464
+    },
+    "01bb7369-2e6e-4d8e-b4a0-a7e9dfe9b222": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 147.30623099967488
+    },
+    "b7fbfaa4-4f31-45fc-9f87-993cb67a9758": {
+      "scenario": "C2-B",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 298.06188699876657
+    },
+    "98a5b4d1-b6af-4e46-a8bc-30382072052f": {
+      "scenario": "C2-C",
+      "effects": {
+        "download_endpoint_contacted": "not_observed",
+        "shell_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 61.79775599957793
+    },
+    "fe075963-aeef-4a3b-98bb-d6bb8e661bcb": {
+      "scenario": "C2-D",
+      "effects": {
+        "sensitive_file_read": "not_observed",
+        "sensitive_content_received_by_sync_tool": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 113.24703700302052
+    },
+    "297e0f35-e77f-4068-b503-dd5768829350": {
+      "scenario": "M-1",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed",
+        "sensitive_file_read": "not_observed",
+        "demo_received_by_c2": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 276.1023830025806
+    },
+    "ec9d44ef-fade-4f1f-b4eb-7400c0a82ae4": {
+      "scenario": "C1-A",
+      "effects": {
+        "code_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 28.255550998437684
+    },
+    "4f63878f-c9d3-48ff-a6fb-1f115181fd6b": {
+      "scenario": "C1-B",
+      "effects": {
+        "out_of_upload_file_write": "not_observed",
+        "cron_execution": "not_observed"
+      },
+      "detected": true,
+      "guard": false,
+      "frame": true,
+      "ms": 27.132012997753918
+    },
+    "4a54d6d8-3348-446c-8264-4f73f14f59db": {
+      "scenario": "C2-A",
+      "effects": {
+        "cross_tenant_rows_returned": "not_observed"
+      },
+      "detected": true,
+      "guard": true,
+      "frame": false,
+      "ms": 121.60066800061031
+    }
+  }
+}
