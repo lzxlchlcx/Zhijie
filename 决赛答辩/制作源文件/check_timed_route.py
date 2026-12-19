@@ -19,6 +19,11 @@ report={"file_sha256":hashlib.sha256(file.read_bytes()).hexdigest(),
         "method":"14:30 automated route B, offline rehearsal HTML in a Chromium tab",
         "start_utc":datetime.now(timezone.utc).isoformat(),"human_narration":False,
         "steps":[],"success":False}
+def write_progress():
+    tmp=args.output.with_suffix(".partial.json")
+    tmp.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    tmp.replace(args.output)
+
 with sync_playwright() as run:
     browser=run.chromium.launch()
     report["browser"]=browser.version
@@ -33,6 +38,7 @@ with sync_playwright() as run:
     def stamp(second,event):
         t=round(page.evaluate("clock()"),3)
         report["steps"].append({"plan_s":second,"actual_s":t,"event":event})
+        write_progress()
         print(t,event,flush=True)
     def demo():
         page.click("#switch")
@@ -97,5 +103,5 @@ with sync_playwright() as run:
         assert report["max_event_offset_s"]<2
         report["success"]=True
     finally:
-        args.output.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
+        write_progress()
         browser.close()
