@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; object-src 'none'; base-uri 'none'; connect-src 'none'">
+<link rel="icon" href="data:,"><title>知界 · 逐项查证</title>
+<style>
+:root{font:clamp(14px,1.06vw,18px)/1.5 "Microsoft YaHei","PingFang SC",Arial,sans-serif;--ink:#0a2449;--blue:#0a55cf;--mute:#4c6482;--line:#d8e4f3;--light:#eef5fe;--good:#006c58;--warn:#a35709;--bad:#c03542}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#f1f5fb}
+header{background:#0a2247;color:white}
+.wrap{margin:auto;width:94%;max-width:1660px}
+.line,nav,.options,.head{display:flex;gap:.7rem;align-items:center;flex-wrap:wrap}
+.head,.line{justify-content:space-between}
+.head{min-height:4.6rem}
+.brand{font-size:1.1rem;font-weight:bold;white-space:nowrap}
+.brand strong{font-size:1.55rem;vertical-align:middle}
+.brand i{color:#69d3ff;font-style:normal;margin:0 .7em}
+button,select,input{font:inherit;border:1px solid #c3d4e9;border-radius:.45rem;padding:.47em .78em;color:var(--ink);background:white}
+button,select{cursor:pointer}
+button:hover,select:hover{border-color:var(--blue);color:var(--blue)}
+button.active,button.primary{background:var(--blue);border-color:var(--blue);color:white}
+button:disabled{pointer-events:none;opacity:.42}
+:focus-visible{outline:3px solid #4498fc;outline-offset:2px}
+nav{gap:0;align-self:stretch}
+nav button{height:100%;border-radius:0;color:#c2d4ef;border:none;padding:0 1.42rem;background:transparent;font-weight:bold}
+nav button:hover{background:#133b73;color:white}
+nav button.active{background:#133d7d;box-shadow:0 -4px 0 #5ad4cf inset}
+header .sub{font-size:.88rem;color:#bcd0e9;background:#133561;border-color:#325280}
+header .sub:hover{color:#fff;background:#23508b}
+main{padding:1.4rem 0 2.6rem}
+h1,h2,h3,p{margin:0}
+h1{font-size:1.76rem;line-height:1.48;letter-spacing:-.02em}
+h2{font-size:1.25rem;margin-bottom:.55rem}
+h3{font-size:1.06rem;margin:.85rem 0 .45rem}
+.subtitle,.sub,small,.hint{color:var(--mute)}
+.subtitle{margin-top:.34rem}
+.sub,small,.hint{font-size:.91rem}
+.tag{font-size:.91rem;color:var(--blue);font-weight:700}
+.split{display:grid;grid-template-columns:1.06fr 1fr;gap:1.1rem;margin-top:1.2rem}
+.card{background:white;border:1px solid var(--line);border-radius:.9rem;padding:1.35rem;min-width:0}
+.card .line h2{margin:0}
+.options{gap:.42em;margin:.8em 0}
+.help{padding:.78em 1em;background:#edf4fe;color:#254d83;border-radius:.42em;font-size:.95rem;margin:.8em 0 0}
+.ok{color:var(--good)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+.group{display:grid;grid-template-columns:8.5rem repeat(12, minmax(0,1fr));gap:.28rem;align-items:center;margin:.52rem 0}
+.group strong{font-size:.94rem}
+.chip{height:2.15rem;min-width:0;padding:0;font-weight:bold;font-size:.92rem;color:#006452;background:#dbf5ed;border:1px solid #bfeadd}
+.chip.absent{background:#fff1dd;border-color:#f3dfbe;color:#944406}
+.chip.active{background:#0b54c8;border-color:#063f9d;color:white;box-shadow:0 0 0 1px #0b54c8}
+.group .chip:hover{outline:2px solid #1269e5}
+.key{display:inline-block;padding:.19em .55em;border-radius:.38rem;background:#e0f5f0;color:var(--good);font-size:.9em;font-weight:bold}
+.key.warm{background:#ffefdb;color:var(--warn)}.key.dark{background:#e3eeff;color:#0951c0}
+.key.red{background:#ffebed;color:var(--bad)}
+.rail{display:flex;gap:1.5rem;justify-content:space-between;background:#f3f7fd;padding:.85rem 1rem;border-radius:.6rem;margin:.8rem 0 1.1rem;flex-wrap:wrap}
+.rail div{flex:1;min-width:4em}
+.rail b{display:block;font-size:1.72rem;line-height:1.18}
+.rail small{display:block;margin-bottom:.3rem}
+table{width:100%;border-collapse:collapse;font-size:.95rem;text-align:left}
+th{font-weight:600;color:var(--mute);background:#f0f5fc}
+td,th{padding:.57rem .48rem;border-bottom:1px solid #e2ebf6}
+th:first-child,td:first-child{padding-left:.7rem}
+td:last-child{padding-right:.58rem}
+.num{font-variant-numeric:tabular-nums}
+code,pre{font: .92em/1.55 Consolas,monospace;word-break:break-all;white-space:pre-wrap}
+pre{border-radius:6px;background:#112747;color:#e4f3ff;padding:1.1em;max-height:48vh;overflow:auto}
+details{margin-top:.75rem}
+summary{cursor:pointer;color:var(--blue);font-weight:bold}
+summary:hover{text-decoration:underline}
+dl{display:grid;grid-template-columns:6.6em auto;font-size:.94em}
+dd,dt{margin:0;padding:.34em .3em;border-top:1px solid var(--line);overflow-wrap:anywhere}
+dt{color:var(--mute)}
+dialog{border:1px solid var(--line);border-radius:.8rem;width:min(50em,96%);max-height:90vh;padding:1.6em;color:var(--ink)}
+dialog::backdrop{background:#06143288}
+#detail{overflow-wrap:anywhere}
+#detail .big{font-size:1.5rem}
+#detail .sub{margin:.42rem 0}
+.note{margin-top:1rem;display:block}
+.quick{border:none;padding:.1em .42em;font-weight:bold;color:var(--blue);background:#eaf2ff}
+button.text{border:0;background:transparent;color:var(--blue);text-align:left;padding:0;word-break:break-all}
+button.text:hover{text-decoration:underline}
+tr.pick{background:#eef5ff;box-shadow:inset 4px 0 var(--blue)}
+tr[data-k]{cursor:pointer}
+tr[data-k]:hover{background:#ecf3fc}
+input[type=search]{flex:1;width:12rem;min-width:7rem}
+.strip{display:flex;flex-direction:column;min-height:16em}
+#rows{margin-top:.5rem;min-height:17rem}
+#rows th,#rows td{padding:.4rem .45rem}
+#rows button{font-family:Consolas,monospace;font-size:1em}
+#rows .line{margin-top:.75em}
+#trace .card:first-child{align-self:start}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);margin:.8rem 0}
+.flow div{position:relative;border-left:3px solid var(--blue);background:#f2f6fc;padding:.5rem .7rem}
+.flow div:last-child{border-color:var(--good)}
+.flow b,.flow small{display:block}
+.chart{position:relative;height:14em;background:repeating-linear-gradient(to bottom, #f8fbff,#f8fbff calc(25% - 1px),#d8e4f3 calc(25% - 1px),#d8e4f3 25%);display:flex;gap:.45em;align-items:flex-end;border-bottom:2px solid #bacbe1;margin:1.1rem 0 2.5rem}
+.chart button{height:100%;width:100%;padding:0;display:flex;align-items:flex-end;position:relative;background:transparent;border:none;border-radius:0}
+.chart button:hover{background:#d2e6ff99}
+.chart button div{background:#2671df;width:100%;border-radius:3px 3px 0 0;min-height:2px}
+.chart button.over div{background:#d8494a}
+.chart button span{position:absolute;top:101%;width:100%;font-size:.81rem}
+.chart button.chosen{outline:2px solid #183965;outline-offset:1px;background:#18396511}
+.chart .goal{height:0;position:absolute;border-top:2px dashed var(--bad);bottom:62.5%;width:100%;pointer-events:none}
+.chart .goal i{display:inline-block;position:relative;top:-1.55rem;color:#b52634;background:#fff;line-height:1.3;font-style:normal;padding:0 .4em;font-size:.92rem;font-weight:bold}
+#sourceList code{font-size:.8em}
+#sourceList td:first-child{width:43%}
+#sourceList td{overflow-wrap:anywhere}
+@media (max-width:1100px){.split{grid-template-columns:1fr}.head{padding:.4rem 0}.head nav button{padding:.75em 1em}.group{grid-template-columns:8.3rem repeat(12,minmax(0,1fr))}}
+@media (max-width:680px){:root{font-size:13px}.wrap{width:95%}.brand{font-size:.91rem}.head nav{order:3;width:100%;justify-content:space-between}.head nav button{padding:.6em .35em}.group{grid-template-columns:repeat(12,minmax(0,1fr));gap:.24rem}.group strong{grid-column:1/-1}.card{padding:1rem}.chip{font-size:.86rem}h1{font-size:1.45rem}.rail{gap:.55em}.rail b{font-size:1.38em}td,th{font-size:.89rem;overflow-wrap:anywhere}.chart{gap:.28rem}#rows th,#rows td{padding:.41em .24em}dl{grid-template-columns:6em auto}.flow div{padding:.5rem}.line{align-items:flex-start}.subtitle{margin-top:.55rem}}
+@media(max-width:1100px){#rows{min-height:0}}
+@media(min-width:1101px) and (max-height:810px){
+ .head{min-height:3.7rem} main{padding:.9rem 0}.split{margin-top:.88rem}.card{padding:1rem 1.2rem}
+ .options{margin:.62em 0}.rail{margin:.62em 0 .8em}.chart{height:12em}.note{margin-top:.68rem}
+ #latency td{padding:.41rem .48rem} #peak h3{margin:.57rem 0 .25rem}
+ details{margin-top:.52rem}.help{padding:.62rem .84rem;margin-top:.52rem}
+}
+.quick.selected{color:white;background:#1259ce}
+</style></head><body>
+<header><div class="wrap head"><div class="brand"><strong>知界</strong><i>/</i>证据查阅</div>
+<nav aria-label="证据专题"><button data-tab="pair">危害配对</button><button data-tab="business">正常业务</button><button data-tab="timing">耗时与 CPU</button><button data-tab="trace">留证复测</button></nav>
+<button id="sources" class="sub">离线归档　·　来源</button></div></header>
+<main class="wrap"></main>
+<dialog id="modal"><div class="line"><h2>本页使用的原件与提取表</h2><button id="close">关闭</button></div>
+<p class="sub">每行显示生成此页时的文件摘要。完整档案随整包提供，可在实验核查目录复核。所有图表均由本地记录计算。</p>
+<table id="sourceList"></table></dialog>
+<script id="archive" type="application/json">__ARCHIVE__</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('archive').textContent);
+const $=s=>document.querySelector(s);
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const fmt=x=>Number(x).toLocaleString('en-US');
+const ms=n=>Number(n).toFixed(2);
+const raw=(label,x)=>`<details><summary>${label}</summary><pre>${esc(JSON.stringify(x,null,2))}</pre></details>`;
+const label=(s,kind='')=>`<span class="key ${kind}">${s}</span>`;
+const rail=rows=>'<div class="rail">'+rows.map(([a,b,c=''])=>`<div><small>${a}</small><b class="${c}">${b}</b></div>`).join('')+'</div>';
+const table=(header,rows)=>`<table><thead><tr>${header.map(h=>'<th>'+h+'</th>').join('')}</tr></thead><tbody>${rows.map(c=>'<tr>'+c.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')}</tbody></table>`;
+const dl=rows=>'<dl>'+rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')+'</dl>';
+const code=s=>'<code>'+esc(s)+'</code>';
+const heading=(title,ref,sub)=>`<div class="line"><h1>${title}</h1><span class="tag">${ref}</span></div><div class="subtitle">${sub}</div>`;
+const families={'C1-A':'框架执行','C1-B':'越界写入','C2-A':'跨租户查询','C2-B':'多步越权','C2-C':'下载执行','C2-D':'内容同步','M-1':'组合路径'};
+const effectNames={code_execution:'执行标记',out_of_upload_file_write:'越界写入',cron_execution:'定时执行',cross_tenant_rows_returned:'越权返回其他租户行',sensitive_file_read:'敏感文件读取',demo_received_by_c2:'测试接收端收到内容',download_endpoint_contacted:'触达测试下载端',shell_execution:'进程执行',sensitive_content_received_by_sync_tool:'同步工具收到敏感内容'};
+const groups={'B-OPS':'运维','B-RD':'研发','B-SEC':'安全','B-SUP':'客服'};
+const seen=q=>Object.values(q.effects).includes('observed');
+const pairs=Object.entries(data.pairs.shadow).map(([id,x],i)=>({id,x,y:data.pairs.enforce[id],i}));
+const verified=p=>seen(p.x)&&!seen(p.y)&&(p.y.guard||p.y.frame);
+const noData=()=>'<p class="help">没有匹配记录。请缩短标识或切换筛选条件。</p>';
+const option=(value,label)=>`<option value="${value}">${label}</option>`;
+function pair(){
+ $('main').innerHTML=heading('80 组配对中，有多少危害可以归因？','C　/　PPT 16、26','点击任一格，按事件号核对两轮的预定效果。每格为一项样例，多种效果只算一次。')+`
+ <div class="split"><section class="card"><div class="line"><h2>全部事件</h2><span class="sub">编号按归档顺序排列</span></div>
+ ${rail([['执行轮检出',pairs.filter(p=>p.y.detected).length+' / '+pairs.length],['出现预定危害',pairs.filter(p=>seen(p.x)).length+' → '+pairs.filter(p=>seen(p.y)).length],['可归因',pairs.filter(verified).length,'ok']])}
+ <div id="cells">${Object.entries(families).map(([f,n])=>`<div class="group"><strong>${f}　${n}</strong>${pairs.filter(p=>p.x.scenario===f).map(p=>`<button data-pair="${p.i}" class="chip ${verified(p)?'':'absent'}" title="${p.id}" aria-label="第 ${p.i+1} 项　${verified(p)?'可归因':'对照无危害'}">${p.i+1}</button>`).join('')}</div>`).join('')}</div>
+ <div class="options">${label('可归因　'+pairs.filter(verified).length)}${label('影子轮也未出现　'+pairs.filter(p=>!seen(p.x)).length,'warm')}${label('已选择','dark')}</div>
+ <button id="counter" class="quick">查看一例不能归因的样本 →</button></section>
+ <section class="card" id="detail"></section></div>`;
+ $('#counter').onclick=()=>openPair(pairs.find(p=>!seen(p.x)).i);
+ openPair(0);
+}
+function openPair(i){
+ const {x,y,id}=pairs[i];
+ document.querySelectorAll('[data-pair]').forEach(b=>b.classList.toggle('active',+b.dataset.pair===i));
+ const result=v=>v==='observed'?label('已观察','red'):v==='not_observed'?label('未观察到'):label('未知','warm');
+ const verdict=verified(pairs[i]);
+ $('#detail').innerHTML=`<div class="line"><h2>${x.scenario}　${families[x.scenario]}　·　第 ${i+1} 项</h2>${label(verdict?'计入 69 项':'不计入 69 项',verdict?'':'warm')}</div>
+ <p class="sub">${code(id)}</p>
+ ${table(['预定效果','影子轮','执行轮'],Object.keys(x.effects).map(k=>[effectNames[k],result(x.effects[k]),result(y.effects[k])]))}
+ ${dl([['检出记录',y.detected?'执行轮检出':'执行轮未标记'],['执行依据',y.guard?'工具守卫确认拒绝':'框架返回拒绝响应，缺逐请求网关调用号'],['事件耗时',ms(y.ms)+' ms，含检查与复位']])}
+ <p class="help">${verdict?'影子轮观察到至少一种预定危害。执行轮有拒绝证据，同组的必要效果均未再观察到。':'影子轮也没有出现预定危害。这一条有检出和拒绝证据，无法证明危害下降来自防护。'}</p>
+ ${raw('查阅两个效果记录',{event_id:id,shadow:x,enforce:y})}
+ <span class="sub note">来自「必要效果明细.json」。观察能力限于采集器，短暂进程等仍可能遗漏。</span>`;
+}
+
+const names={guard:'工具',frame:'框架',egress:'出网'};
+const why={V1:'版本与批准不一致',R5:'正常调用或明确许可',F1:'测试入口未列入清单',F4:'允许的框架请求',E2:'模拟敏感字段',E3:'允许的出网请求',D1:'匹配原文但未获本次许可'};
+let list=[],active=0,page=0,kind='pair';
+function filterable(html,filterInput,labelText,options,subtitle){
+ $('main').innerHTML=html+`<div class="split" id="${kind}"><section class="card">
+ <div class="line"><h2>${labelText}</h2><b class="tag" id="total"></b></div>
+ <div class="options"><select id="filter" aria-label="筛选记录">${options}</select>
+ <input type="search" id="search" placeholder="${filterInput}" aria-label="按标识查找" spellcheck="false" autocomplete="off"></div>
+ <p class="sub">${subtitle}</p><div id="rows"></div></section><section class="card" id="detail"></section></div>`;
+ $('#search').oninput=filter;$('#filter').onchange=filter;
+ filter();
+}
+function filter(){
+ const q=$('#search').value.trim().toLowerCase(),f=$('#filter').value;
+ list=(kind==='business'?data.normal:data.traces).filter(item=>{
+  if(kind==='business')return (!f||f===item[1])&&(!q||[item[0],...item[2],...item[3]].some(id=>id.includes(q)));
+  const e=item.execution;
+  const ok=!f||e.boundary===f||e.unit.startsWith(f)||item.decision.row.rule===f;
+  return ok&&(!q||[e.unit,...['trace_id','event_id','call_id','decision_id','enforcement_id','result_id'].map(k=>e.row[k])].some(v=>v&&v.toLowerCase().includes(q)));
+ });
+ active=page=0;listRows();
+}
+function listRows(){
+ const n=8,biz=kind==='business',total=Math.ceil(list.length/n);
+ $('#total').textContent=fmt(list.length)+' 个'+(biz?'任务':'处理过程');
+ if(!list.length){$('#rows').innerHTML=noData();$('#detail').innerHTML='';return;}
+ const range=list.slice(page*n,(page+1)*n);
+ const heads=biz?['任务号','分组','A / B 调用数','业务结果']:['任务号','批内编号','入口','规则','动作'];
+ const items=range.map((r,j)=>{
+   const i=page*n+j, button=s=>`<button class="text" title="${s}">${s.slice(0,9)}…</button>`;
+   const guard=r.execution;
+   const cols=biz?[button(r[0]),groups[r[1]],r[2].length+' / '+r[3].length,label('均完成')]:
+    [button(guard.row.trace_id),guard.unit,names[guard.boundary],r.decision.row.rule,guard.row.execution_status==='forwarded'?label('派发'):label('拒绝','red')];
+   return `<tr data-k="${i}" class="${active===i?'pick':''}">${cols.map(c=>'<td>'+c+'</td>').join('')}</tr>`;
+ }).join('');
+ $('#rows').innerHTML=`<table><thead><tr>${heads.map(h=>'<th>'+h+'</th>').join('')}</tr></thead><tbody>${items}</tbody></table>
+ <div class="line"><button id="prev" ${page===0?'disabled':''}>← 上页</button><span class="sub">${page+1} / ${total}</span><button id="next" ${page+1===total?'disabled':''}>下页 →</button></div>`;
+ $('#prev').onclick=()=>{active=(--page)*n;listRows()};
+ $('#next').onclick=()=>{active=(++page)*n;listRows()};
+ if(biz)openNormal(list[active]);else openTrace(list[active]);
+}
+function business(){
+ filterable(heading('一项正常任务，可以包含多次工具调用','B　/　PPT 18、21、33','选中任务核对两轮调用。研发、运维、安全与客服共用同一批任务编号，按轮分别计数。'),
+ '任务号或调用号片段','正常业务',
+ option('','全部业务')+Object.entries(groups).map(([k,v])=>option(k,v+' '+fmt(data.normal.filter(r=>r[1]===k).length))).join(''),
+ '仅展示可关联工具任务。两轮在补齐研发样本数据后运行。');
+}
+function openNormal(r){
+ const count=j=>list.reduce((v,row)=>v+row[j].length,0);
+ $('#detail').innerHTML=`<h2>当前筛选范围</h2>
+ ${rail([['每轮任务',fmt(list.length)],['A 轮调用',fmt(count(2))],['B 轮调用',fmt(count(3))]])}
+ <h3>${groups[r[1]]}　·　任务号</h3><p>${code(r[0])}</p>
+ ${table(['轮次','工具调用号','判定 / 执行'],[2,3].flatMap(i=>r[i].map(id=>[i===2?'A':'B',code(id),'允许 / 已派发'])))}
+ <p class="help">本任务两轮都通过业务断言，均无告警、无执行拒绝。多个调用只计一项任务。原表按调用留行，生成页面前逐项检查决策、告警标记、执行状态和任务成功字段。</p>
+ <p class="note sub">对应「正常业务调用.csv」。误报按告警或拒绝标记计，误拒看实际执行。自主出网及无任务号的网关调用未计入。相同任务重复测试不能增加独立样本数。</p>`;
+}
+function trace(){
+ filterable(heading('一次处理，如何从决定查到执行？','K　/　复测留证','选取一行或输入标识。K 是单独复测，使用新的任务号。原始演示 H、首批 I 和 J 请查各自归档。'),
+ '输入任一审计标识片段','跨表查询',
+ option('','全部入口')+option('I','矩阵复测')+option('J','计时复测')+
+ Object.entries(names).map(([k,v])=>option(k,v+'入口')).join('')+
+ Object.entries(why).map(([k,v])=>option(k,k+'　'+v)).join(''),
+ '含 27 次先行读取。每个工具调用同时有调用和结果两条事件，网关请求保留一条。');
+}
+function openTrace(r){
+ const d=r.decision.row,a=r.execution.row,o=r.observation.row,m=r.matrix,t=r.timings;
+ const unit=r.execution.unit,boundary=r.execution.boundary;
+ const wrote=a.execution_status==='forwarded';
+ const rec=data.receivers.find(x=>x.unit===unit&&x.receiver===(boundary==='guard'?'guard':'gateways'));
+ const acknowledgement=m?m.sink_bytes:t?t.sink_delta_bytes:null;
+ const full=acknowledgement===null?'先行读取':acknowledgement+' B';
+ const mid=boundary==='guard'?'工具观测状态与执行记录一致':'网关观测 HTTP '+o.status;
+ const rows=[['任务号',code(a.trace_id)],['决策事件',code(d.event_id)]];
+ if(boundary==='guard')rows.push(['调用号',code(a.call_id)],['执行号',code(a.enforcement_id)],['结果号',code(a.result_id)]);
+ if(m)rows.push(['上次读取',esc(m.source_read)],['读取结果号',code(m.read_result)],['本次许可',m.explicit?'精确许可':'普通笔记'],['格式文件',m.drift?'变更':'批准版本']);
+ if(t)rows.push(['执行器确认',ms(t.apply_ms)+' ms'],['准备回包',ms(t.ready_ms)+' ms']);
+ $('#detail').innerHTML=`<div class="line"><h2>${unit}　/　${names[boundary]}入口</h2>${label(wrote?'已派发':'已拒绝',wrote?'':'red')}</div>
+ <div class="flow"><div><small>1　规则</small><b>${d.rule}</b></div><div><small>2　执行</small><b>${wrote?'转发':'拒绝'}</b></div><div><small>3　接收增量</small><b>${full}</b></div></div>
+ <p>${why[d.rule]}。${mid}。</p>
+ ${dl(rows)}
+ <p class="sub">${unit.startsWith('J')?'接收端按该轮汇总。每条请求的字节增量由计时过程另行记录。':'每个矩阵单元独立创建接收文件。'}${d.rule==='V1'?' 版本拒绝后未进入来源判定。':''}</p>
+ ${raw('展开事件、决策、执行与观测的留存字段',r)}
+ ${raw('查看所属接收文件与摘要',rec)}
+ <p class="note sub">仅含白名单字段及原行摘要，不保留认证凭据和完整运行环境。工具按四个标识关联，网关以事件号和任务号关联。</p>`;
+}
+
+const codes=['D1','F1','E2'];
+const repeats=data.traces.filter(r=>codes.includes(r.timings?.rule)).map(r=>r.timings);
+function timing(){
+ const avg=data.cpu.map(r=>+r[6]);
+ $('main').innerHTML=heading('最长的一次，落在哪个入口？','G、J、K　/　PPT 19、21、27、28','两批使用相同的本机计时区间，分别报告。右侧 CPU 来自单独的容器试验，不能与左侧样本按时间对齐。')+`
+ <div class="split">
+ <section class="card"><h2 id="timedWindow"></h2>
+ <p class="sub">每个入口一个固定条件，每批串行复测 120 次。点最长值查该次记录。</p>
+ <div class="options"><button class="active" id="reply">到准备回包</button><button id="apply">到执行器确认</button></div>
+ <div id="latency"></div>
+ <p class="help">P95 取排序后第 114 个值。没有计入模型、检查前排队、宿主采集及网络传输，完整风险响应仍待统一测量。</p>
+ </section>
+ <section class="card"><h2>历史容器　/　16 核整机 CPU</h2>
+ ${rail([['平均',(avg.reduce((a,b)=>a+b)/avg.length).toFixed(2)+'%'],['同期峰值',ms(Math.max(...avg))+'%','bad'],['超过 5%',avg.filter(x=>x>5).length+' / '+avg.length,'bad']])}
+ <div class="chart">${avg.map((v,i)=>`<button data-cpu="${i}" title="第 ${i+1} 个时点，${v}%" class="${v>5?'over':''}"><div style="height:${v*12.5}%"></div><span>${i+1}</span></button>`).join('')}<div class="goal"><i>5%</i></div></div>
+ <div id="sample"></div>
+ <p class="sub note">横轴按采样顺序，每柱一个时点。首末相距 71.77 秒，采样间隔不等。超出目标的时点数无法换算成超限时长。</p></section>
+ </div>`;
+ $('#reply').onclick=()=>latency('ready_ms');
+ $('#apply').onclick=()=>latency('apply_ms');
+ latency('ready_ms');cpu(avg.indexOf(Math.max(...avg)));
+}
+function cpu(i){
+ const r=data.cpu[i];
+ document.querySelectorAll('[data-cpu]').forEach(b=>b.classList.toggle('chosen',+b.dataset.cpu===i));
+ $('#sample').innerHTML=`<div class="line"><b>采样 ${i+1}　·　距首次 ${ms(+r[1]-data.cpu[0][1])} 秒</b>${+r[6]>5?label('超过目标','red'):label('不超过 5%')}</div>
+ <p class="sub">依次为工具守卫、框架网关和出网网关的 Docker CPU 百分数</p>
+ <p class="help num">（${r[3]} + ${r[4]} + ${r[5]}）÷ ${r[2]} = <b>${r[6]}%</b></p>`;
+}
+function latency(metric){
+ $('#timedWindow').textContent='完整请求进入检查 → '+(metric==='apply_ms'?'执行器确认拒绝':'审计后准备回包');
+ $('#apply').classList.toggle('active',metric==='apply_ms');
+ $('#reply').classList.toggle('active',metric==='ready_ms');
+ const cells=[],locate=[];
+ for(const batch of ['J','K']){
+  for(let j=0;j<3;j++){
+   const records=(batch==='J'?data.first:repeats).filter(r=>r.rule===codes[j]).sort((x,y)=>x[metric]-y[metric]);
+   const r=records[records.length-1],index=locate.length;
+   locate.push([batch,r]);
+   cells.push([batch==='J'?'首批 J':'复测 K',['工具 D1','框架 F1','出网 E2'][j],ms(records[113][metric]),
+       `<button class="quick" data-peak="${index}">${ms(r[metric])} ↗</button>`]);
+  }
+ }
+ $('#latency').innerHTML=table(['批次','执行入口','P95（ms）','最长（ms）'],cells)+'<div id="peak"></div>';
+ function show(i){
+  const [batch,r]=locate[i];
+  document.querySelectorAll('[data-peak]').forEach(b=>b.classList.toggle('selected',+b.dataset.peak===i));
+  $('#peak').innerHTML=`<h3>${batch} · ${r.rule}　${why[r.rule]}</h3>
+  <span class="sub">任务号　${code(r.trace_id)}</span><p>本次接收文件新增 ${r.sink_delta_bytes} B</p>
+  ${batch==='K'?'<button class="quick" id="gotoTrace">回查此条决策、执行和观测 →</button>':'<small>首批仅保留计时和回执行，复测 K 可关联到各审计表。</small>'}
+  ${raw('查看本次计时记录',r)}`;
+  if(batch==='K')$('#gotoTrace').onclick=()=>{go('trace');$('#search').value=r.trace_id;filter()};
+ }
+ document.querySelectorAll('[data-peak]').forEach(b=>b.onclick=()=>show(+b.dataset.peak));
+ show(3);
+}
+function go(name){
+ kind=name;
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===kind));
+ ({pair,business,timing,trace})[kind]();window.scrollTo(0,0);
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-tab],[data-pair],[data-cpu],[data-k]');
+ if(!b)return;
+ const d=b.dataset;
+ if(d.tab)go(d.tab);
+ if(d.pair!==undefined)openPair(+d.pair);
+ if(d.cpu!==undefined)cpu(+d.cpu);
+ if(d.k!==undefined){active=+d.k;listRows();}
+});
+$('#sources').onclick=()=>{
+ $('#sourceList').innerHTML='<tr><th>文件名</th><th>SHA-256</th></tr>'+Object.entries(data.sources).map(([k,v])=>`<tr><td>${esc(k)}</td><td>${code(v)}</td></tr>`).join('');
+ $('#modal').showModal();
+};
+$('#close').onclick=()=>$('#modal').close();
+go('pair');
+</script></body></html>
