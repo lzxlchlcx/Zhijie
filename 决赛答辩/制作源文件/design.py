@@ -99,7 +99,10 @@ class Page:
         self.num,self.meta,self.album=num,meta,album
         self.slide=deck.slides.add_slide(deck.slide_layouts[6])
         self.S=self.slide.shapes
-        self.slide._element.cSld.set("name",meta["title"])
+        # Impress resolves backward hyperlinks as localized default slide names.
+        # Keep backward destinations unnamed. Visible page titles stay editable.
+        if num not in (22,23):
+            self.slide._element.cSld.set("name",meta["title"])
         self.phase=PHASES[num-1] if num<=MAIN else 8
         self.dark=num in (1,3,10,14,16,22,23)
         self.ink=WHITE if self.dark else INK
