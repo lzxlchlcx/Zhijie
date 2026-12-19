@@ -11,22 +11,27 @@
     "ppt/media/image3.png"
   ],
   "external_targets": 0,
-  "live_shapes": 1106,
+  "live_shapes": 1127,
   "chart_workbooks": 1,
   "speaker_seconds": 870,
-  "narration_characters": 3001,
+  "narration_characters": 2881,
   "timing_imported": 45,
   "15分钟答辩讲稿页数": 14,
   "评委问答页数": 5,
+  "报告指标补充说明页数": 2,
   "sha256": {
-    "图示素材/技术图解-可编辑.pptx": "5012433161a89fc3278eb148bc66ba425e642ce3942e89f0106029deb5add700",
-    "演示系统/index.html": "29fb7b52c44ca2f87b21a5a11eb8fc0d08a9514d69d041099bdc182170502788",
-    "知界-全国总决赛答辩.pdf": "0ee0d4f8125fece7c3eb58cc8a5b2df3d509f44e4797fd39f255711137dd0ede",
-    "知界-全国总决赛答辩.pptx": "2ed88bf908164e1babe90e9f5ff0ae483df0e470091b535a50adc0e223ad9eb9",
-    "知界-离线交班演示.html": "d4716c4826e4e8ff5c88cf436f9c52a6e9c3dbbb165d3472a90ae023109d6567",
-    "答辩手册/15分钟答辩讲稿.docx": "7ab665e6779ac31af471f30b745798ba45ba7e7bc1d16e25efcff1e21dd1b943",
-    "答辩手册/15分钟答辩讲稿.pdf": "43084efc88f54a773140291e3a2c7107e3a9129bd313c20ac4ad1def6a2a419c",
-    "答辩手册/评委问答.docx": "84d47ac06b105b2bc5fd6a54b8251f35c1b0a61a27a739ef111ce2e8eb27d974",
-    "答辩手册/评委问答.pdf": "acbc5c57fe3b6f7fb40f48e8f2e6dacf526dbc28a27069dd60086718123f7789"
+    "制作源文件/rehearse.html": "3879fa422e74be1bda179439cf87cc875f2923a205f9b39548de46d73871049a",
+    "图示素材/技术图解-可编辑.pptx": "c5cefa6417f356b99edce1d8947d99ae498c90ffc9e956d43f80ba5e650dace3",
+    "演示系统/index.html": "6152c7745fb74a6e288eba9dd208a0279016993c24c234300e664eaa584c9d9b",
+    "知界-全国总决赛答辩.pdf": "7fb56a0ec9d0869e4134cf56681566d205e899d221d67b901de7d0b1431a2366",
+    "知界-全国总决赛答辩.pptx": "1e28e146047c930468da9a768719eb2ff87d69feb1ed1ed30d2e6fa3d61a361d",
+    "知界-离线交班演示.html": "a5dabdf9a2bab44f4f300fa3d1f5f8f9c6e7222b1c7c8ca35e07d0ab1ddd57d7",
+    "答辩手册/15分钟答辩讲稿.docx": "54ce3fb9aaf0c22f10ebc14133ee0cabaffd0ea742119e35d71e4e2570409f78",
+    "答辩手册/15分钟答辩讲稿.pdf": "5d87f6b566a5ebee34ce1c40b59a4ee021f8b9049cb7b6e932c7eb0b4abe3b01",
+    "答辩手册/报告指标补充说明.docx": "460e6282baba72f41387866f99fc45145ae9498d66a5dcfb2cb2c03c6b28c0af",
+    "答辩手册/报告指标补充说明.pdf": "5e549199de30a87468eaf89a6536718dca3ced332a3beb4207e02cd766daa673",
+    "答辩手册/计时排练.html": "61127118e9f7d387760f41b442eb85971ddf543b29c32e5c6c38c3064ea419cf",
+    "答辩手册/评委问答.docx": "6c336baa5ca9906fc86dd6a94a7bd5b0b1f4a47cc9ba719776879deffc59decb",
+    "答辩手册/评委问答.pdf": "71adba0390f7d3ab869464a0c5691d172659505256333a9d57bc6a3e9ea068f0"
   }
 }

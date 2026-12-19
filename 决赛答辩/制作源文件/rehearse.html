@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知界 · 计时排练</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 "Microsoft YaHei","PingFang SC",sans-serif;background:#eef3f9;color:#102541}
+nav,header,footer,.row{display:flex;align-items:center;gap:1em}
+nav{padding:1em 3vw;background:#0b2247;color:white;justify-content:space-between}
+.brand{font-size:1.15em;font-weight:700}
+button,select{font:inherit;cursor:pointer;color:#112647;background:white;border:1px solid #ced9e6;border-radius:7px;padding:.44em .87em}
+button:hover,select:hover{border-color:#225edd}
+button:disabled{cursor:default;opacity:.4}
+select{width:26vw;max-width:400px}
+#time,#pace{font:700 1.5em/1.3 Arial;letter-spacing:.025em}
+#time.late{color:#ffb39e}
+#start{background:#1259d5;border-color:#1259d5;color:white;min-width:7.5em}
+#bar{background:#dae1ec;height:6px;position:relative}
+#fill{height:100%;width:0;background:#008064}
+#target{position:absolute;top:0;height:100%;width:3px;background:#133a86}
+main{display:grid;grid-template-columns:1.72fr 1fr;gap:1.4vw;width:94vw;margin:2.7vh auto 0}
+img{width:100%;display:block;box-shadow:0 3px 10px #0c264d11;border-radius:4px}
+article{min-width:0}
+header{justify-content:space-between;padding-bottom:1em}
+header strong{color:#1058cf} header span,.sub{color:#536981}
+aside{background:white;border:1px solid #dce5f0;padding:1.45em 1.6em;border-radius:13px}
+#instruction{font-weight:bold;color:#1058cf;font-size:1.1em}
+#speech,#link{font-size:clamp(19px,1.6vw,31px);margin:.7em 0;line-height:1.7}
+#link{color:#00715b;font-weight:bold}
+#live{border-left:4px solid #018073;background:#edf9f6;color:#006e5c;padding:.55em 1em}
+aside hr{border:none;border-top:1px solid #dfe6ef;margin:1.4em 0}
+footer{padding:1.2em 0;justify-content:space-between;flex-wrap:wrap}
+#next{background:#1259d5;color:white;border-color:#1259d5}
+#pace{font-size:1.14em;color:#007460}
+#pace.late{color:#b63343}
+#hint{padding:.6em .9em;background:#dee9f9;border-radius:8px;color:#154993}
+#notes{margin-top:1em}
+#navigator{display:flex;gap:.33em;flex-wrap:wrap}
+#navigator button{width:2.12em;padding:.2em 0;font-size:.9em;border-radius:4px}
+#navigator .on{background:#102747;color:white}
+#training:not([hidden]){position:fixed;inset:0;z-index:10;background:#142749;display:flex;flex-direction:column;align-items:center}
+#training .status{color:white;display:flex;align-items:center;gap:1.2em;flex-wrap:wrap;justify-content:space-between;width:98%;min-height:3.4em;margin:2px 0}
+#training b{font:700 1.4em/1.2 Arial;color:#89e5d0}
+#training button,#switch{padding:.3em .8em}
+#training .row{gap:.6em}
+#switch{color:#fff;background:#007460;border-color:#007460;margin-top:.65em;display:block}
+#demoBox{flex:1;position:relative;width:100%;overflow:hidden}
+#demoFrame{border:0;position:absolute;transform-origin:top left;background:#f0f5fa}
+#save{font-size:.9em;color:#1058cf;padding:.22em .75em}
+#result{font-weight:700;color:#0c3e9f;margin:.7em 0}
+@media(max-width:930px){#training .status{font-size:12px;gap:.4em}}
+@media(max-width:1030px){nav{flex-wrap:wrap}.row{gap:.5em}main{grid-template-columns:1fr}#speech,#link{font-size:18px}select{width:55vw}}
+@media(max-height:770px) and (min-width:1031px){body{font-size:14px}#speech,#link{font-size:1.38em}nav{padding:.55em 3vw}main{margin-top:1.6vh}aside{padding:1em 1.3em}footer{padding:.7em 0}header{padding-bottom:.64em}}
+</style></head>
+<body>
+<div id="reader">
+<nav><div class="brand">知界　/　计时排练</div><select id="page" aria-label="跳到主讲页"></select>
+<div class="row"><span id="time">00:00</span><span> / 14:30</span><button id="start">开始计时</button><button id="reset">重置</button></div></nav>
+<div id="bar"><div id="fill"></div><div id="target"></div></div>
+<main><article><header><strong id="current"></strong><span id="goal"></span></header>
+<img id="slide" alt="此时投影应显示的内容">
+<footer><div class="row"><button id="back">← 上一步</button><button id="next">下一步 →</button></div>
+<strong id="pace"></strong></footer>
+<div id="navigator"></div>
+<div id="notes" class="sub">空格计时或暂停，方向键切换原生分组对应的静态画面。第 13 页可切入交互演示。选页和重置会开始新一轮，请先保存记录。</div>
+<div id="result" aria-live="polite"></div>
+<button id="save" disabled>导出排练时间表 CSV</button>
+</article>
+<aside>
+<div id="instruction"></div>
+<div id="speech"></div>
+<div id="link"></div><div id="live" hidden><div id="liveHint"></div><button id="switch">走路线 B　进入交班演示</button></div>
+<hr>
+<div class="sub" id="upnext"></div>
+<p id="hint"></p>
+<div class="sub">目标 14:30，现场上限按 15:00 排练。计时含点击、说话与衔接，最终页留 30 秒缓冲。</div>
+</aside>
+</main>
+</div>
+<section id="training" hidden aria-label="路线 B 交班工作台">
+<div class="status"><div class="row"><b id="dclock"></b><strong>至 10:30</strong></div>
+<span id="prompt"></span><div class="row"><button id="resume"></button><button id="leave">回第 13 页</button><button id="skip">转第 16 页 →</button></div></div>
+<div id="demoBox"><iframe id="demoFrame" title="离线交班工作台" sandbox="allow-scripts allow-downloads"></iframe></div>
+</section>
+<script>
+const plan=__BUILDS__;
+const demo=__DEMO__;
+const el=id=>document.getElementById(id);
+const time=n=>Math.floor(n/60).toString().padStart(2,'0')+':'+Math.floor(n%60).toString().padStart(2,'0');
+let pos=0, since=null, elapsed=0, origin=0, ended=false;
+let marks=[], pauses=0, route='A';
+const clock=()=>elapsed+(since===null?0:(performance.now()-since)/1000);
+function mark(event,goal=plan[pos].at){
+ const t=clock();
+ marks.push([event,plan[pos].page,plan[pos].step,goal,t.toFixed(2),(t-goal).toFixed(2),time(t)]);
+ el('save').disabled=false;
+}
+function pause(){elapsed=clock();since=null;}
+function toggle(){
+ if(ended){reset();return;}
+ if(since!==null){pause();pauses++;mark('暂停');}
+ else{since=performance.now();mark(marks.length?'继续':'开始');}
+ update();
+}
+function update(){
+ const t=clock(), end=(plan[pos+1]?.at??870)-t;
+ el('time').textContent=time(t);el('time').classList.toggle('late',t>=870);
+ el('fill').style.width=Math.min(100,100*t/900)+'%';
+ el('target').style.left=100*(plan[pos+1]?.at??870)/900+'%';
+ el('pace').textContent=ended?'本次用时 '+time(t-origin):end>=0?'距下个节点  '+time(Math.ceil(end)):'本步超时 '+time(Math.abs(end));
+ el('pace').classList.toggle('late',end<0);
+ el('start').textContent=ended?'再练一次':since===null?elapsed===origin?'开始计时':'继续':'暂停计时';
+ if(!el('training').hidden){
+   el('dclock').textContent=time(t);el('resume').textContent=since===null?'开始计时':'暂停计时';
+   const cue=t<522?'真实守卫与合成工具的归档，固定候选动作。':t<550?'按 R、空格。看读取、换会话、拟发送和来源检查。':
+     t<570?'看 86 B 与 0 B。打开「查验记录」核对回执。':t<590?'Esc 关闭，按 2、3 对照普通进度和获批原文。':
+     t<610?'按 4、5，查看版本变更与恢复。':t<630?'按 1 复位，收束联合判定，准备回到第 16 页。':'演示时段已过，请转第 16 页。';
+   el('prompt').textContent=cue;
+ }
+}
+function reset(index=0){
+ ended=false;since=null;pos=index;origin=elapsed=plan[pos].at;marks=[];pauses=0;route='A';
+ el('result').textContent='';el('save').disabled=true;draw();
+}
+function move(n,why=''){
+ if(ended)return;
+ if(n===1&&pos===plan.length-1){
+   pause();ended=true;
+   if(marks.length){
+    mark('结束',870);
+    const gap=900-elapsed;
+    el('result').textContent=(origin?'分段练习　':'整场练习　')+'路线 '+route+'　暂停 '+pauses+' 次　'+
+      (gap>=0?'距 15:00 剩余 ':'超过 15:00 ')+time(Math.round(Math.abs(gap)))+'。暂停时长未计入。';
+   } else el('result').textContent='未启动计时，本轮为逐步预览。';
+   draw();return;
+ }
+ pos=Math.max(0,Math.min(plan.length-1,pos+n));
+ if(!marks.length)origin=elapsed=plan[pos].at;
+ if(marks.length)mark(why||(n<0?'返回':plan[pos].step?'点击':'翻页'));
+ draw();
+}
+function draw(){
+ const s=plan[pos], next=plan[pos+1];
+ el('current').textContent='第 '+s.page+' / 22 页　·　'+(s.step?'点击 '+s.step+' / '+s.count:'初始画面');
+ el('goal').textContent='计划 '+time(s.at)+' – '+time(next?.at??870);
+ el('page').value=s.page;el('slide').src=s.src;
+ el('instruction').textContent=s.instruction;
+ el('speech').textContent=s.speech;el('link').textContent=s.link;
+ el('live').hidden=!s.live;
+ if(s.live)el('liveHint').textContent=s.live;
+ el('upnext').textContent=next?'下一步　'+time(next.at)+'　'+(next.step?'点击 '+next.step:'翻到 '+next.page+' 页'):'最后一句　'+time(870);
+ el('hint').textContent=next?(next.step?next.instruction:next.title):'讲完后点击“结束计时”，停留在致谢页。';
+ el('back').disabled=pos===0||ended;
+ el('next').disabled=ended;
+ el('next').textContent=ended?'已结束':!next?'结束计时':next.step?'点击 '+next.step+' →':'翻页 →';
+ document.querySelectorAll('#navigator button').forEach(b=>b.classList.toggle('on',Number(b.textContent)===s.page));
+ update();
+}
+plan.forEach((s,i)=>{
+ if(s.step!==0)return;
+ const slot=new Option(s.page+'　'+s.title,s.page);
+ el('page').add(slot);const b=document.createElement('button');b.textContent=s.page;b.title=s.title;
+ b.onclick=()=>reset(i);el('navigator').append(b);
+});
+el('page').onchange=e=>{reset(plan.findIndex(s=>s.page===Number(e.target.value)));e.target.blur();};
+el('back').onclick=()=>move(-1);el('next').onclick=()=>move(1);
+el('start').onclick=toggle;el('reset').onclick=()=>reset();
+const frame=el('demoFrame');
+function fitFrame(){
+ const viewport=el('demoBox'), w=viewport.clientWidth, h=viewport.clientHeight;
+ const ratio=Math.min(1,w/1280,h/720);
+ if(ratio<=0)return;
+ frame.style.cssText='width:'+Math.floor(w/ratio)+'px;height:'+Math.floor(h/ratio)+'px;transform:scale('+ratio+')';
+}
+addEventListener('resize',fitFrame);
+el('switch').onclick=()=>{
+ route='B';if(marks.length)mark('进入工作台',510);
+ el('reader').inert=true;el('training').hidden=false;
+ frame.onload=()=>{if(!el('training').hidden)frame.focus();};
+ frame.srcdoc=demo;fitFrame();update();
+};
+el('resume').onclick=()=>{toggle();frame.focus();};
+function leave(toStats){
+ el('reader').inert=false;el('training').hidden=true;frame.removeAttribute('srcdoc');
+ if(toStats)move(plan.findIndex(s=>s.page===16)-pos,'演示结束');
+ else{if(marks.length)mark('切回主讲');draw();}
+ el('next').focus({preventScroll:true});
+}
+el('leave').onclick=()=>leave(false);el('skip').onclick=()=>leave(true);
+el('save').onclick=()=>{
+ const rows=[['事件','页码','点击序号','计划秒','累计秒','偏差秒','累计分秒'],...marks];
+ const url=URL.createObjectURL(new Blob(['\uFEFF',rows.map(r=>r.join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;a.download='知界-排练-'+route+'-'+Date.now()+'.csv';a.click();
+ setTimeout(()=>URL.revokeObjectURL(url),2000);
+};
+addEventListener('keydown',e=>{
+ if(!el('training').hidden||e.target.tagName==='SELECT'||e.repeat||e.metaKey||e.ctrlKey||e.altKey)return;
+ if(e.key===' '){e.preventDefault();toggle();}
+ if(e.key==='ArrowRight')move(1);if(e.key==='ArrowLeft')move(-1);
+});
+draw();setInterval(update,200);
+</script></body></html>

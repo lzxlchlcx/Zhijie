@@ -123,7 +123,7 @@ def inspect_ppt():
 
 def inspect_docs():
     which=base/"答辩手册"
-    for title in ("15分钟答辩讲稿","评委问答"):
+    for title,page_count in (("15分钟答辩讲稿",14),("评委问答",5),("报告指标补充说明",2)):
         docx=which/(title+".docx")
         with zipfile.ZipFile(docx) as z:
             need(z.testzip() is None,title)
@@ -134,7 +134,7 @@ def inspect_docs():
             combined=clean("".join(p.get_text() for p in pdf))
             need(all(clean(t) in combined for t in words if len(clean(t))>1),("handout text",title,
                 [t[:35] for t in words if len(clean(t))>1 and clean(t) not in combined][:3]))
-            need(len(pdf)==(14 if title.startswith("15") else 5),("pagination",title,len(pdf)))
+            need(len(pdf)==page_count,("pagination",title,len(pdf)))
             if title.startswith("15"):
                 need(combined.count("/点击")==45,("instructions",combined.count("/点击")))
                 for i,m in enumerate(pages[:MAIN]):

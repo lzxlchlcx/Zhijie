@@ -76,8 +76,9 @@ def main():
     args=p.parse_args()
     with tempfile.TemporaryDirectory(prefix="zhijie-render-") as tmp:
         pipe="pipe,name=zj"+uuid.uuid4().hex+";urp;"
+        display_args=[] if load.__name__=="play" else ["--headless"]
         proc=subprocess.Popen([args.soffice, "-env:UserInstallation="+Path(tmp).as_uri(),
-                 "--headless","--norestore","--nologo","--accept="+pipe+"StarOffice.ComponentContext"])
+                 *display_args,"--norestore","--nologo","--accept="+pipe+"StarOffice.ComponentContext"])
         desktop=None
         try:
             base=uno.getComponentContext()
