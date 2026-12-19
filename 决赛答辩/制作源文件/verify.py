@@ -58,6 +58,19 @@ def parts(z,depth=0):
 def mmss(n):
     return f"{n//60:02d}:{n%60:02d}"
 
+def inspect_cpu(z):
+    books=[n for n in z.namelist() if n.endswith(".xlsx")]
+    need(len(books)==1,"CPU workbook count")
+    data=json.loads((base/"实验核查/核查汇总.json").read_bytes())["G"]["container_cpu"]["samples"]
+    with zipfile.ZipFile(io.BytesIO(z.read(books[0]))) as book:
+        sheet=E.fromstring(book.read("xl/worksheets/sheet1.xml"))
+        rows=sheet.findall(".//{*}row")[1:]
+        need(len(rows)==len(data)==18,"CPU sample count")
+        for n,(row,val) in enumerate(zip(rows,data,strict=True),2):
+            cell={c.get("r"):float(c.find("{*}v").text) for c in row if c.get("t")!="s"}
+            need(abs(cell["B"+str(n)]-val)<1e-7 and cell["C"+str(n)]==5,("CPU chart row",n))
+    return len(rows)
+
 def inspect_ppt():
     with zipfile.ZipFile(ppt) as z, fitz.open(ppt.with_suffix(".pdf")) as pdf:
         parts(z)
@@ -119,6 +132,11 @@ def inspect_ppt():
         need(stats["speaker_seconds"]==870 and stats["manual_builds"]==45,stats)
         need(len(stats["presentation_media"])==3,stats)
         need(stats["chart_workbooks"]==1,"chart data")
+        stats["verified_cpu_points"]=inspect_cpu(z)
+    with zipfile.ZipFile(base/"图示素材/技术图解-可编辑.pptx") as album:
+        n=len(E.fromstring(album.read("ppt/presentation.xml")).find("{*}sldIdLst"))
+        need(n==20 and inspect_cpu(album)==18,"figure deck")
+        stats["diagram_slides"]=n
 
 
 def inspect_docs():

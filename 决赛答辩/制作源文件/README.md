@@ -72,6 +72,7 @@ python3 -B 制作源文件/check_ui.py --out "$work" --live
 python3 -B 制作源文件/check_audit.py --out "$work"
 python3 -B 制作源文件/check_rehearsal.py --out "$work"
 python3 -B 制作源文件/check_timed_route.py --output "$work/route-b.json"
+python3 -B 制作源文件/check_timed_route.py --virtual --output "$work/virtual-b.json"
 ```
 
 4. **实际放映抽查与按时序检查**。仅在专用 Xvfb 虚拟显示器中运行，需 xvfb-run、X11、Xtst、可在该解释器导入的 UNO 与 Pillow，以及 LibreOffice 图形界面。试验窗口使用 1440×810 的无窗口管理器会话，按本次实测的放映区域与页脚坐标点选，其他版本如有偏移需按实际窗口校准。检查仅写入像素摘要、索引和时间，不录屏。原生放映与真实 PowerPoint、WPS 在最终设备上的表现需要分别确认。
@@ -94,4 +95,4 @@ python3 -B 制作源文件/check_delivery.py
 python3 -B 审阅与验收/independent.py
 ```
 
-重新生成演示稿或排练页后，原验收记录不再适用。确认新放映检查完整通过，再分别将 links.json、route-a.json、route-b.json 按「审阅与验收」目录下的「放映逐步与跳转」「主讲计时」「交互路线计时」同名文件保存。
+带 --virtual 的浏览器检查使用模拟时钟，单独存为「交互路线模拟检查.json」，只验证操作顺序。重新生成演示稿或排练页后，原验收记录不再适用。确认新放映检查完整通过，再分别将 links.json、route-a.json、route-b.json 按「审阅与验收」目录下的「放映逐步与跳转」「主讲计时」「交互路线计时」同名文件保存。

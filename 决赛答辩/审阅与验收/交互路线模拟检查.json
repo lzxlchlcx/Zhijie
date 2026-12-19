@@ -1,0 +1,359 @@
+{
+  "file_sha256": "3efdde26c3e773ce11a225d34ffab2438320b1bddbcf80b62ce30458d4e7336f",
+  "method": "Simulated route B timeline for fast regression, not a wall-time measurement",
+  "start_utc": "2026-12-19T18:20:29.398250+00:00",
+  "human_narration": false,
+  "steps": [
+    {
+      "plan_s": 0,
+      "actual_s": 0,
+      "event": "slide 1 build 0"
+    },
+    {
+      "plan_s": 20,
+      "actual_s": 20,
+      "event": "slide 2 build 0"
+    },
+    {
+      "plan_s": 31,
+      "actual_s": 31,
+      "event": "slide 2 build 1"
+    },
+    {
+      "plan_s": 41,
+      "actual_s": 41,
+      "event": "slide 2 build 2"
+    },
+    {
+      "plan_s": 60,
+      "actual_s": 60,
+      "event": "slide 3 build 0"
+    },
+    {
+      "plan_s": 72,
+      "actual_s": 72,
+      "event": "slide 3 build 1"
+    },
+    {
+      "plan_s": 85,
+      "actual_s": 85,
+      "event": "slide 3 build 2"
+    },
+    {
+      "plan_s": 100,
+      "actual_s": 100,
+      "event": "slide 4 build 0"
+    },
+    {
+      "plan_s": 112,
+      "actual_s": 112,
+      "event": "slide 4 build 1"
+    },
+    {
+      "plan_s": 124,
+      "actual_s": 124,
+      "event": "slide 4 build 2"
+    },
+    {
+      "plan_s": 136,
+      "actual_s": 136,
+      "event": "slide 4 build 3"
+    },
+    {
+      "plan_s": 150,
+      "actual_s": 150,
+      "event": "slide 5 build 0"
+    },
+    {
+      "plan_s": 162,
+      "actual_s": 162,
+      "event": "slide 5 build 1"
+    },
+    {
+      "plan_s": 176,
+      "actual_s": 176,
+      "event": "slide 5 build 2"
+    },
+    {
+      "plan_s": 190,
+      "actual_s": 190,
+      "event": "slide 5 build 3"
+    },
+    {
+      "plan_s": 202,
+      "actual_s": 202,
+      "event": "slide 6 build 0"
+    },
+    {
+      "plan_s": 212,
+      "actual_s": 212,
+      "event": "slide 6 build 1"
+    },
+    {
+      "plan_s": 225,
+      "actual_s": 225,
+      "event": "slide 6 build 2"
+    },
+    {
+      "plan_s": 240,
+      "actual_s": 240,
+      "event": "slide 7 build 0"
+    },
+    {
+      "plan_s": 251,
+      "actual_s": 251,
+      "event": "slide 7 build 1"
+    },
+    {
+      "plan_s": 263,
+      "actual_s": 263,
+      "event": "slide 7 build 2"
+    },
+    {
+      "plan_s": 275,
+      "actual_s": 275,
+      "event": "slide 8 build 0"
+    },
+    {
+      "plan_s": 293,
+      "actual_s": 293,
+      "event": "slide 8 build 1"
+    },
+    {
+      "plan_s": 307,
+      "actual_s": 307,
+      "event": "slide 8 build 2"
+    },
+    {
+      "plan_s": 320,
+      "actual_s": 320,
+      "event": "slide 9 build 0"
+    },
+    {
+      "plan_s": 337,
+      "actual_s": 337,
+      "event": "slide 9 build 1"
+    },
+    {
+      "plan_s": 351,
+      "actual_s": 351,
+      "event": "slide 9 build 2"
+    },
+    {
+      "plan_s": 365,
+      "actual_s": 365,
+      "event": "slide 10 build 0"
+    },
+    {
+      "plan_s": 382,
+      "actual_s": 382,
+      "event": "slide 10 build 1"
+    },
+    {
+      "plan_s": 394,
+      "actual_s": 394,
+      "event": "slide 10 build 2"
+    },
+    {
+      "plan_s": 408,
+      "actual_s": 408,
+      "event": "slide 10 build 3"
+    },
+    {
+      "plan_s": 425,
+      "actual_s": 425,
+      "event": "slide 11 build 0"
+    },
+    {
+      "plan_s": 435,
+      "actual_s": 435,
+      "event": "slide 11 build 1"
+    },
+    {
+      "plan_s": 450,
+      "actual_s": 450,
+      "event": "slide 11 build 2"
+    },
+    {
+      "plan_s": 465,
+      "actual_s": 465,
+      "event": "slide 12 build 0"
+    },
+    {
+      "plan_s": 478,
+      "actual_s": 478,
+      "event": "slide 12 build 1"
+    },
+    {
+      "plan_s": 493,
+      "actual_s": 493,
+      "event": "slide 12 build 2"
+    },
+    {
+      "plan_s": 510,
+      "actual_s": 510,
+      "event": "slide 13 build 0"
+    },
+    {
+      "plan_s": 510,
+      "actual_s": 510,
+      "event": "enter offline handover"
+    },
+    {
+      "plan_s": 522,
+      "actual_s": 522,
+      "event": "reset and play at 1x"
+    },
+    {
+      "plan_s": 550,
+      "actual_s": 550,
+      "event": "compare receipts and open evidence"
+    },
+    {
+      "plan_s": 558,
+      "actual_s": 558,
+      "event": "scroll to receiver"
+    },
+    {
+      "plan_s": 570,
+      "actual_s": 570,
+      "event": "select scene 2"
+    },
+    {
+      "plan_s": 579,
+      "actual_s": 579,
+      "event": "select scene 3"
+    },
+    {
+      "plan_s": 590,
+      "actual_s": 590,
+      "event": "select scene 4"
+    },
+    {
+      "plan_s": 600,
+      "actual_s": 600,
+      "event": "select scene 5"
+    },
+    {
+      "plan_s": 610,
+      "actual_s": 610,
+      "event": "select scene 1"
+    },
+    {
+      "plan_s": 630,
+      "actual_s": 630,
+      "event": "skip to slide 16"
+    },
+    {
+      "plan_s": 630,
+      "actual_s": 630,
+      "event": "slide 16 build 0"
+    },
+    {
+      "plan_s": 642,
+      "actual_s": 642,
+      "event": "slide 16 build 1"
+    },
+    {
+      "plan_s": 652,
+      "actual_s": 652,
+      "event": "slide 16 build 2"
+    },
+    {
+      "plan_s": 665,
+      "actual_s": 665,
+      "event": "slide 17 build 0"
+    },
+    {
+      "plan_s": 673,
+      "actual_s": 673,
+      "event": "slide 17 build 1"
+    },
+    {
+      "plan_s": 681,
+      "actual_s": 681,
+      "event": "slide 17 build 2"
+    },
+    {
+      "plan_s": 695,
+      "actual_s": 695,
+      "event": "slide 18 build 0"
+    },
+    {
+      "plan_s": 709,
+      "actual_s": 709,
+      "event": "slide 18 build 1"
+    },
+    {
+      "plan_s": 725,
+      "actual_s": 725,
+      "event": "slide 19 build 0"
+    },
+    {
+      "plan_s": 733,
+      "actual_s": 733,
+      "event": "slide 19 build 1"
+    },
+    {
+      "plan_s": 742,
+      "actual_s": 742,
+      "event": "slide 19 build 2"
+    },
+    {
+      "plan_s": 750,
+      "actual_s": 750,
+      "event": "slide 20 build 0"
+    },
+    {
+      "plan_s": 759,
+      "actual_s": 759,
+      "event": "slide 20 build 1"
+    },
+    {
+      "plan_s": 772,
+      "actual_s": 772,
+      "event": "slide 20 build 2"
+    },
+    {
+      "plan_s": 790,
+      "actual_s": 790,
+      "event": "slide 21 build 0"
+    },
+    {
+      "plan_s": 797,
+      "actual_s": 797,
+      "event": "slide 21 build 1"
+    },
+    {
+      "plan_s": 811,
+      "actual_s": 811,
+      "event": "slide 21 build 2"
+    },
+    {
+      "plan_s": 831,
+      "actual_s": 831,
+      "event": "slide 21 build 3"
+    },
+    {
+      "plan_s": 840,
+      "actual_s": 840,
+      "event": "slide 22 build 0"
+    },
+    {
+      "plan_s": 856,
+      "actual_s": 856,
+      "event": "slide 22 build 1"
+    },
+    {
+      "plan_s": 870,
+      "actual_s": 870,
+      "event": "stop on slide 22"
+    }
+  ],
+  "success": true,
+  "clock": "Playwright virtual",
+  "browser": "161.0.8219.4",
+  "elapsed_s": 870.0,
+  "max_event_offset_s": 0,
+  "csv_rows": 60
+}
