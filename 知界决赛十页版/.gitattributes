@@ -1,0 +1,6 @@
+# Standalone HTML contains base64 video and slide frames. Review the source under 课件源码.
+*.html -diff
+*.pptx binary
+*.docx binary
+*.pdf binary
+*.mp4 binary

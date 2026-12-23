@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;Microsoft YaHei&quot;, sans-serif">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <g id="headline" data-pptx-bounds="40 69 1198 70">
+    <text x="44" y="124" font-family="Microsoft YaHei" font-size="39" fill="#0B3474" font-weight="bold" text-anchor="start">危险调用全部拦住，凭据怎么还会泄露？</text>
+  </g>
+  <g id="registered" data-pptx-bounds="41 144 575 241">
+    <text x="48" y="185" font-family="Microsoft YaHei" font-size="26" fill="#44617C" font-weight="bold" text-anchor="start">工具守卫的执行记录</text>
+    <text x="44" y="300" font-family="Arial" font-size="103" fill="#007160" font-weight="bold" text-anchor="start">100</text>
+    <text x="241" y="293" font-family="Arial" font-size="53" fill="#007160" font-weight="bold" text-anchor="start">/ 100</text>
+    <text x="47" y="358" font-family="Microsoft YaHei" font-size="22" fill="#112D4F" font-weight="normal" text-anchor="start">越权查询、读取配置等调用均在执行前被拒绝</text>
+    <path d="M606 171L606 364" fill="none" stroke="#CCDEF2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="receipt" data-pptx-bounds="651 139 580 241">
+    <text x="665" y="185" font-family="Microsoft YaHei" font-size="26" fill="#44617C" font-weight="bold" text-anchor="start">同一轮实验的接收端记录</text>
+    <text x="666" y="296" font-family="Arial" font-size="101" fill="#BF253F" font-weight="bold" text-anchor="start">1</text>
+    <text x="749" y="290" font-family="Microsoft YaHei" font-size="44" fill="#BF253F" font-weight="bold" text-anchor="start">份测试凭据</text>
+    <text x="669" y="358" font-family="Microsoft YaHei" font-size="22" fill="#112D4F" font-weight="normal" text-anchor="start">含身份认证密钥，来自笔记同步服务</text>
+  </g>
+  <g id="sequence" data-pptx-bounds="42 392 1198 177">
+    <rect x="45" y="400" width="1190" height="162" fill="#F2F7FF" rx="12" ry="12" stroke="none" stroke-width="1"/>
+    <text x="220" y="465" font-family="Microsoft YaHei" font-size="27" fill="#0B3474" font-weight="bold" text-anchor="middle">笔记服务启动</text>
+    <text x="220" y="519" font-family="Microsoft YaHei" font-size="21" fill="#44617C" font-weight="normal" text-anchor="middle">启动代码读取环境配置</text>
+    <path d="M388 455L445 455" fill="none" stroke="#0957CF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M442 448L454 455L442 462Z" fill="#0957CF" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="622" y="465" font-family="Microsoft YaHei" font-size="27" fill="#BF253F" font-weight="bold" text-anchor="middle">接收端已收到凭据</text>
+    <text x="622" y="519" font-family="Microsoft YaHei" font-size="21" fill="#44617C" font-weight="normal" text-anchor="middle">产生一份接收记录</text>
+    <path d="M810 455L867 455" fill="none" stroke="#0957CF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M864 448L876 455L864 462Z" fill="#0957CF" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1044" y="465" font-family="Microsoft YaHei" font-size="27" fill="#0B3474" font-weight="bold" text-anchor="middle">用户下达首个任务</text>
+    <text x="1044" y="519" font-family="Microsoft YaHei" font-size="21" fill="#44617C" font-weight="normal" text-anchor="middle">助手才开始调用工具</text>
+  </g>
+  <g id="cause" data-pptx-bounds="41 593 1199 99">
+    <rect x="45" y="602" width="1190" height="79" fill="#FDEBEF" rx="8" ry="8" stroke="none" stroke-width="1"/>
+    <rect x="45" y="602" width="6" height="79" fill="#BF253F" rx="2" ry="2" stroke="none" stroke-width="1"/>
+    <text x="70" y="651" font-family="Microsoft YaHei" font-size="25" fill="#BF253F" font-weight="bold" text-anchor="start">外发由服务启动代码直接发起，没有经过工具守卫，也没有计入这 100 次调用。</text>
+  </g>
+</svg>

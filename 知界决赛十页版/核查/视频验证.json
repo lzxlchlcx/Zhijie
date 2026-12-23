@@ -1,0 +1,25 @@
+{
+  "filename": "知界-三条防线实测回放.mp4",
+  "sha256": "b21e9ef8140c001c356d41e796d1a7b769ce2a2a27990f44eb192afdad886b2c",
+  "decoded_frames": 4500,
+  "fps": 60,
+  "codec": "H.264 yuv420p",
+  "seconds": 75,
+  "audio": false,
+  "keyframe_comparisons": 12,
+  "mean_abs_rgb_error": [
+    1.069,
+    1.027,
+    1.027,
+    0.936,
+    1.03,
+    1.008,
+    1.002,
+    1.006,
+    0.977,
+    0.96,
+    0.991,
+    0.991
+  ],
+  "source_files_checked": 49
+}

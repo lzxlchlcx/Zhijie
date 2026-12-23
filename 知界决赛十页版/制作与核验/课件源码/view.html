@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:;media-src data:;connect-src 'none'">
+<title>知界 · 十页答辩联播</title>
+<style>
+*{box-sizing:border-box}body{margin:0;display:grid;place-items:center;background:#eef4fb;color:#132d55;font:16px/1.58 "Microsoft YaHei","PingFang SC",sans-serif;width:100vw;height:100vh;overflow:hidden}main{width:min(100vw,177.777777vh);aspect-ratio:16/9;position:relative;overflow:hidden;background:white;user-select:none;touch-action:manipulation}
+[hidden]{display:none!important}img,video{pointer-events:none;display:block;position:absolute;width:100%;height:100%;inset:0}img{object-fit:fill}video{object-fit:contain;background:white}nav{position:fixed;bottom:1.1vh;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:.4em;white-space:nowrap;background:white;padding:.45em;border-radius:.77em;border:1px solid #c6d9ef;box-shadow:0 .2em 1em #10357525;opacity:0;pointer-events:none;transition:opacity .15s}nav.active,nav:focus-within{opacity:1;pointer-events:auto}button{border:none;color:#0b448b;background:#e9f2ff;font:inherit;font-weight:600;padding:.28em .9em;cursor:pointer;border-radius:.47em}
+button:hover{background:#d1e7ff}button:focus-visible{outline:2px solid #075ace}output{padding:0 .62em}aside{position:fixed;inset:0;display:grid;place-items:center;background:#0c337559}article{max-width:min(600px,92vw);max-height:94vh;overflow:auto;border-radius:1em;background:white;padding:1.5em 2em;box-shadow:0 .55em 1.6em #132e5520}h1{font-size:1.42em;color:#0a3475;margin:0}strong{color:#0954bf}p{margin:.72em 0}#ok{background:#0957cf;color:white;padding:.5em 1.2em}#notice{position:fixed;top:12px;background:#0b467e;color:white;border-radius:.5em;padding:.5em 1em}
+@media(max-width:800px),(max-height:480px){body{font-size:12px}nav{gap:.2em;padding:.3em}button{padding:.4em .48em}}
+#chapters{position:absolute;inset:0;pointer-events:none}
+#chapters button{position:absolute;top:.7%;height:7.8%;width:8.56%;padding:0;transform:translateX(-50%);background:transparent;pointer-events:auto;outline-offset:-2px}
+#chapters button:hover,#chapters button:focus-visible{background:#1478ed13;box-shadow:inset 0 0 0 2px #1577ed80}
+</style>
+</head>
+<body>
+<main id="stage" aria-label="十页放映。点击前进，按 H 显示帮助。"><img alt="封面" id="slide"><video playsinline muted preload="auto" id="film" hidden aria-label="真实记录驱动的知界防御演示"></video><div role="group" aria-label="跳转到演示环节" id="chapters" hidden></div></main>
+<nav id="toolbar">
+<button id="left">上一步</button><output id="state"></output><button id="right">下一步</button><button id="demo">看演示</button><button id="full">全屏</button><button id="help">帮助</button>
+</nav>
+<aside id="tips" hidden><article role="dialog" aria-modal="true" aria-label="现场操作说明">
+<h1>知界 · 现场联播</h1>
+<p><strong>左右键、翻页笔</strong>　依次展开 10 页课件。也可点画面前进，点右键后退。F 全屏。H 开关说明。</p>
+<p><strong>第 8 页</strong>　点一次显示三处阻断，再前进播放实测动画。视频中点画面或按空格可暂停、继续，R 重播，← 退回架构，→ 进入参考资料。播完停在末帧，按一次前进即可。</p>
+<p><strong>按问题回看</strong>　点视频顶栏的环节名称可从该处播放。↓ 停在下一项核验结果，↑ 回看上一项，空格继续。演示结束时仍可选择环节。</p>
+<p><strong>快速跳转</strong>　V 直达动画，数字 1–9 直达对应页面。0 或 End 进入指标页，Home 回封面。移动鼠标至底边可显示控制条。</p>
+<p>画面和演示都已保存在本页，断网可用。视频由独立的靶场和本机实验记录重绘。</p>
+<button id="ok">回到放映</button>
+</article></aside>
+<div id="notice" role="status" hidden>当前浏览器不能播放此视频。请用三条路径的静态核验结果继续讲解。</div>
+<script>
+const pages=__SLIDES__, $=s=>document.getElementById(s);
+const bar=$('toolbar'),slide=$('slide'),film=$('film'),stage=$('stage'),tips=$('tips');
+const markers=__MARKERS__,chapters=$('chapters');
+const demoIndex=pages.findIndex(s=>s.n===0);
+let index=0,hide=0,resume=false,failed=false,rev=0;
+const cached=pages.map(q=>{if(!q.n)return;const img=new Image();img.src=q.src;return img});
+function chapter(at){
+  hideBar();
+  if(index!==demoIndex||failed)return;
+  film.currentTime=at;
+  play(false);
+}
+for (const [i,item] of markers.chapters.entries()){
+  const b=document.createElement('button');
+  b.setAttribute('aria-label','从'+item.label+'开始播放');
+  b.style.left=([377,490,604,718,840,964][i]/12.8)+'%';
+  b.onclick=e=>{e.stopPropagation();b.blur();chapter(item.at)};
+  chapters.append(b);
+}
+function result(direction){
+  if(index!==demoIndex||failed)return;
+  hideBar();rev+=1;const now=film.currentTime;film.pause();
+  const data=markers.results;
+  const at=direction>0?data.find(t=>t>now+.12):[...data].reverse().find(t=>t<now-.12);
+  film.currentTime=at??(direction>0?data.at(-1):data[0]);
+  slide.hidden=true;film.hidden=false;chapters.hidden=false;hud();
+}
+function hud(){
+  const item=pages[index],video=index===demoIndex;
+  $('state').textContent=video?'实测回放':String(item.n).padStart(2,'0')+' / 10'+(item.steps?'  ·  '+item.j+'/'+item.steps:'');
+  $('right').textContent=video?'看资料':index===demoIndex-1?'播放演示':index===pages.length-1?'已结束':'下一步';
+  $('demo').textContent=!video?'看演示':film.ended?'重播':film.paused?'继续':'暂停';
+}
+function fallback(){
+ if(index!==demoIndex)return;
+ failed=true;chapters.hidden=true;film.pause();film.hidden=true;slide.hidden=false;slide.src=pages[demoIndex-1].src;
+ $('notice').hidden=false;setTimeout(()=>$('notice').hidden=true,4100);hud();
+}
+function hideBar(){bar.classList.remove('active');if(document.activeElement.tagName==='BUTTON')document.activeElement.blur()}
+function play(start){
+  if(film.error)return fallback();if(start)film.currentTime=0;
+  const r=++rev;
+  film.play().then(()=>{
+   if(r===rev&&index===demoIndex){slide.hidden=true;film.hidden=false;chapters.hidden=false;hud()}
+  }).catch(err=>{
+   if(r!==rev||index!==demoIndex)return;
+   if(err.name==='AbortError'&&film.paused){hud();return}
+   fallback();
+  });
+}
+function go(next){
+ if(next<0||next>=pages.length)return;
+ hideBar();$('notice').hidden=true;
+ if(index===demoIndex){film.pause();chapters.hidden=true}
+ const prev=index;index=next;rev+=1;
+ const item=pages[index];document.body.dataset.page=item.n;document.body.dataset.build=item.j;
+ if(next===demoIndex){failed=false;slide.src=pages[demoIndex-1].src;play(true)}
+ else{
+  film.hidden=true;slide.hidden=false;
+  if(item.j>0&&prev===index-1&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+   let overlay=slide.cloneNode();overlay.removeAttribute('id');overlay.alt='';stage.insertBefore(overlay,film);
+   const a=overlay.animate([{opacity:1},{opacity:0}],{duration:270,easing:'ease-out'});a.onfinish=()=>overlay.remove()
+  }
+  slide.src=item.src;slide.alt=item.title;
+ }
+ hud();
+}
+function advance(){go(index+1)}
+function back(){go(index-1)}
+function toggle(){hideBar();if(index!==demoIndex){go(demoIndex);return}if(failed)return advance();if(film.ended||film.paused)play(film.ended);else film.pause();hud()}
+function tap(){if(index===demoIndex&&!film.ended)toggle();else advance()}
+function showHelp(){
+ tips.hidden=!tips.hidden;
+ if(tips.hidden){hideBar();if(resume)play(false);resume=false}
+ else{resume=index===demoIndex&&!film.paused;film.pause();$('ok').focus()}
+}
+function full(){hideBar();(document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()).catch(()=>{})}
+const keymap={arrowdown:()=>result(1),arrowup:()=>result(-1),arrowright:advance,pagedown:advance,enter:advance,arrowleft:back,pageup:back,backspace:back,' ':tap,home:()=>go(0),end:()=>go(pages.length-1),f:full,v:()=>go(demoIndex),r:()=>go(index===demoIndex?demoIndex:0),h:showHelp,'?':showHelp};
+window.addEventListener('keydown',e=>{
+ const key=e.key.toLowerCase();if(e.repeat||e.metaKey||e.ctrlKey||e.altKey)return;
+ if(!tips.hidden){if(['h','?','escape'].includes(key)){e.preventDefault();showHelp()}return}
+ if(e.target.tagName==='BUTTON'&&['enter',' '].includes(key))return;
+ if(/^[0-9]$/.test(key)){go(pages.findIndex(s=>s.n===(Number(key)||10)));return}
+ if(keymap[key]){e.preventDefault();keymap[key]()}
+});
+window.onpointermove=e=>{if(e.clientY<innerHeight*.91)return;clearTimeout(hide);bar.classList.add('active');hide=setTimeout(hideBar,1900)};
+$('left').onclick=back;$('right').onclick=advance;$('demo').onclick=toggle;$('help').onclick=showHelp;$('ok').onclick=showHelp;$('full').onclick=full;
+stage.onclick=tap;stage.oncontextmenu=e=>{e.preventDefault();back()};
+film.onerror=fallback;film.onpause=film.onplay=film.onended=hud;
+film.src='data:video/mp4;base64,__MOVIE__';go(0)
+</script>
+</body>
+</html>

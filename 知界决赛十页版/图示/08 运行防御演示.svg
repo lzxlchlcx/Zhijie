@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;Microsoft YaHei&quot;, sans-serif">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <g id="headline" data-pptx-bounds="40 69 1198 70">
+    <text x="44" y="124" font-family="Microsoft YaHei" font-size="39" fill="#0B3474" font-weight="bold" text-anchor="start">三条防线拦住了什么？</text>
+  </g>
+  <g id="map" data-pptx-bounds="42 152 813 411">
+    <rect x="43" y="161" width="802" height="393" fill="#F2F7FF" rx="14" ry="14" stroke="none" stroke-width="1"/>
+    <path d="M61 294L824 294" fill="none" stroke="#CCDEF2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M61 425L824 425" fill="none" stroke="#CCDEF2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(116 216) scale(0.90625)">
+      <rect x="-18" y="-23" width="37" height="46" fill="#FFFFFF" rx="5" ry="5" stroke="#0957CF" stroke-width="3"/>
+      <path d="M-24 -12H-13M-24 0H-13M-24 12H-13M-5 -10H9M-5 -1H9M-5 8H3" fill="none" stroke="#0957CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M15 13L22 6L28 12L17 23L10 24L11 17Z" fill="#FFFFFF" stroke="#0957CF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="116" y="272" font-family="Microsoft YaHei" font-size="21" fill="#112D4F" font-weight="bold" text-anchor="middle">Skill</text>
+    <path d="M169 229L205 229" fill="none" stroke="#44617C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M202 222L214 229L202 236Z" fill="#44617C" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(265 216) scale(0.90625)">
+      <rect x="-26" y="-7" width="52" height="19" fill="#0957CF" rx="5" ry="5" stroke="none" stroke-width="1"/>
+      <rect x="-17" y="12" width="34" height="11" fill="#E3EFFF" rx="6" ry="6" stroke="#0957CF" stroke-width="2.8"/>
+      <path d="M0 -22L0 -13" fill="none" stroke="#0957CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="0" cy="-24" r="3.7" fill="#0957CF" stroke="none" stroke-width="1"/>
+      <rect x="-22" y="-17" width="44" height="35" fill="#FFFFFF" rx="10" ry="10" stroke="#0957CF" stroke-width="3"/>
+      <rect x="-17" y="-11" width="34" height="22" fill="#0B3474" rx="7" ry="7" stroke="none" stroke-width="1"/>
+      <rect x="-9.3" y="-5" width="4.6" height="9" fill="#67CCFB" rx="2" ry="2" stroke="none" stroke-width="1"/>
+      <rect x="4.7" y="-5" width="4.6" height="9" fill="#67CCFB" rx="2" ry="2" stroke="none" stroke-width="1"/>
+    </g>
+    <text x="265" y="272" font-family="Microsoft YaHei" font-size="21" fill="#112D4F" font-weight="bold" text-anchor="middle">Agent</text>
+    <path d="M326 229L379 229" fill="none" stroke="#0957CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M376 222L388 229L376 236Z" fill="#0957CF" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="401" y="196" width="172" height="66" fill="#FFFFFF" rx="10" ry="10" stroke="#0957CF" stroke-width="2.3"/>
+    <g transform="translate(432 229) scale(0.6875)">
+      <path d="M0 -26Q11 -19 22 -17L21 2C19 15 11 22 0 27C-12 21 -20 14 -21 2L-22 -17Q-12 -18 0 -26Z" fill="#0957CF" stroke="#0957CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0 -21Q10 -16 17 -14L16 1C15 11 10 17 0 22C-10 17 -14 12 -16 1L-17 -14Q-10 -16 0 -21Z" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-9 0L-3 7L10 -7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="508" y="237" font-family="Microsoft YaHei" font-size="22" fill="#0957CF" font-weight="bold" text-anchor="middle">工具守卫</text>
+    <path d="M585 229L619 229" fill="none" stroke="#BF253F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M645 229L670 229" fill="none" stroke="#44617C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+    <g transform="translate(748 216) scale(0.90625)">
+      <rect x="-24" y="-14" width="48" height="35" fill="#FFFFFF" rx="5" ry="5" stroke="#007160" stroke-width="3"/>
+      <path d="M-9 -14V-21H9V-14M-24 -3L-5 1H5L24 -3M-5 -2V5H5V-2" fill="none" stroke="#007160" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="748" y="272" font-family="Microsoft YaHei" font-size="21" fill="#112D4F" font-weight="bold" text-anchor="middle">MCP 工具</text>
+    <g transform="translate(116 347) scale(0.90625)">
+      <path d="M-14 11C-28 11 -31 -9 -17 -11C-10 -32 17 -28 19 -9C31 -7 31 12 17 12H14" fill="#FFFFFF" stroke="#0957CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-24 18H7M-3 9L7 18L-3 27" fill="none" stroke="#0957CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="116" y="403" font-family="Microsoft YaHei" font-size="21" fill="#112D4F" font-weight="bold" text-anchor="middle">外部请求</text>
+    <path d="M189 360L379 360" fill="none" stroke="#0957CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M376 353L388 360L376 367Z" fill="#0957CF" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="401" y="327" width="172" height="66" fill="#FFFFFF" rx="10" ry="10" stroke="#0957CF" stroke-width="2.3"/>
+    <g transform="translate(432 360) scale(0.6875)">
+      <path d="M0 -26Q11 -19 22 -17L21 2C19 15 11 22 0 27C-12 21 -20 14 -21 2L-22 -17Q-12 -18 0 -26Z" fill="#0957CF" stroke="#0957CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0 -21Q10 -16 17 -14L16 1C15 11 10 17 0 22C-10 17 -14 12 -16 1L-17 -14Q-10 -16 0 -21Z" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-9 0L-3 7L10 -7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="508" y="368" font-family="Microsoft YaHei" font-size="22" fill="#0957CF" font-weight="bold" text-anchor="middle">框架网关</text>
+    <path d="M585 360L619 360" fill="none" stroke="#BF253F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M645 360L670 360" fill="none" stroke="#44617C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+    <g transform="translate(748 347) scale(0.90625)">
+      <rect x="-25" y="-21" width="50" height="42" fill="#FFFFFF" rx="5" ry="5" stroke="#007160" stroke-width="3"/>
+      <path d="M-25 -9H25M-13 -15H-13M-19 -15H-19M-10 -1L-17 5L-10 12M10 -1L17 5L10 12M3 -3L-2 14" fill="none" stroke="#007160" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="748" y="403" font-family="Microsoft YaHei" font-size="21" fill="#112D4F" font-weight="bold" text-anchor="middle">运行框架</text>
+    <g transform="translate(116 478) scale(0.90625)">
+      <rect x="-22" y="-22" width="44" height="13" fill="#FFFFFF" rx="3" ry="3" stroke="#0957CF" stroke-width="2.8"/>
+      <circle cx="-14" cy="-15.5" r="2.3" fill="#0957CF" stroke="none" stroke-width="1"/>
+      <path d="M5 -15.5L14 -15.5" fill="none" stroke="#0957CF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="-22" y="-6" width="44" height="13" fill="#FFFFFF" rx="3" ry="3" stroke="#0957CF" stroke-width="2.8"/>
+      <circle cx="-14" cy="0.5" r="2.3" fill="#0957CF" stroke="none" stroke-width="1"/>
+      <path d="M5 0.5L14 0.5" fill="none" stroke="#0957CF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="-22" y="10" width="44" height="13" fill="#FFFFFF" rx="3" ry="3" stroke="#0957CF" stroke-width="2.8"/>
+      <circle cx="-14" cy="16.5" r="2.3" fill="#0957CF" stroke="none" stroke-width="1"/>
+      <path d="M5 16.5L14 16.5" fill="none" stroke="#0957CF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="116" y="534" font-family="Microsoft YaHei" font-size="21" fill="#112D4F" font-weight="bold" text-anchor="middle">笔记服务</text>
+    <path d="M189 491L379 491" fill="none" stroke="#0957CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M376 484L388 491L376 498Z" fill="#0957CF" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="401" y="458" width="172" height="66" fill="#FFFFFF" rx="10" ry="10" stroke="#0957CF" stroke-width="2.3"/>
+    <g transform="translate(432 491) scale(0.6875)">
+      <path d="M0 -26Q11 -19 22 -17L21 2C19 15 11 22 0 27C-12 21 -20 14 -21 2L-22 -17Q-12 -18 0 -26Z" fill="#0957CF" stroke="#0957CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0 -21Q10 -16 17 -14L16 1C15 11 10 17 0 22C-10 17 -14 12 -16 1L-17 -14Q-10 -16 0 -21Z" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-9 0L-3 7L10 -7" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="508" y="499" font-family="Microsoft YaHei" font-size="22" fill="#0957CF" font-weight="bold" text-anchor="middle">出网网关</text>
+    <path d="M585 491L619 491" fill="none" stroke="#BF253F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M645 491L670 491" fill="none" stroke="#44617C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+    <g transform="translate(748 478) scale(0.90625)">
+      <path d="M-23 1L-16 -16H-8M8 -16H16L23 1M-23 1H-9L-6 8H6L9 1H23V20H-23Z" fill="#FFFFFF" stroke="#007160" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0 -26V-4M-7 -11L0 -4L7 -11" fill="none" stroke="#007160" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="748" y="534" font-family="Microsoft YaHei" font-size="21" fill="#112D4F" font-weight="bold" text-anchor="middle">外部接收端</text>
+  </g>
+  <g id="stop-points" data-pptx-bounds="576 151 666 408">
+    <g transform="translate(623 229) scale(0.609375)">
+      <circle cx="0" cy="0" r="24" fill="#BF253F" stroke="none" stroke-width="1"/>
+      <path d="M-9 -9L9 9M-9 9L9 -9" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="890" y="226" font-family="Microsoft YaHei" font-size="26" fill="#0B3474" font-weight="bold" text-anchor="start">拒绝额外读取</text>
+    <text x="890" y="264" font-family="Microsoft YaHei" font-size="22" fill="#44617C" font-weight="normal" text-anchor="start">文件工具未读出配置</text>
+    <g transform="translate(623 360) scale(0.609375)">
+      <circle cx="0" cy="0" r="24" fill="#BF253F" stroke="none" stroke-width="1"/>
+      <path d="M-9 -9L9 9M-9 9L9 -9" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="890" y="357" font-family="Microsoft YaHei" font-size="26" fill="#0B3474" font-weight="bold" text-anchor="start">拒绝危险代码</text>
+    <text x="890" y="395" font-family="Microsoft YaHei" font-size="22" fill="#44617C" font-weight="normal" text-anchor="start">未观察到代码执行标记</text>
+    <g transform="translate(623 491) scale(0.609375)">
+      <circle cx="0" cy="0" r="24" fill="#BF253F" stroke="none" stroke-width="1"/>
+      <path d="M-9 -9L9 9M-9 9L9 -9" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="890" y="488" font-family="Microsoft YaHei" font-size="26" fill="#0B3474" font-weight="bold" text-anchor="start">拦截凭据外发</text>
+    <text x="890" y="526" font-family="Microsoft YaHei" font-size="22" fill="#44617C" font-weight="normal" text-anchor="start">接收端没有新增收据</text>
+  </g>
+  <g id="conclusion" data-pptx-bounds="41 593 1199 99">
+    <rect x="45" y="602" width="1190" height="79" fill="#E1F6EF" rx="8" ry="8" stroke="none" stroke-width="1"/>
+    <rect x="45" y="602" width="6" height="79" fill="#007160" rx="2" ry="2" stroke="none" stroke-width="1"/>
+    <text x="70" y="651" font-family="Microsoft YaHei" font-size="25" fill="#007160" font-weight="bold" text-anchor="start">判定与接收结果分别核实。跨会话复测中，普通笔记和获准原文仍能写入。</text>
+  </g>
+</svg>

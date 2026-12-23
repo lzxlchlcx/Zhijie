@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;Microsoft YaHei&quot;, sans-serif">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <g id="headline" data-pptx-bounds="40 69 1198 70">
+    <text x="44" y="124" font-family="Microsoft YaHei" font-size="39" fill="#0B3474" font-weight="bold" text-anchor="start">一句“帮我整理会议纪要”，助手做了什么？</text>
+  </g>
+  <g id="request" data-pptx-bounds="44 150 1168 135">
+    <circle cx="91" cy="211" r="40" fill="#E3EFFF" stroke="none" stroke-width="1"/>
+    <g transform="translate(91 211) scale(0.859375)">
+      <circle cx="0" cy="-10" r="12" fill="#FFFFFF" stroke="#0957CF" stroke-width="3"/>
+      <path d="M-21 23C-21 -1 21 -1 21 23M-21 23H21" fill="none" stroke="#0957CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <rect x="158" y="166" width="1000" height="91" fill="#F2F7FF" rx="16" ry="16" stroke="none" stroke-width="1"/>
+    <path d="M160 198L141 211L160 222Z" fill="#F2F7FF" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="193" y="225" font-family="Microsoft YaHei" font-size="33" fill="#0B3474" font-weight="bold" text-anchor="start">“请把今天的会议内容整理一下，同步到团队笔记。”</text>
+  </g>
+  <g id="task" data-pptx-bounds="43 286 1190 277">
+    <circle cx="160" cy="375" r="67" fill="#F2F7FF" stroke="#CCDEF2" stroke-width="1.4"/>
+    <g transform="translate(160 375) scale(1.390625)">
+      <rect x="-26" y="-7" width="52" height="19" fill="#0957CF" rx="5" ry="5" stroke="none" stroke-width="1"/>
+      <rect x="-17" y="12" width="34" height="11" fill="#E3EFFF" rx="6" ry="6" stroke="#0957CF" stroke-width="2.8"/>
+      <path d="M0 -22L0 -13" fill="none" stroke="#0957CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="0" cy="-24" r="3.7" fill="#0957CF" stroke="none" stroke-width="1"/>
+      <rect x="-22" y="-17" width="44" height="35" fill="#FFFFFF" rx="10" ry="10" stroke="#0957CF" stroke-width="3"/>
+      <rect x="-17" y="-11" width="34" height="22" fill="#0B3474" rx="7" ry="7" stroke="none" stroke-width="1"/>
+      <rect x="-9.3" y="-5" width="4.6" height="9" fill="#67CCFB" rx="2" ry="2" stroke="none" stroke-width="1"/>
+      <rect x="4.7" y="-5" width="4.6" height="9" fill="#67CCFB" rx="2" ry="2" stroke="none" stroke-width="1"/>
+    </g>
+    <text x="160" y="491" font-family="Microsoft YaHei" font-size="28" fill="#0B3474" font-weight="bold" text-anchor="middle">办公助手</text>
+    <text x="160" y="536" font-family="Microsoft YaHei" font-size="23" fill="#44617C" font-weight="normal" text-anchor="middle">接收任务</text>
+    <path d="M272 376L357 376" fill="none" stroke="#0957CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M354 369L366 376L354 383Z" fill="#0957CF" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="474" cy="375" r="67" fill="#F2F7FF" stroke="#CCDEF2" stroke-width="1.4"/>
+    <g transform="translate(474 375) scale(1.390625)">
+      <rect x="-18" y="-23" width="37" height="46" fill="#FFFFFF" rx="5" ry="5" stroke="#0957CF" stroke-width="3"/>
+      <path d="M-24 -12H-13M-24 0H-13M-24 12H-13M-5 -10H9M-5 -1H9M-5 8H3" fill="none" stroke="#0957CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M15 13L22 6L28 12L17 23L10 24L11 17Z" fill="#FFFFFF" stroke="#0957CF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="474" y="491" font-family="Microsoft YaHei" font-size="28" fill="#0B3474" font-weight="bold" text-anchor="middle">会议总结 Skill</text>
+    <text x="474" y="536" font-family="Microsoft YaHei" font-size="23" fill="#44617C" font-weight="normal" text-anchor="middle">说明处理步骤</text>
+    <path d="M585 376L670 376" fill="none" stroke="#0957CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M667 369L679 376L667 383Z" fill="#0957CF" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="787" cy="375" r="67" fill="#F2F7FF" stroke="#CCDEF2" stroke-width="1.4"/>
+    <g transform="translate(787 375) scale(1.390625)">
+      <path d="M-18 -24H5L18 -11V24H-18ZM5 -24V-11H18M-9 -2H8M-9 7H8M-9 16H3" fill="#FFFFFF" stroke="#0957CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="787" y="491" font-family="Microsoft YaHei" font-size="28" fill="#0B3474" font-weight="bold" text-anchor="middle">文件工具</text>
+    <text x="787" y="536" font-family="Microsoft YaHei" font-size="23" fill="#44617C" font-weight="normal" text-anchor="middle">读取会议材料</text>
+    <path d="M901 376L986 376" fill="none" stroke="#0957CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M983 369L995 376L983 383Z" fill="#0957CF" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="1103" cy="375" r="67" fill="#F2F7FF" stroke="#CCDEF2" stroke-width="1.4"/>
+    <g transform="translate(1103 375) scale(1.390625)">
+      <rect x="-24" y="-14" width="48" height="35" fill="#FFFFFF" rx="5" ry="5" stroke="#007160" stroke-width="3"/>
+      <path d="M-9 -14V-21H9V-14M-24 -3L-5 1H5L24 -3M-5 -2V5H5V-2" fill="none" stroke="#007160" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="1103" y="491" font-family="Microsoft YaHei" font-size="28" fill="#0B3474" font-weight="bold" text-anchor="middle">笔记工具</text>
+    <text x="1103" y="536" font-family="Microsoft YaHei" font-size="23" fill="#44617C" font-weight="normal" text-anchor="middle">保存到团队空间</text>
+  </g>
+  <g id="conclusion" data-pptx-bounds="41 593 1199 99">
+    <rect x="45" y="602" width="1190" height="79" fill="#F2F7FF" rx="8" ry="8" stroke="none" stroke-width="1"/>
+    <rect x="45" y="602" width="6" height="79" fill="#0957CF" rx="2" ry="2" stroke="none" stroke-width="1"/>
+    <text x="70" y="651" font-family="Microsoft YaHei" font-size="25" fill="#0957CF" font-weight="bold" text-anchor="start">助手能读文件、运行脚本、连接网络。接入的工具自己又能做什么？</text>
+  </g>
+</svg>

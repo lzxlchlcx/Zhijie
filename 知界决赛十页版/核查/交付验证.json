@@ -1,0 +1,155 @@
+{
+  "status": "passed",
+  "ppt": {
+    "visible_slides": 10,
+    "hidden_slides": 0,
+    "notes_verified": 10,
+    "total_clicks": 13,
+    "native_tables": 1,
+    "embedded_video": 0,
+    "external_links": 0,
+    "static_png_assets": 5,
+    "pages": [
+      {
+        "page": 1,
+        "title": "知界",
+        "clicks": 0,
+        "shapes": 11
+      },
+      {
+        "page": 2,
+        "title": "一句“帮我整理会议纪要”，助手做了什么？",
+        "clicks": 1,
+        "shapes": 53
+      },
+      {
+        "page": 3,
+        "title": "危险调用全部拦住，凭据怎么还会泄露？",
+        "clicks": 3,
+        "shapes": 35
+      },
+      {
+        "page": 4,
+        "title": "笔记服务自己外发，防线就要放到网络出口",
+        "clicks": 2,
+        "shapes": 62
+      },
+      {
+        "page": 5,
+        "title": "一项笔记任务，背后有哪些程序在运行？",
+        "clicks": 1,
+        "shapes": 100
+      },
+      {
+        "page": 6,
+        "title": "谁发起操作，决定知界在哪里拦截",
+        "clicks": 3,
+        "shapes": 101
+      },
+      {
+        "page": 7,
+        "title": "能调用这个工具，就能执行这次操作吗？",
+        "clicks": 2,
+        "shapes": 50
+      },
+      {
+        "page": 8,
+        "title": "三条防线拦住了什么？",
+        "clicks": 1,
+        "shapes": 94
+      },
+      {
+        "page": 9,
+        "title": "研究参考与技术依据",
+        "clicks": 0,
+        "shapes": 37
+      },
+      {
+        "page": 10,
+        "title": "从拦住请求，到验证危害是否消失",
+        "clicks": 0,
+        "shapes": 22
+      }
+    ]
+  },
+  "pdf": {
+    "slides": 10,
+    "bookmarks": 10,
+    "all_text_runs_visible_in_pdf": true,
+    "script_pages": 5,
+    "qa_pages": 2
+  },
+  "editable_svg_files": 7,
+  "source_files": 49,
+  "ppt_master_checks": {
+    "total": 10,
+    "passed": 10,
+    "warnings": 0,
+    "errors": 0,
+    "file_errors": 0,
+    "file_warnings": 0,
+    "project_errors": 0,
+    "project_warnings": 0
+  },
+  "rebuild_matching_shape_trees": 10,
+  "impress": {
+    "platform": "Impress / isolated Xvfb",
+    "unique_manual_stages": 23,
+    "ends_on": 10
+  },
+  "chromium": {
+    "offline": true,
+    "independent_file": true,
+    "stages": 23,
+    "pause": true,
+    "replay": true,
+    "back": true,
+    "skip": true,
+    "completed_movie": true,
+    "chapter_buttons": 6,
+    "step_between_results": true,
+    "fullscreen": true,
+    "network_requests": [],
+    "page_errors": []
+  },
+  "video": {
+    "filename": "知界-三条防线实测回放.mp4",
+    "sha256": "b21e9ef8140c001c356d41e796d1a7b769ce2a2a27990f44eb192afdad886b2c",
+    "decoded_frames": 4500,
+    "fps": 60,
+    "codec": "H.264 yuv420p",
+    "seconds": 75,
+    "audio": false,
+    "keyframe_comparisons": 12,
+    "mean_abs_rgb_error": [
+      1.069,
+      1.027,
+      1.027,
+      0.936,
+      1.03,
+      1.008,
+      1.002,
+      1.006,
+      0.977,
+      0.96,
+      0.991,
+      0.991
+    ],
+    "source_files_checked": 49
+  },
+  "limits": [
+    "未在 Windows PowerPoint 或 WPS 及现场投影机上试放",
+    "回放基于独立实验记录重绘，不代表一次连续会话或实时检测",
+    "未进行真人现场完整计时"
+  ],
+  "files": {
+    "演示/知界-三条防线实测回放.mp4": "b21e9ef8140c001c356d41e796d1a7b769ce2a2a27990f44eb192afdad886b2c",
+    "知界-七分钟讲稿.docx": "e6e0560542d9c0c9cd5b5ef60c250d29c0634e66b751a358706043d39f9b6e53",
+    "知界-七分钟讲稿.pdf": "c90eba2b15306bfce70e6b80f0151163e0b78b0f6cf69c276f5aa99f4205b01c",
+    "知界-专家问答.docx": "81c81d45d90ab48b9aac93fee204232e5d63e3b4b25786042b7e821b169c2be3",
+    "知界-专家问答.pdf": "c39630ba20bc2e62477f8947365dca2cfdd368914ab85a08ae990106e5785feb",
+    "知界-决赛十页版.pdf": "f519061a23e780f47297e81ddbd1890a71b84d4ac7b36b85d8185169bd6d8fe7",
+    "知界-决赛十页版.pptx": "b8ce9a2299507d55767244c6ce25820442d174bba41aa285dad95b1b2eeba8a3",
+    "知界-单文件联播.html": "f94cd0590153ceda7faa21d852347f885d022c352d2cfc2fe0733b7579a68009"
+  }
+}

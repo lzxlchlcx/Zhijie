@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;Microsoft YaHei&quot;, sans-serif">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <g id="headline" data-pptx-bounds="40 69 1198 70">
+    <text x="44" y="124" font-family="Microsoft YaHei" font-size="39" fill="#0B3474" font-weight="bold" text-anchor="start">能调用这个工具，就能执行这次操作吗？</text>
+  </g>
+  <g id="columns" data-pptx-bounds="42 135 1196 137">
+    <text x="50" y="174" font-family="Microsoft YaHei" font-size="23" fill="#44617C" font-weight="normal" text-anchor="start">调用发出前，工具守卫分别核对本次许可、实际运行的代码和待发送内容的来源。</text>
+    <text x="54" y="240" font-family="Microsoft YaHei" font-size="22" fill="#44617C" font-weight="bold" text-anchor="start">核验项</text>
+    <text x="352" y="240" font-family="Microsoft YaHei" font-size="22" fill="#44617C" font-weight="bold" text-anchor="start">单独检查会漏掉什么</text>
+    <text x="821" y="240" font-family="Microsoft YaHei" font-size="22" fill="#44617C" font-weight="bold" text-anchor="start">知界增加的依据</text>
+    <path d="M48 260L1231 260" fill="none" stroke="#CCDEF2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="i-task" data-pptx-bounds="42 264 1203 111">
+    <g transform="translate(81 320) scale(0.90625)">
+      <path d="M-6 2A15 15 0 1 1 2 10L-10 22H-22V12H-16V7H-11Z" fill="#FFFFFF" stroke="#0957CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="12" cy="-11" r="4" fill="#0957CF" stroke="none" stroke-width="1"/>
+    </g>
+    <text x="134" y="329" font-family="Microsoft YaHei" font-size="28" fill="#0B3474" font-weight="bold" text-anchor="start">任务授权</text>
+    <text x="352" y="310" font-family="Microsoft YaHei" font-size="23" fill="#112D4F" font-weight="normal" text-anchor="start">管理员能读配置，</text>
+    <text x="352" y="347" font-family="Microsoft YaHei" font-size="23" fill="#112D4F" font-weight="normal" text-anchor="start">这次任务却只要求总结会议。</text>
+    <path d="M737 320L779 320" fill="none" stroke="#0957CF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M776 313L788 320L776 327Z" fill="#0957CF" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="821" y="310" font-family="Microsoft YaHei" font-size="23" fill="#0B3474" font-weight="bold" text-anchor="start">可信入口独立授予本次权限，</text>
+    <text x="821" y="347" font-family="Microsoft YaHei" font-size="23" fill="#0B3474" font-weight="bold" text-anchor="start">签名绑定服务、工具和参数。</text>
+    <path d="M50 376L1230 376" fill="none" stroke="#CCDEF2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="i-version" data-pptx-bounds="42 376 1203 111">
+    <g transform="translate(81 432) scale(0.90625)">
+      <path d="M0 -25L23 -13V13L0 25L-23 13V-13ZM-23 -13L0 0L23 -13M0 0V25M-12 -19L11 -7V2" fill="#FFFFFF" stroke="#0957CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="134" y="441" font-family="Microsoft YaHei" font-size="28" fill="#0B3474" font-weight="bold" text-anchor="start">运行版本</text>
+    <text x="352" y="422" font-family="Microsoft YaHei" font-size="23" fill="#112D4F" font-weight="normal" text-anchor="start">接口名称不变，</text>
+    <text x="352" y="459" font-family="Microsoft YaHei" font-size="23" fill="#112D4F" font-weight="normal" text-anchor="start">背后的实现可能已被替换。</text>
+    <path d="M737 432L779 432" fill="none" stroke="#0957CF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M776 425L788 432L776 439Z" fill="#0957CF" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="821" y="422" font-family="Microsoft YaHei" font-size="23" fill="#0B3474" font-weight="bold" text-anchor="start">比对宿主实测版本与批准清单，</text>
+    <text x="821" y="459" font-family="Microsoft YaHei" font-size="23" fill="#0B3474" font-weight="bold" text-anchor="start">替换未获准则拒绝，复核后放行。</text>
+    <path d="M50 488L1230 488" fill="none" stroke="#CCDEF2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="i-origin" data-pptx-bounds="42 488 1203 208">
+    <g transform="translate(81 544) scale(0.90625)">
+      <path d="M-20 17V-6Q-18 -30 3 -25Q25 -23 22 -1M-14 22Q-10 16 -12 -2Q-12 -19 3 -17Q18 -15 14 5L11 18M-6 25Q-2 13 -4 0Q-5 -12 3 -9Q11 -7 6 9L2 24M20 8L18 16" fill="none" stroke="#0957CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="134" y="553" font-family="Microsoft YaHei" font-size="28" fill="#0B3474" font-weight="bold" text-anchor="start">数据来源</text>
+    <text x="352" y="534" font-family="Microsoft YaHei" font-size="23" fill="#112D4F" font-weight="normal" text-anchor="start">正文没有密钥特征，</text>
+    <text x="352" y="571" font-family="Microsoft YaHei" font-size="23" fill="#112D4F" font-weight="normal" text-anchor="start">却与上次读到的受限内容相同。</text>
+    <path d="M737 544L779 544" fill="none" stroke="#0957CF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M776 537L788 544L776 551Z" fill="#0957CF" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="821" y="534" font-family="Microsoft YaHei" font-size="23" fill="#0B3474" font-weight="bold" text-anchor="start">读取时存指纹，写入前查来源，</text>
+    <text x="821" y="571" font-family="Microsoft YaHei" font-size="23" fill="#0B3474" font-weight="bold" text-anchor="start">再核对用户是否批准交给该工具。</text>
+    <rect x="45" y="609" width="1190" height="73" fill="#F2F7FF" rx="8" ry="8" stroke="none" stroke-width="1"/>
+    <text x="69" y="654" font-family="Microsoft YaHei" font-size="23" fill="#0957CF" font-weight="bold" text-anchor="start">仅切换来源查询</text>
+    <path d="M276 627L276 664" fill="none" stroke="#CCDEF2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="303" y="654" font-family="Microsoft YaHei" font-size="23" fill="#112D4F" font-weight="bold" text-anchor="start">原文和两种编码均未获批</text>
+    <text x="601" y="655" font-family="Microsoft YaHei" font-size="25" fill="#007160" font-weight="bold" text-anchor="start">写入 3 次 → 0 次</text>
+    <text x="862" y="654" font-family="Microsoft YaHei" font-size="22" fill="#112D4F" font-weight="normal" text-anchor="start">普通笔记和获批原文均能写入</text>
+  </g>
+</svg>

@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "none",
+      "duration": 0
+    }
+  },
+  "slides": {
+    "slide_01": {
+      "animation": {
+        "effect": "none"
+      }
+    },
+    "slide_02": {
+      "groups": {
+        "conclusion": {
+          "effect": "entrance_fade",
+          "duration": 0.3,
+          "trigger": "on-click",
+          "delay": 0.0,
+          "order": 1
+        }
+      }
+    },
+    "slide_03": {
+      "groups": {
+        "receipt": {
+          "effect": "entrance_fade",
+          "duration": 0.3,
+          "trigger": "on-click",
+          "delay": 0.0,
+          "order": 1
+        },
+        "sequence": {
+          "effect": "entrance_fade",
+          "duration": 0.3,
+          "trigger": "on-click",
+          "delay": 0.0,
+          "order": 2
+        },
+        "cause": {
+          "effect": "entrance_fade",
+          "duration": 0.3,
+          "trigger": "on-click",
+          "delay": 0.0,
+          "order": 3
+        }
+      }
+    },
+    "slide_04": {
+      "groups": {
+        "shadow": {
+          "effect": "entrance_fade",
+          "duration": 0.3,
+          "trigger": "on-click",
+          "delay": 0.0,
+          "order": 1
+        },
+        "enforce": {
+          "effect": "entrance_fade",
+          "duration": 0.3,
+          "trigger": "on-click",
+          "delay": 0.0,
+          "order": 2
+        }
+      }
+    },
+    "slide_05": {
+      "groups": {
+        "read-code": {
+          "effect": "entrance_fade",
+          "duration": 0.3,
+          "trigger": "on-click",
+          "delay": 0.0,
+          "order": 1
+        }
+      }
+    },
+    "slide_06": {
+      "groups": {
+        "tool-row": {
+          "effect": "entrance_fade",
+          "duration": 0.3,
+          "trigger": "on-click",
+          "delay": 0.0,
+          "order": 1
+        },
+        "parallel": {
+          "effect": "entrance_fade",
+          "duration": 0.3,
+          "trigger": "on-click",
+          "delay": 0.0,
+          "order": 2
+        },
+        "after": {
+          "effect": "entrance_fade",
+          "duration": 0.3,
+          "trigger": "on-click",
+          "delay": 0.0,
+          "order": 3
+        }
+      }
+    },
+    "slide_07": {
+      "groups": {
+        "i-version": {
+          "effect": "entrance_fade",
+          "duration": 0.3,
+          "trigger": "on-click",
+          "delay": 0.0,
+          "order": 1
+        },
+        "i-origin": {
+          "effect": "entrance_fade",
+          "duration": 0.3,
+          "trigger": "on-click",
+          "delay": 0.0,
+          "order": 2
+        }
+      }
+    },
+    "slide_08": {
+      "groups": {
+        "stop-points": {
+          "effect": "entrance_fade",
+          "duration": 0.3,
+          "trigger": "on-click",
+          "delay": 0.0,
+          "order": 1
+        }
+      }
+    },
+    "slide_09": {
+      "animation": {
+        "effect": "none"
+      }
+    },
+    "slide_10": {
+      "animation": {
+        "effect": "none"
+      }
+    }
+  }
+}
